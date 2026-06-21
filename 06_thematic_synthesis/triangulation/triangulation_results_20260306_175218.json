@@ -1,0 +1,8 @@
+{
+  "model_a": "openrouter/anthropic/claude-sonnet-4-20250514",
+  "model_b": "openai/gpt-4o",
+  "triangulation_session_id": "20260306_175218",
+  "phase_2e": {
+    "error": "LLM call failed (OpenRouter): Error code: 400 - {'error': {'message': 'anthropic/claude-sonnet-4-20250514 is not a valid model ID', 'code': 400}, 'user_id': 'user_2uGQK8uqjLMBhtkKJfMoZv5HHv5'}"
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "session_id": "20260306_172643",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T17:30:48.218044",
+  "data": {
+    "themes": [
+      {
+        "name": "Ethnomathematics Integration",
+        "definition": "Integration of cultural artifacts, traditional practices, and local knowledge systems into mathematics education to enhance relevance and preserve cultural heritage.",
+        "evidence": [
+          "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+          "[Payadnya2025] the Balinese traditional counting system, “Wa Pat Nem Tus Dasa,” as a culturally embedded tool to enhance numeracy skills",
+          "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics"
+        ],
+        "articles": [
+          "Motseki2026",
+          "Payadnya2025",
+          "Nugraha2020",
+          "Owusu2023",
+          "Permatasari2025",
+          "Supriadi2024"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Relevance",
+          "Traditional Counting Systems"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education (RME)",
+        "definition": "Pedagogical approach connecting mathematical concepts to real-world contexts and tangible experiences to improve problem-solving abilities.",
+        "evidence": [
+          "[Nugraheni2021] learning materials based on realistic mathematics education to enhance the problem solving skill",
+          "[Putrawangsa2021] interventions employed the spatial representation of percentage... designed based on... Realistic Mathematics Education (RME)",
+          "[Yilmaz2021] learning environment based on Realistic Mathematics Education"
+        ],
+        "articles": [
+          "Nugraheni2021",
+          "Putrawangsa2021",
+          "Yilmaz2021",
+          "Syafriafdi2019",
+          "Ndiung2021"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual Learning",
+          "Spatial Representation"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Training in Cultural Competency",
+        "definition": "Preparation of preservice teachers to address culturally diverse classrooms through responsive pedagogical strategies.",
+        "evidence": [
+          "[Min2023] explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices",
+          "[Wilson2017] preservice teachers used the resource to identify important learning and teaching practices"
+        ],
+        "articles": [
+          "Min2023",
+          "Wilson2017",
+          "Zhou2025",
+          "Zubainur2020"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Relational Teaching Practices",
+          "Community Engagement"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Technology-Enhanced Learning",
+        "definition": "Use of digital tools and game-based platforms to make abstract mathematical concepts tangible and culturally relevant.",
+        "evidence": [
+          "[Ng2025] integrates Minecraft: Education Edition with Padlet, Telegram, and YouTube",
+          "[Ng2025] game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance"
+        ],
+        "articles": [
+          "Ng2025",
+          "Supriadi2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "medium",
+        "related_concepts": [
+          "Digital Collaboration",
+          "Cultural Games"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Contextual Problem-Solving",
+        "definition": "Instructional focus on real-life scenarios and financial dilemmas to develop critical thinking and practical application skills.",
+        "evidence": [
+          "[Sawatzki2017] tasks involving unfamiliar, novel and imaginable problem contexts... can broaden students' horizons",
+          "[Zeljic2021] students solve problems without the use of visual-schematic representations"
+        ],
+        "articles": [
+          "Sawatzki2017",
+          "Zeljic2021",
+          "Salami2017"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Authentic Tasks",
+          "Financial Literacy"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Dominant themes center on cultural integration (ethnomathematics) and real-world application (RME). Teacher training and technology integration appear moderately. Limited evidence for sustainability/environmental integration.",
+    "grounding_notes": "Theme labels directly mirror terminology from abstracts (e.g., 'Ethnomathematics', 'RME'). Some articles overlap across themes (e.g., Permatasari2025 appears in both Ethnomathematics and RME). No inferred quotes used.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.79,
+      "total_hallucination_flags": 4,
+      "verification_details": [
+        {
+          "theme_name": "Ethnomathematics Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+              "score": 0.65,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Payadnya2025] the Balinese traditional counting system, “Wa Pat Nem Tus Dasa,” as a culturally embedded tool to enhance numeracy skills",
+              "score": 0.45,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Motseki2026",
+            "Payadnya2025",
+            "Nugraha2020",
+            "Owusu2023",
+            "Permatasari2025",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] Integrating ethnomathematics in clas...'",
+            "Quote not found in source texts (score=0.45): '[Payadnya2025] the Balinese traditional counting s...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education (RME)",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraheni2021] learning materials based on realistic mathematics education to enhance the problem solving skill",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Yilmaz2021] learning environment based on Realistic Mathematics Education",
+              "score": 0.88,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Putrawangsa2021] interventions employed the spatial representation of percentage... designed based on... Realistic Mathematics Education (RME)",
+              "score": 0.47,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Nugraheni2021",
+            "Putrawangsa2021",
+            "Yilmaz2021",
+            "Syafriafdi2019",
+            "Ndiung2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.47): '[Putrawangsa2021] interventions employed the spati...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Training in Cultural Competency",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Wilson2017] preservice teachers used the resource to identify important learning and teaching practices",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Min2023",
+            "Wilson2017",
+            "Zhou2025",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Technology-Enhanced Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Ng2025] integrates Minecraft: Education Edition with Padlet, Telegram, and YouTube",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Ng2025] game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Ng2025",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Contextual Problem-Solving",
+          "evidence_verified": [
+            {
+              "quote": "[Zeljic2021] students solve problems without the use of visual-schematic representations",
+              "score": 0.91,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Sawatzki2017] tasks involving unfamiliar, novel and imaginable problem contexts... can broaden students' horizons",
+              "score": 0.62,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Sawatzki2017",
+            "Zeljic2021",
+            "Salami2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.62), not verbatim: '[Sawatzki2017] tasks involving unfamiliar, novel a...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

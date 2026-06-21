@@ -1,0 +1,4237 @@
+{
+  "n_refs_analyzed": 1174,
+  "n_concepts": 1076,
+  "n_top_concepts": 30,
+  "top_concepts": [
+    {
+      "name": "Mathematics education",
+      "frequency": 796
+    },
+    {
+      "name": "Psychology",
+      "frequency": 685
+    },
+    {
+      "name": "Pedagogy",
+      "frequency": 448
+    },
+    {
+      "name": "Computer science",
+      "frequency": 397
+    },
+    {
+      "name": "Sociology",
+      "frequency": 289
+    },
+    {
+      "name": "Mathematics",
+      "frequency": 210
+    },
+    {
+      "name": "Context (archaeology)",
+      "frequency": 123
+    },
+    {
+      "name": "Curriculum",
+      "frequency": 117
+    },
+    {
+      "name": "Epistemology",
+      "frequency": 105
+    },
+    {
+      "name": "Cognitive psychology",
+      "frequency": 89
+    },
+    {
+      "name": "Teaching method",
+      "frequency": 87
+    },
+    {
+      "name": "Cognition",
+      "frequency": 84
+    },
+    {
+      "name": "Developmental psychology",
+      "frequency": 81
+    },
+    {
+      "name": "Political science",
+      "frequency": 79
+    },
+    {
+      "name": "Test (biology)",
+      "frequency": 77
+    },
+    {
+      "name": "Process (computing)",
+      "frequency": 71
+    },
+    {
+      "name": "Class (philosophy)",
+      "frequency": 59
+    },
+    {
+      "name": "Humanities",
+      "frequency": 59
+    },
+    {
+      "name": "Qualitative research",
+      "frequency": 58
+    },
+    {
+      "name": "Ethnomathematics",
+      "frequency": 57
+    },
+    {
+      "name": "Indigenous",
+      "frequency": 53
+    },
+    {
+      "name": "Perception",
+      "frequency": 51
+    },
+    {
+      "name": "Management science",
+      "frequency": 48
+    },
+    {
+      "name": "Teacher education",
+      "frequency": 46
+    },
+    {
+      "name": "Social psychology",
+      "frequency": 43
+    },
+    {
+      "name": "Task (project management)",
+      "frequency": 40
+    },
+    {
+      "name": "Perspective (graphical)",
+      "frequency": 39
+    },
+    {
+      "name": "Medical education",
+      "frequency": 39
+    },
+    {
+      "name": "Creativity",
+      "frequency": 39
+    },
+    {
+      "name": "Connected Mathematics",
+      "frequency": 38
+    }
+  ],
+  "rpys": {
+    "peak_years": [
+      1990,
+      1991,
+      1992,
+      1993,
+      1994,
+      1995,
+      2000,
+      2001,
+      2002,
+      2008,
+      2009,
+      2010,
+      2012,
+      2013,
+      2014,
+      2015,
+      2020,
+      2021,
+      2022
+    ],
+    "total_refs": 1174,
+    "year_range": [
+      1953,
+      2025
+    ],
+    "deviation_std": 0.48
+  },
+  "heatmap": {
+    "n_concepts": 30,
+    "year_range": [
+      1953,
+      2025
+    ]
+  },
+  "lifecycles": [
+    {
+      "concept": "Mathematics education",
+      "emergence_year": 1973,
+      "growth_year": 2000,
+      "peak_year": 2020,
+      "decline_year": 2022,
+      "last_year": 2025,
+      "total_refs": 796,
+      "max_annual": 53
+    },
+    {
+      "concept": "Psychology",
+      "emergence_year": 1953,
+      "growth_year": 2000,
+      "peak_year": 2019,
+      "decline_year": 2022,
+      "last_year": 2025,
+      "total_refs": 685,
+      "max_annual": 47
+    },
+    {
+      "concept": "Pedagogy",
+      "emergence_year": 1973,
+      "growth_year": 2000,
+      "peak_year": 2015,
+      "decline_year": 2022,
+      "last_year": 2025,
+      "total_refs": 448,
+      "max_annual": 28
+    },
+    {
+      "concept": "Computer science",
+      "emergence_year": 1972,
+      "growth_year": 1999,
+      "peak_year": 2020,
+      "decline_year": 2022,
+      "last_year": 2025,
+      "total_refs": 397,
+      "max_annual": 28
+    },
+    {
+      "concept": "Sociology",
+      "emergence_year": 1973,
+      "growth_year": 1996,
+      "peak_year": 2017,
+      "decline_year": 2021,
+      "last_year": 2025,
+      "total_refs": 289,
+      "max_annual": 19
+    },
+    {
+      "concept": "Mathematics",
+      "emergence_year": 1973,
+      "growth_year": 1995,
+      "peak_year": 2019,
+      "decline_year": 2022,
+      "last_year": 2025,
+      "total_refs": 210,
+      "max_annual": 17
+    },
+    {
+      "concept": "Context (archaeology)",
+      "emergence_year": 1980,
+      "growth_year": 2000,
+      "peak_year": 2009,
+      "decline_year": 2022,
+      "last_year": 2024,
+      "total_refs": 123,
+      "max_annual": 11
+    },
+    {
+      "concept": "Curriculum",
+      "emergence_year": 1976,
+      "growth_year": 2000,
+      "peak_year": 2014,
+      "decline_year": 2021,
+      "last_year": 2024,
+      "total_refs": 117,
+      "max_annual": 11
+    },
+    {
+      "concept": "Epistemology",
+      "emergence_year": 1953,
+      "growth_year": 1992,
+      "peak_year": 2013,
+      "decline_year": 2021,
+      "last_year": 2024,
+      "total_refs": 105,
+      "max_annual": 8
+    },
+    {
+      "concept": "Cognitive psychology",
+      "emergence_year": 1953,
+      "growth_year": 1996,
+      "peak_year": 2014,
+      "decline_year": 2020,
+      "last_year": 2024,
+      "total_refs": 89,
+      "max_annual": 8
+    },
+    {
+      "concept": "Teaching method",
+      "emergence_year": 1986,
+      "growth_year": 2000,
+      "peak_year": 2014,
+      "decline_year": 2020,
+      "last_year": 2025,
+      "total_refs": 87,
+      "max_annual": 7
+    },
+    {
+      "concept": "Cognition",
+      "emergence_year": 1982,
+      "growth_year": 1999,
+      "peak_year": 2019,
+      "decline_year": 2020,
+      "last_year": 2024,
+      "total_refs": 84,
+      "max_annual": 11
+    },
+    {
+      "concept": "Developmental psychology",
+      "emergence_year": 1979,
+      "growth_year": 2000,
+      "peak_year": 2020,
+      "decline_year": 2021,
+      "last_year": 2024,
+      "total_refs": 81,
+      "max_annual": 8
+    },
+    {
+      "concept": "Political science",
+      "emergence_year": 1973,
+      "growth_year": 1999,
+      "peak_year": 2014,
+      "decline_year": 2022,
+      "last_year": 2024,
+      "total_refs": 79,
+      "max_annual": 7
+    },
+    {
+      "concept": "Test (biology)",
+      "emergence_year": 1978,
+      "growth_year": 2010,
+      "peak_year": 2018,
+      "decline_year": 2022,
+      "last_year": 2023,
+      "total_refs": 77,
+      "max_annual": 11
+    }
+  ],
+  "seminal_works": {
+    "n_rows": 419,
+    "rows": [
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Katz",
+        "title": "Perspectives on Early Childhood Education∗",
+        "cited_by_count": 22,
+        "openalex_id": "https://openalex.org/W2054829766"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "O'Daffer",
+        "title": "A Case and Techniques for Estimation: Estimation Experiences in Elementary Schoo",
+        "cited_by_count": 21,
+        "openalex_id": "https://openalex.org/W322863850"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Williams",
+        "title": "The development of a modern mathematics curriculum in Africa",
+        "cited_by_count": 7,
+        "openalex_id": "https://openalex.org/W59467493"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17802,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Creswell",
+        "title": "Qualitative inquiry and research design: choosing among five traditions.",
+        "cited_by_count": 18671,
+        "openalex_id": "https://openalex.org/W2028954902"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Fraenkel",
+        "title": "How to Design and Evaluate Research in Education",
+        "cited_by_count": 13428,
+        "openalex_id": "https://openalex.org/W1493632016"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Bransford",
+        "title": "How people learn: Brain, mind, experience, and school.",
+        "cited_by_count": 12898,
+        "openalex_id": "https://openalex.org/W1761828760"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25673,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Engeström",
+        "title": "Expansive Learning at Work: Toward an activity theoretical reconceptualization",
+        "cited_by_count": 4836,
+        "openalex_id": "https://openalex.org/W2139894798"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Lester",
+        "title": "Second Handbook of Research on Mathematics Teaching and Learning.",
+        "cited_by_count": 3095,
+        "openalex_id": "https://openalex.org/W3196493418"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Phelan",
+        "title": "Case study research: design and methods",
+        "cited_by_count": 21946,
+        "openalex_id": "https://openalex.org/W2133766618"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Sekar",
+        "title": "Journal of Education and Practice",
+        "cited_by_count": 2725,
+        "openalex_id": "https://openalex.org/W4214756639"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Akkuş",
+        "title": "The Common Core State Standards for Mathematics",
+        "cited_by_count": 2531,
+        "openalex_id": "https://openalex.org/W2097330897"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Czarnocha",
+        "title": "Philosophy of Mathematics Education",
+        "cited_by_count": 880,
+        "openalex_id": "https://openalex.org/W2067822693"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Unknown",
+        "title": "Journal of Turkish Science Education",
+        "cited_by_count": 582,
+        "openalex_id": "https://openalex.org/W2971573945"
+      },
+      {
+        "concept": "Mathematics education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hidayati",
+        "title": "Exploring the Implementation of Local Wisdom-Based Character Education among Ind",
+        "cited_by_count": 233,
+        "openalex_id": "https://openalex.org/W3011092114"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Miller",
+        "title": "The magical number seven, plus or minus two: Some limits on our capacity for pro",
+        "cited_by_count": 17237,
+        "openalex_id": "https://openalex.org/W2579555219"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1950s",
+        "year": 1953,
+        "first_author": "Skiff",
+        "title": "Concept formation and education",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2015457093"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1960s",
+        "year": 1966,
+        "first_author": "McGuire",
+        "title": "Toward a Theory of Instruction",
+        "cited_by_count": 2960,
+        "openalex_id": "https://openalex.org/W2320084995"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53847,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Lawshe",
+        "title": "A QUANTITATIVE APPROACH TO CONTENT VALIDITY<sup>1</sup>",
+        "cited_by_count": 6520,
+        "openalex_id": "https://openalex.org/W1998623504"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Halliday",
+        "title": "Language As Social Semiotic",
+        "cited_by_count": 2701,
+        "openalex_id": "https://openalex.org/W3127032894"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1983,
+        "first_author": "Kolb",
+        "title": "Experiential Learning : Experience as the Source of Learning and Development",
+        "cited_by_count": 33419,
+        "openalex_id": "https://openalex.org/W2170644967"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17802,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Qualitative Data Analysis: An Expanded Sourcebook",
+        "cited_by_count": 45602,
+        "openalex_id": "https://openalex.org/W1556808170"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Bloch",
+        "title": "Situated Learning: Legitimate Peripheral Participation.",
+        "cited_by_count": 39771,
+        "openalex_id": "https://openalex.org/W2116199508"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31166,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 171356,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Hsieh",
+        "title": "Three Approaches to Qualitative Content Analysis",
+        "cited_by_count": 42463,
+        "openalex_id": "https://openalex.org/W2142225512"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Cohen",
+        "title": "Research Methods in Education",
+        "cited_by_count": 19915,
+        "openalex_id": "https://openalex.org/W1542932561"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Phelan",
+        "title": "Case study research: design and methods",
+        "cited_by_count": 21946,
+        "openalex_id": "https://openalex.org/W2133766618"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Gibson",
+        "title": "The Ecological Approach to Visual Perception",
+        "cited_by_count": 8716,
+        "openalex_id": "https://openalex.org/W4301141993"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Wuetherick",
+        "title": "Basics of Qualitative Research: Techniques and Procedures for Developing Grounde",
+        "cited_by_count": 8418,
+        "openalex_id": "https://openalex.org/W1615506555"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Unknown",
+        "title": "Journal of Turkish Science Education",
+        "cited_by_count": 582,
+        "openalex_id": "https://openalex.org/W2971573945"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kovach",
+        "title": "Conversation Method in Indigenous Research",
+        "cited_by_count": 569,
+        "openalex_id": "https://openalex.org/W1557346151"
+      },
+      {
+        "concept": "Psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hidayati",
+        "title": "Exploring the Implementation of Local Wisdom-Based Character Education among Ind",
+        "cited_by_count": 233,
+        "openalex_id": "https://openalex.org/W3011092114"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Corwin",
+        "title": "School Teacher: A Sociological Study.",
+        "cited_by_count": 6416,
+        "openalex_id": "https://openalex.org/W2033399268"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Katz",
+        "title": "Perspectives on Early Childhood Education∗",
+        "cited_by_count": 22,
+        "openalex_id": "https://openalex.org/W2054829766"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Williams",
+        "title": "The development of a modern mathematics curriculum in Africa",
+        "cited_by_count": 7,
+        "openalex_id": "https://openalex.org/W59467493"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17802,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31166,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Creswell",
+        "title": "Qualitative inquiry and research design: choosing among five traditions.",
+        "cited_by_count": 18671,
+        "openalex_id": "https://openalex.org/W2028954902"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Bransford",
+        "title": "How people learn: Brain, mind, experience, and school.",
+        "cited_by_count": 12898,
+        "openalex_id": "https://openalex.org/W1761828760"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Cummins",
+        "title": "Language, Power And Pedagogy: Bilingual Children in the Crossfire",
+        "cited_by_count": 3136,
+        "openalex_id": "https://openalex.org/W1535304529"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Lester",
+        "title": "Second Handbook of Research on Mathematics Teaching and Learning.",
+        "cited_by_count": 3095,
+        "openalex_id": "https://openalex.org/W3196493418"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2692,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Phelan",
+        "title": "Case study research: design and methods",
+        "cited_by_count": 21946,
+        "openalex_id": "https://openalex.org/W2133766618"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Paris",
+        "title": "Culturally Sustaining Pedagogy",
+        "cited_by_count": 3021,
+        "openalex_id": "https://openalex.org/W2110218280"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Akkuş",
+        "title": "The Common Core State Standards for Mathematics",
+        "cited_by_count": 2531,
+        "openalex_id": "https://openalex.org/W2097330897"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hidayati",
+        "title": "Exploring the Implementation of Local Wisdom-Based Character Education among Ind",
+        "cited_by_count": 233,
+        "openalex_id": "https://openalex.org/W3011092114"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Gagnon",
+        "title": "South African Journal of Childhood Education",
+        "cited_by_count": 165,
+        "openalex_id": "https://openalex.org/W3214790949"
+      },
+      {
+        "concept": "Pedagogy",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Prahmana",
+        "title": "LEARNING GEOMETRY AND VALUES FROM PATTERNS: ETHNOMATHEMATICS ON THE BATIK PATTER",
+        "cited_by_count": 162,
+        "openalex_id": "https://openalex.org/W3111024888"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1972,
+        "first_author": "Ary",
+        "title": "Introduction to research in education",
+        "cited_by_count": 7491,
+        "openalex_id": "https://openalex.org/W1590937613"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Lawshe",
+        "title": "A QUANTITATIVE APPROACH TO CONTENT VALIDITY<sup>1</sup>",
+        "cited_by_count": 6520,
+        "openalex_id": "https://openalex.org/W1998623504"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Freudenthal",
+        "title": "Mathematics Today",
+        "cited_by_count": 112,
+        "openalex_id": "https://openalex.org/W4206147605"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Yin",
+        "title": "Case Study Research: Design and Methods",
+        "cited_by_count": 74924,
+        "openalex_id": "https://openalex.org/W1527311855"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1981,
+        "first_author": "Fornell",
+        "title": "Evaluating Structural Equation Models with Unobservable Variables and Measuremen",
+        "cited_by_count": 64141,
+        "openalex_id": "https://openalex.org/W4235678817"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Lincoln",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "cited_by_count": 3450,
+        "openalex_id": "https://openalex.org/W1997084088"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Strauss",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 38908,
+        "openalex_id": "https://openalex.org/W1658908529"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Fraenkel",
+        "title": "How to Design and Evaluate Research in Education",
+        "cited_by_count": 13428,
+        "openalex_id": "https://openalex.org/W1493632016"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Bransford",
+        "title": "How people learn: Brain, mind, experience, and school.",
+        "cited_by_count": 12898,
+        "openalex_id": "https://openalex.org/W1761828760"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Hsieh",
+        "title": "Three Approaches to Qualitative Content Analysis",
+        "cited_by_count": 42463,
+        "openalex_id": "https://openalex.org/W2142225512"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25673,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Anderson",
+        "title": "A taxonomy for learning, teaching, and assessing : a revision of Bloom's taxonom",
+        "cited_by_count": 14021,
+        "openalex_id": "https://openalex.org/W2116817443"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "ภู่พันธ์",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 12929,
+        "openalex_id": "https://openalex.org/W3013171296"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Cai",
+        "title": "Influence of partially known parameter on flaw characterization in Eddy Current ",
+        "cited_by_count": 12188,
+        "openalex_id": "https://openalex.org/W2033815440"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Konsman",
+        "title": "A Coupled Food Security and Refugee Movement Model for the South Sudan Conflict",
+        "cited_by_count": 11457,
+        "openalex_id": "https://openalex.org/W4391285994"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2025,
+        "first_author": "Saldaña",
+        "title": "The Coding Manual for Qualitative Researchers",
+        "cited_by_count": 17863,
+        "openalex_id": "https://openalex.org/W1803273808"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Pereira",
+        "title": "Suspending OpenMP Tasks on Asynchronous Events: Extending the Taskwait Construct",
+        "cited_by_count": 12930,
+        "openalex_id": "https://openalex.org/W4381304672"
+      },
+      {
+        "concept": "Computer science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Unknown",
+        "title": "Journal of Turkish Science Education",
+        "cited_by_count": 582,
+        "openalex_id": "https://openalex.org/W2971573945"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Colson",
+        "title": "The Interpretation of Cultures: Selected Essays.",
+        "cited_by_count": 9172,
+        "openalex_id": "https://openalex.org/W2064468954"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Corwin",
+        "title": "School Teacher: A Sociological Study.",
+        "cited_by_count": 6416,
+        "openalex_id": "https://openalex.org/W2033399268"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Katz",
+        "title": "Perspectives on Early Childhood Education∗",
+        "cited_by_count": 22,
+        "openalex_id": "https://openalex.org/W2054829766"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 4378,
+        "openalex_id": "https://openalex.org/W4246284991"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Qualitative Data Analysis: An Expanded Sourcebook",
+        "cited_by_count": 45602,
+        "openalex_id": "https://openalex.org/W1556808170"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Creswell",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 35400,
+        "openalex_id": "https://openalex.org/W1714723801"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31166,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 171356,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Arikunto",
+        "title": "Prosedur Penelitian Suatu Pendekatan Praktik",
+        "cited_by_count": 22133,
+        "openalex_id": "https://openalex.org/W593898368"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Bowen",
+        "title": "Document Analysis as a Qualitative Research Method",
+        "cited_by_count": 10786,
+        "openalex_id": "https://openalex.org/W1983981789"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Phelan",
+        "title": "Case study research: design and methods",
+        "cited_by_count": 21946,
+        "openalex_id": "https://openalex.org/W2133766618"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Wuetherick",
+        "title": "Basics of Qualitative Research: Techniques and Procedures for Developing Grounde",
+        "cited_by_count": 8418,
+        "openalex_id": "https://openalex.org/W1615506555"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Unknown",
+        "title": "Ethnographic Interview",
+        "cited_by_count": 8309,
+        "openalex_id": "https://openalex.org/W1495403436"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Czarnocha",
+        "title": "Philosophy of Mathematics Education",
+        "cited_by_count": 880,
+        "openalex_id": "https://openalex.org/W2067822693"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kovach",
+        "title": "Conversation Method in Indigenous Research",
+        "cited_by_count": 569,
+        "openalex_id": "https://openalex.org/W1557346151"
+      },
+      {
+        "concept": "Sociology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hidayati",
+        "title": "Exploring the Implementation of Local Wisdom-Based Character Education among Ind",
+        "cited_by_count": 233,
+        "openalex_id": "https://openalex.org/W3011092114"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Freudenthal",
+        "title": "Mathematics Today",
+        "cited_by_count": 112,
+        "openalex_id": "https://openalex.org/W4206147605"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "O'Daffer",
+        "title": "A Case and Techniques for Estimation: Estimation Experiences in Elementary Schoo",
+        "cited_by_count": 21,
+        "openalex_id": "https://openalex.org/W322863850"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1980s",
+        "year": 1981,
+        "first_author": "Fornell",
+        "title": "Evaluating Structural Equation Models with Unobservable Variables and Measuremen",
+        "cited_by_count": 64141,
+        "openalex_id": "https://openalex.org/W4235678817"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "D’Ambrósio",
+        "title": "Ethnomathematics and its Place in the History and Pedagogy of Mathematics.",
+        "cited_by_count": 944,
+        "openalex_id": "https://openalex.org/W316331165"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Ormell",
+        "title": "Speaking Mathematically: Communication in Mathematics Classrooms",
+        "cited_by_count": 573,
+        "openalex_id": "https://openalex.org/W2057766469"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Ma",
+        "title": "Knowing and Teaching Elementary Mathematics",
+        "cited_by_count": 1314,
+        "openalex_id": "https://openalex.org/W4210905880"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Gravemeijer",
+        "title": "Developing realistic mathematics education",
+        "cited_by_count": 865,
+        "openalex_id": "https://openalex.org/W615212684"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Gravemeijer",
+        "title": "How Emergent Models May Foster the Constitution of Formal Mathematics",
+        "cited_by_count": 439,
+        "openalex_id": "https://openalex.org/W2013205797"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Čížek",
+        "title": "Designing and Conducting Mixed Methods Research",
+        "cited_by_count": 727,
+        "openalex_id": "https://openalex.org/W1489835146"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Freudenthal",
+        "title": "Revisiting Mathematics Education",
+        "cited_by_count": 701,
+        "openalex_id": "https://openalex.org/W3177317345"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Bonett",
+        "title": "Sample Size Requirements for Testing and Estimating Coefficient Alpha",
+        "cited_by_count": 538,
+        "openalex_id": "https://openalex.org/W2076026228"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Konsman",
+        "title": "A Coupled Food Security and Refugee Movement Model for the South Sudan Conflict",
+        "cited_by_count": 11457,
+        "openalex_id": "https://openalex.org/W4391285994"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Etikan",
+        "title": "Comparison of Convenience Sampling and Purposive Sampling",
+        "cited_by_count": 9796,
+        "openalex_id": "https://openalex.org/W2239306219"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Akkuş",
+        "title": "The Common Core State Standards for Mathematics",
+        "cited_by_count": 2531,
+        "openalex_id": "https://openalex.org/W2097330897"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Poçan",
+        "title": "The Effects of Mobile Technology on Learning Performance and Motivation in Mathe",
+        "cited_by_count": 53,
+        "openalex_id": "https://openalex.org/W4283810210"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Skovsmose",
+        "title": "Critical Mathematics Education",
+        "cited_by_count": 36,
+        "openalex_id": "https://openalex.org/W2176276378"
+      },
+      {
+        "concept": "Mathematics",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Ekawati",
+        "title": "PRIMARY STUDENTS’ MATHEMATICAL LITERACY: A CASE STUDY",
+        "cited_by_count": 31,
+        "openalex_id": "https://openalex.org/W3006274592"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "Carraher",
+        "title": "Mathematics in the streets and in schools",
+        "cited_by_count": 1051,
+        "openalex_id": "https://openalex.org/W2135969753"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Borasi",
+        "title": "On the nature of problems",
+        "cited_by_count": 61,
+        "openalex_id": "https://openalex.org/W1532201046"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Strauss",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 38908,
+        "openalex_id": "https://openalex.org/W1658908529"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Morse",
+        "title": "Qualitative data analysis (2nd ed)",
+        "cited_by_count": 5609,
+        "openalex_id": "https://openalex.org/W2058352751"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Gordon",
+        "title": "Affirming Diversity: The Sociopolitical Context of Multicultural Education.",
+        "cited_by_count": 3475,
+        "openalex_id": "https://openalex.org/W2006526864"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Hsieh",
+        "title": "Three Approaches to Qualitative Content Analysis",
+        "cited_by_count": 42463,
+        "openalex_id": "https://openalex.org/W2142225512"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Bowen",
+        "title": "Document Analysis as a Qualitative Research Method",
+        "cited_by_count": 10786,
+        "openalex_id": "https://openalex.org/W1983981789"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Corbin",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 7702,
+        "openalex_id": "https://openalex.org/W3022452870"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Anderson",
+        "title": "Design-Based Research",
+        "cited_by_count": 1974,
+        "openalex_id": "https://openalex.org/W2132242306"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Simamora",
+        "title": "Improving Students’ Mathematical Problem Solving Ability and Self-Efficacy throu",
+        "cited_by_count": 326,
+        "openalex_id": "https://openalex.org/W2903560572"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Pantić",
+        "title": "Developing teachers as agents of inclusion and social justice",
+        "cited_by_count": 325,
+        "openalex_id": "https://openalex.org/W1898948438"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Fredriksen",
+        "title": "Exploring Realistic Mathematics Education in a Flipped Classroom Context at the ",
+        "cited_by_count": 49,
+        "openalex_id": "https://openalex.org/W3004323132"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Kokka",
+        "title": "Toward a Theory of Affective Pedagogical Goals for Social Justice Mathematics",
+        "cited_by_count": 45,
+        "openalex_id": "https://openalex.org/W4280640346"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Williams",
+        "title": "The development of a modern mathematics curriculum in Africa",
+        "cited_by_count": 7,
+        "openalex_id": "https://openalex.org/W59467493"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Cuevas",
+        "title": "Mathematics Learning in English as a Second Language",
+        "cited_by_count": 125,
+        "openalex_id": "https://openalex.org/W2056553259"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Bishop",
+        "title": "The Interactions of Mathematics Education with Culture",
+        "cited_by_count": 30,
+        "openalex_id": "https://openalex.org/W2155744225"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1980s",
+        "year": 1980,
+        "first_author": "Davies",
+        "title": "On highest common factor and least common multiple in the secondary school mathe",
+        "cited_by_count": 2,
+        "openalex_id": "https://openalex.org/W1971132869"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Bransford",
+        "title": "How people learn: Brain, mind, experience, and school.",
+        "cited_by_count": 12898,
+        "openalex_id": "https://openalex.org/W1761828760"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Kagan",
+        "title": "Implication of Research on Teacher Belief",
+        "cited_by_count": 1853,
+        "openalex_id": "https://openalex.org/W2006148913"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Cronin‐Jones",
+        "title": "Science teacher beliefs and their influence on curriculum implementation: Two ca",
+        "cited_by_count": 361,
+        "openalex_id": "https://openalex.org/W1988885974"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Guskey",
+        "title": "What Makes Professional Development Effective?",
+        "cited_by_count": 840,
+        "openalex_id": "https://openalex.org/W2025882631"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Gutstein",
+        "title": "Reading and Writing the World with Mathematics: Toward a Pedagogy for Social Jus",
+        "cited_by_count": 773,
+        "openalex_id": "https://openalex.org/W648235829"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Heuvel‐Panhuizen",
+        "title": "The didactical use of models in realistic mathematics education: An example from",
+        "cited_by_count": 497,
+        "openalex_id": "https://openalex.org/W1991260663"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Heleta",
+        "title": "Decolonisation of higher education: Dismantling epistemic violence and Eurocentr",
+        "cited_by_count": 537,
+        "openalex_id": "https://openalex.org/W2535001570"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Flewitt",
+        "title": "New directions for early literacy in a digital age: The iPad",
+        "cited_by_count": 352,
+        "openalex_id": "https://openalex.org/W2105785021"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Tambychik",
+        "title": "Students’ Difficulties in Mathematics Problem-Solving: What do they Say?",
+        "cited_by_count": 304,
+        "openalex_id": "https://openalex.org/W1966657029"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Maskur",
+        "title": "The Effectiveness of Problem Based Learning and Aptitude Treatment Interaction i",
+        "cited_by_count": 192,
+        "openalex_id": "https://openalex.org/W3024044401"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Curriculum",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Mania",
+        "title": "Teachers’ Perception toward the Use of Ethnomathematics Approach in Teaching Mat",
+        "cited_by_count": 79,
+        "openalex_id": "https://openalex.org/W3136914647"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1950s",
+        "year": 1953,
+        "first_author": "Skiff",
+        "title": "Concept formation and education",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2015457093"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53847,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1975,
+        "first_author": "Colson",
+        "title": "The Interpretation of Cultures: Selected Essays.",
+        "cited_by_count": 9172,
+        "openalex_id": "https://openalex.org/W2064468954"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Corwin",
+        "title": "School Teacher: A Sociological Study.",
+        "cited_by_count": 6416,
+        "openalex_id": "https://openalex.org/W2033399268"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Lincoln",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "cited_by_count": 3450,
+        "openalex_id": "https://openalex.org/W1997084088"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Creswell",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 35400,
+        "openalex_id": "https://openalex.org/W1714723801"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Creswell",
+        "title": "Qualitative inquiry and research design: choosing among five traditions.",
+        "cited_by_count": 18671,
+        "openalex_id": "https://openalex.org/W2028954902"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Sfard",
+        "title": "On Two Metaphors for Learning and the Dangers of Choosing Just One",
+        "cited_by_count": 3534,
+        "openalex_id": "https://openalex.org/W2152597554"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 171356,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Engeström",
+        "title": "Expansive Learning at Work: Toward an activity theoretical reconceptualization",
+        "cited_by_count": 4836,
+        "openalex_id": "https://openalex.org/W2139894798"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Creswell",
+        "title": "Qualitative Research Designs",
+        "cited_by_count": 2994,
+        "openalex_id": "https://openalex.org/W2119797181"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Glaser",
+        "title": "The Discovery of Grounded Theory",
+        "cited_by_count": 8400,
+        "openalex_id": "https://openalex.org/W4299588845"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Flick",
+        "title": "The SAGE Handbook of Qualitative Data Analysis",
+        "cited_by_count": 2346,
+        "openalex_id": "https://openalex.org/W436832653"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tie",
+        "title": "Grounded theory research: A design framework for novice researchers",
+        "cited_by_count": 1772,
+        "openalex_id": "https://openalex.org/W2906994370"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Czarnocha",
+        "title": "Philosophy of Mathematics Education",
+        "cited_by_count": 880,
+        "openalex_id": "https://openalex.org/W2067822693"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kovach",
+        "title": "Conversation Method in Indigenous Research",
+        "cited_by_count": 569,
+        "openalex_id": "https://openalex.org/W1557346151"
+      },
+      {
+        "concept": "Epistemology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Prahmana",
+        "title": "LEARNING GEOMETRY AND VALUES FROM PATTERNS: ETHNOMATHEMATICS ON THE BATIK PATTER",
+        "cited_by_count": 162,
+        "openalex_id": "https://openalex.org/W3111024888"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1950s",
+        "year": 1956,
+        "first_author": "Miller",
+        "title": "The magical number seven, plus or minus two: Some limits on our capacity for pro",
+        "cited_by_count": 17237,
+        "openalex_id": "https://openalex.org/W2579555219"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1950s",
+        "year": 1953,
+        "first_author": "Skiff",
+        "title": "Concept formation and education",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2015457093"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53847,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Hocevar",
+        "title": "Ideational fluency as a confounding factor in the measurement of originality.",
+        "cited_by_count": 222,
+        "openalex_id": "https://openalex.org/W2060213942"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Krashen",
+        "title": "We Acquire Vocabulary and Spelling by Reading: Additional Evidence for the Input",
+        "cited_by_count": 292,
+        "openalex_id": "https://openalex.org/W4253122335"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Vercnaud",
+        "title": "Cognitive and Developmental Psychology and Research in Mathematics Education: so",
+        "cited_by_count": 88,
+        "openalex_id": "https://openalex.org/W2463654833"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Hegarty",
+        "title": "Types of visual–spatial representations and mathematical problem solving.",
+        "cited_by_count": 616,
+        "openalex_id": "https://openalex.org/W2161253280"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Geary",
+        "title": "Sexual selection and sex differences in mathematical abilities",
+        "cited_by_count": 323,
+        "openalex_id": "https://openalex.org/W1998516725"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Moreno",
+        "title": "Multimedia-Supported Metaphors for Meaning Making in Mathematics",
+        "cited_by_count": 143,
+        "openalex_id": "https://openalex.org/W2070431385"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Aınsworth",
+        "title": "DeFT: A conceptual framework for considering learning with multiple representati",
+        "cited_by_count": 1542,
+        "openalex_id": "https://openalex.org/W2102099172"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Goldstone",
+        "title": "The Transfer of Scientific Principles Using Concrete and Idealized Simulations",
+        "cited_by_count": 444,
+        "openalex_id": "https://openalex.org/W2027429247"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Geary",
+        "title": "Sex Differences in Spatial Cognition, Computational Fluency, and Arithmetical Re",
+        "cited_by_count": 312,
+        "openalex_id": "https://openalex.org/W2027732696"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Gibson",
+        "title": "The Ecological Approach to Visual Perception",
+        "cited_by_count": 8716,
+        "openalex_id": "https://openalex.org/W4301141993"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Markus",
+        "title": "Cultures and Selves",
+        "cited_by_count": 1507,
+        "openalex_id": "https://openalex.org/W2122801086"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "Divergent Thinking as an Indicator of Creative Potential",
+        "cited_by_count": 1282,
+        "openalex_id": "https://openalex.org/W2019602329"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Atit",
+        "title": "Examining the relations between spatial skills and mathematical performance: A m",
+        "cited_by_count": 129,
+        "openalex_id": "https://openalex.org/W3212727942"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Fuchs",
+        "title": "Closing the word-problem achievement gap in first grade: Schema-based word-probl",
+        "cited_by_count": 92,
+        "openalex_id": "https://openalex.org/W3008198869"
+      },
+      {
+        "concept": "Cognitive psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Wu",
+        "title": "A Systematic Review of Creativity-Related Studies Applying the Remote Associates",
+        "cited_by_count": 77,
+        "openalex_id": "https://openalex.org/W3094561493"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Shulman",
+        "title": "Those Who Understand: Knowledge Growth in Teaching",
+        "cited_by_count": 17802,
+        "openalex_id": "https://openalex.org/W2140369176"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Shulman",
+        "title": "Knowledge and Teaching:Foundations of the New Reform",
+        "cited_by_count": 16171,
+        "openalex_id": "https://openalex.org/W2153000380"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Moll",
+        "title": "Funds of knowledge for teaching: Using a qualitative approach to connect homes a",
+        "cited_by_count": 6963,
+        "openalex_id": "https://openalex.org/W2115114178"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Cronin‐Jones",
+        "title": "Science teacher beliefs and their influence on curriculum implementation: Two ca",
+        "cited_by_count": 361,
+        "openalex_id": "https://openalex.org/W1988885974"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Tate",
+        "title": "Returning to the root: A culturally relevant approach to mathematics pedagogy",
+        "cited_by_count": 325,
+        "openalex_id": "https://openalex.org/W2163358476"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2692,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Unknown",
+        "title": "The Teaching Gap: Best Ideas from the World's Teachers for Improving Education i",
+        "cited_by_count": 2560,
+        "openalex_id": "https://openalex.org/W1489358524"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Howard",
+        "title": "Culturally Relevant Pedagogy: Ingredients for Critical Teacher Reflection",
+        "cited_by_count": 912,
+        "openalex_id": "https://openalex.org/W2112270402"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Aguirre",
+        "title": "Making culturally responsive mathematics teaching explicit: a lesson analysis to",
+        "cited_by_count": 182,
+        "openalex_id": "https://openalex.org/W2066391064"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Leonard",
+        "title": "The Nuances and Complexities of Teaching Mathematics for Cultural Relevance and ",
+        "cited_by_count": 177,
+        "openalex_id": "https://openalex.org/W2104325850"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Florea",
+        "title": "Critical Thinking in Elementary School Children",
+        "cited_by_count": 169,
+        "openalex_id": "https://openalex.org/W238044813"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Yayuk",
+        "title": "Primary School Students’ Creative Thinking Skills in Mathematics Problem Solving",
+        "cited_by_count": 106,
+        "openalex_id": "https://openalex.org/W3043467764"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Fischer",
+        "title": "Pre-service teachers’ beliefs about multilingualism in school: an evaluation of ",
+        "cited_by_count": 46,
+        "openalex_id": "https://openalex.org/W3010757592"
+      },
+      {
+        "concept": "Teaching method",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Setiawan",
+        "title": "Multiple Intelligences-based Creative Curriculum: The Best Practice",
+        "cited_by_count": 35,
+        "openalex_id": "https://openalex.org/W3040774023"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 12851,
+        "openalex_id": "https://openalex.org/W2164599981"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Brown",
+        "title": "Situated Cognition and the Culture of Learning",
+        "cited_by_count": 1939,
+        "openalex_id": "https://openalex.org/W4229996701"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1980s",
+        "year": 1982,
+        "first_author": "Vercnaud",
+        "title": "Cognitive and Developmental Psychology and Research in Mathematics Education: so",
+        "cited_by_count": 88,
+        "openalex_id": "https://openalex.org/W2463654833"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Cobb",
+        "title": "Where Is the Mind? Constructivist and Sociocultural Perspectives on Mathematical",
+        "cited_by_count": 1096,
+        "openalex_id": "https://openalex.org/W2141672108"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Henningsen",
+        "title": "Mathematical Tasks and Student Cognition: Classroom-Based Factors That Support a",
+        "cited_by_count": 867,
+        "openalex_id": "https://openalex.org/W2108631389"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Hegarty",
+        "title": "Types of visual–spatial representations and mathematical problem solving.",
+        "cited_by_count": 616,
+        "openalex_id": "https://openalex.org/W2161253280"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Anderson",
+        "title": "A taxonomy for learning, teaching, and assessing : a revision of Bloom's taxonom",
+        "cited_by_count": 14021,
+        "openalex_id": "https://openalex.org/W2116817443"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Deary",
+        "title": "Intelligence and educational achievement",
+        "cited_by_count": 1679,
+        "openalex_id": "https://openalex.org/W1992354224"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Aınsworth",
+        "title": "DeFT: A conceptual framework for considering learning with multiple representati",
+        "cited_by_count": 1542,
+        "openalex_id": "https://openalex.org/W2102099172"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Markus",
+        "title": "Cultures and Selves",
+        "cited_by_count": 1507,
+        "openalex_id": "https://openalex.org/W2122801086"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Siegler",
+        "title": "Fractions: the new frontier for theories of numerical development",
+        "cited_by_count": 335,
+        "openalex_id": "https://openalex.org/W2153200622"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Batlolona",
+        "title": "How Does Realistic Mathematics Education (RME) Improve Students’ Mathematics Cog",
+        "cited_by_count": 316,
+        "openalex_id": "https://openalex.org/W2755774768"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Son",
+        "title": "STUDENTS’ MATHEMATICAL PROBLEM-SOLVING ABILITY BASED ON TEACHING MODELS INTERVEN",
+        "cited_by_count": 90,
+        "openalex_id": "https://openalex.org/W3016094565"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Wu",
+        "title": "A Systematic Review of Creativity-Related Studies Applying the Remote Associates",
+        "cited_by_count": 77,
+        "openalex_id": "https://openalex.org/W3094561493"
+      },
+      {
+        "concept": "Cognition",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Weiss",
+        "title": "On the Trail of Creativity: Dimensionality of Divergent Thinking and its Relatio",
+        "cited_by_count": 73,
+        "openalex_id": "https://openalex.org/W3044846350"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Hocevar",
+        "title": "Ideational fluency as a confounding factor in the measurement of originality.",
+        "cited_by_count": 222,
+        "openalex_id": "https://openalex.org/W2060213942"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1980s",
+        "year": 1983,
+        "first_author": "Dusek",
+        "title": "The bases of teacher expectancies: A meta-analysis.",
+        "cited_by_count": 296,
+        "openalex_id": "https://openalex.org/W2033816022"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Valencia",
+        "title": "The School Achievement of Minority Children: New Perspectives",
+        "cited_by_count": 291,
+        "openalex_id": "https://openalex.org/W4236316364"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Geary",
+        "title": "Sexual selection and sex differences in mathematical abilities",
+        "cited_by_count": 323,
+        "openalex_id": "https://openalex.org/W1998516725"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Boaler",
+        "title": "When Do Girls Prefer Football to Fashion? An analysis of female underachievement",
+        "cited_by_count": 132,
+        "openalex_id": "https://openalex.org/W2093525949"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Vecchi",
+        "title": "Gender differences in visuo-spatial processing: The importance of distinguishing",
+        "cited_by_count": 112,
+        "openalex_id": "https://openalex.org/W2023580329"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Deary",
+        "title": "Intelligence and educational achievement",
+        "cited_by_count": 1679,
+        "openalex_id": "https://openalex.org/W1992354224"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Wolfradt",
+        "title": "Individual differences in creativity: personality, story writing, and hobbies",
+        "cited_by_count": 323,
+        "openalex_id": "https://openalex.org/W2041351660"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Geary",
+        "title": "Sex Differences in Spatial Cognition, Computational Fluency, and Arithmetical Re",
+        "cited_by_count": 312,
+        "openalex_id": "https://openalex.org/W2027732696"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Dowker",
+        "title": "Mathematics Anxiety: What Have We Learned in 60 Years?",
+        "cited_by_count": 737,
+        "openalex_id": "https://openalex.org/W2344106790"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Flewitt",
+        "title": "New directions for early literacy in a digital age: The iPad",
+        "cited_by_count": 352,
+        "openalex_id": "https://openalex.org/W2105785021"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Mix",
+        "title": "Separate but correlated: The latent structure of space and mathematics across de",
+        "cited_by_count": 285,
+        "openalex_id": "https://openalex.org/W2507458244"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Gagnon",
+        "title": "South African Journal of Childhood Education",
+        "cited_by_count": 165,
+        "openalex_id": "https://openalex.org/W3214790949"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Atit",
+        "title": "Examining the relations between spatial skills and mathematical performance: A m",
+        "cited_by_count": 129,
+        "openalex_id": "https://openalex.org/W3212727942"
+      },
+      {
+        "concept": "Developmental psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Weiss",
+        "title": "On the Trail of Creativity: Dimensionality of Divergent Thinking and its Relatio",
+        "cited_by_count": 73,
+        "openalex_id": "https://openalex.org/W3044846350"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1970s",
+        "year": 1973,
+        "first_author": "Katz",
+        "title": "Perspectives on Early Childhood Education∗",
+        "cited_by_count": 22,
+        "openalex_id": "https://openalex.org/W2054829766"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Yin",
+        "title": "Case Study Research: Design and Methods",
+        "cited_by_count": 74924,
+        "openalex_id": "https://openalex.org/W1527311855"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Ryan",
+        "title": "Theory and Resistance in Education: A Pedagogy for the Opposition",
+        "cited_by_count": 1265,
+        "openalex_id": "https://openalex.org/W2130729292"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1980s",
+        "year": 1988,
+        "first_author": "Bishop",
+        "title": "The Interactions of Mathematics Education with Culture",
+        "cited_by_count": 30,
+        "openalex_id": "https://openalex.org/W2155744225"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Gordon",
+        "title": "Affirming Diversity: The Sociopolitical Context of Multicultural Education.",
+        "cited_by_count": 3475,
+        "openalex_id": "https://openalex.org/W2006526864"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Skovsmose",
+        "title": "Breaking Political Neutrality: The Critical Engagement of Mathematics Education ",
+        "cited_by_count": 116,
+        "openalex_id": "https://openalex.org/W2591707475"
+      },
+      {
+        "concept": "Political science",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Amato",
+        "title": "The Atlas of Apartheid",
+        "cited_by_count": 115,
+        "openalex_id": "https://openalex.org/W1970356327"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Arikunto",
+        "title": "Prosedur Penelitian Suatu Pendekatan Praktik",
+        "cited_by_count": 22133,
+        "openalex_id": "https://openalex.org/W593898368"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Wilson",
+        "title": "Research Is Ceremony: Indigenous Research Methods",
+        "cited_by_count": 3547,
+        "openalex_id": "https://openalex.org/W7236838"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Guskey",
+        "title": "What Makes Professional Development Effective?",
+        "cited_by_count": 840,
+        "openalex_id": "https://openalex.org/W2025882631"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "KUTAY",
+        "title": "Summary for Policymakers",
+        "cited_by_count": 23843,
+        "openalex_id": "https://openalex.org/W4300009529"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Love",
+        "title": "We Want to Do More Than Survive: Abolitionist Teaching and the Pursuit of Educat",
+        "cited_by_count": 1495,
+        "openalex_id": "https://openalex.org/W3134610656"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Heleta",
+        "title": "Decolonisation of higher education: Dismantling epistemic violence and Eurocentr",
+        "cited_by_count": 537,
+        "openalex_id": "https://openalex.org/W2535001570"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Clark",
+        "title": "Using a Delphi study to clarify the landscape and core outcomes in environmental",
+        "cited_by_count": 66,
+        "openalex_id": "https://openalex.org/W3009877021"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Snyder",
+        "title": "Closing the Gap in Education? Improving Outcomes in Southern World Societies",
+        "cited_by_count": 51,
+        "openalex_id": "https://openalex.org/W2775721824"
+      },
+      {
+        "concept": "Political science",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Chanimbe",
+        "title": "The ‘New’ Free Senior High School Policy in Ghana: Emergent Issues and Challenge",
+        "cited_by_count": 34,
+        "openalex_id": "https://openalex.org/W3178323978"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vandenberg",
+        "title": "Mental Rotations, a Group Test of Three-Dimensional Spatial Visualization",
+        "cited_by_count": 2592,
+        "openalex_id": "https://openalex.org/W2165565225"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2000,
+        "first_author": "Geary",
+        "title": "Sex Differences in Spatial Cognition, Computational Fluency, and Arithmetical Re",
+        "cited_by_count": 312,
+        "openalex_id": "https://openalex.org/W2027732696"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Noël",
+        "title": "Finger gnosia: a predictor of numerical abilities in children?",
+        "cited_by_count": 251,
+        "openalex_id": "https://openalex.org/W2090898617"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Baumert",
+        "title": "Test motivation in the assessment of student skills: The effects of incentives o",
+        "cited_by_count": 223,
+        "openalex_id": "https://openalex.org/W2074204764"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Batlolona",
+        "title": "How Does Realistic Mathematics Education (RME) Improve Students’ Mathematics Cog",
+        "cited_by_count": 316,
+        "openalex_id": "https://openalex.org/W2755774768"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Kenedi",
+        "title": "MATHEMATICAL CONNECTION OF ELEMENTARY SCHOOL STUDENTS TO SOLVE MATHEMATICAL PROB",
+        "cited_by_count": 172,
+        "openalex_id": "https://openalex.org/W2911751146"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Boonen",
+        "title": "The role of visual representation type, spatial ability, and reading comprehensi",
+        "cited_by_count": 155,
+        "openalex_id": "https://openalex.org/W2161540721"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Maskur",
+        "title": "The Effectiveness of Problem Based Learning and Aptitude Treatment Interaction i",
+        "cited_by_count": 192,
+        "openalex_id": "https://openalex.org/W3024044401"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Test (biology)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Krajcik",
+        "title": "Assessing the Effect of Project-Based Learning on Science Learning in Elementary",
+        "cited_by_count": 79,
+        "openalex_id": "https://openalex.org/W4308126618"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Strauss",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 38908,
+        "openalex_id": "https://openalex.org/W1658908529"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1991,
+        "first_author": "Lave",
+        "title": "Situated Learning",
+        "cited_by_count": 31166,
+        "openalex_id": "https://openalex.org/W4245961435"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "1990s",
+        "year": 1999,
+        "first_author": "Gravemeijer",
+        "title": "How Emergent Models May Foster the Constitution of Formal Mathematics",
+        "cited_by_count": 439,
+        "openalex_id": "https://openalex.org/W2013205797"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25673,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Bowen",
+        "title": "Document Analysis as a Qualitative Research Method",
+        "cited_by_count": 10786,
+        "openalex_id": "https://openalex.org/W1983981789"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Corbin",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 7702,
+        "openalex_id": "https://openalex.org/W3022452870"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tie",
+        "title": "Grounded theory research: A design framework for novice researchers",
+        "cited_by_count": 1772,
+        "openalex_id": "https://openalex.org/W2906994370"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Yew",
+        "title": "Problem-Based Learning: An Overview of its Process and Impact on Learning",
+        "cited_by_count": 795,
+        "openalex_id": "https://openalex.org/W2346596194"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Sumirattana",
+        "title": "Using realistic mathematics education and the DAPIC problem-solving process to e",
+        "cited_by_count": 180,
+        "openalex_id": "https://openalex.org/W2749527488"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Kallia",
+        "title": "Characterising computational thinking in mathematics education: a literature-inf",
+        "cited_by_count": 115,
+        "openalex_id": "https://openalex.org/W3128746606"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Wu",
+        "title": "A Systematic Review of Creativity-Related Studies Applying the Remote Associates",
+        "cited_by_count": 77,
+        "openalex_id": "https://openalex.org/W3094561493"
+      },
+      {
+        "concept": "Process (computing)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Astutik",
+        "title": "HOTS student worksheet to identification of scientific creativity skill, critica",
+        "cited_by_count": 36,
+        "openalex_id": "https://openalex.org/W3013497039"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Poonen",
+        "title": "The Number of Intersection Points Made by the Diagonals of a Regular Polygon",
+        "cited_by_count": 64,
+        "openalex_id": "https://openalex.org/W2066918008"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Gutiérrez",
+        "title": "Research Commentary: A Gap-Gazing Fetish in Mathematics Education? Problematizin",
+        "cited_by_count": 459,
+        "openalex_id": "https://openalex.org/W2270270714"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Howard",
+        "title": "Telling Their Side of the Story: African-American Students' Perceptions of Cultu",
+        "cited_by_count": 333,
+        "openalex_id": "https://openalex.org/W1504613496"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Khisty",
+        "title": "Pedagogic discourse and equity in mathematics: When teachers’ talk matters",
+        "cited_by_count": 175,
+        "openalex_id": "https://openalex.org/W2022926114"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Flewitt",
+        "title": "New directions for early literacy in a digital age: The iPad",
+        "cited_by_count": 352,
+        "openalex_id": "https://openalex.org/W2105785021"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Bray",
+        "title": "Enhancing student engagement through the affordances of mobile technology: a 21s",
+        "cited_by_count": 129,
+        "openalex_id": "https://openalex.org/W2173266908"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Tawfik",
+        "title": "Using a Flipped Classroom Approach to Support Problem-Based Learning",
+        "cited_by_count": 98,
+        "openalex_id": "https://openalex.org/W1906907299"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Poçan",
+        "title": "The Effects of Mobile Technology on Learning Performance and Motivation in Mathe",
+        "cited_by_count": 53,
+        "openalex_id": "https://openalex.org/W4283810210"
+      },
+      {
+        "concept": "Class (philosophy)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Fredriksen",
+        "title": "Exploring Realistic Mathematics Education in a Flipped Classroom Context at the ",
+        "cited_by_count": 49,
+        "openalex_id": "https://openalex.org/W3004323132"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Halliday",
+        "title": "Language As Social Semiotic",
+        "cited_by_count": 2701,
+        "openalex_id": "https://openalex.org/W3127032894"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "1980s",
+        "year": 1984,
+        "first_author": "Yin",
+        "title": "Case Study Research: Design and Methods",
+        "cited_by_count": 74924,
+        "openalex_id": "https://openalex.org/W1527311855"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Arikunto",
+        "title": "Prosedur Penelitian Suatu Pendekatan Praktik",
+        "cited_by_count": 22133,
+        "openalex_id": "https://openalex.org/W593898368"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "González",
+        "title": "Funds of Knowledge: Theorizing practices in households, communities, and classro",
+        "cited_by_count": 3716,
+        "openalex_id": "https://openalex.org/W1576209168"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Lester",
+        "title": "Second Handbook of Research on Mathematics Teaching and Learning.",
+        "cited_by_count": 3095,
+        "openalex_id": "https://openalex.org/W3196493418"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Creswell",
+        "title": "Qualitative Inquiry and Research Design : Choosing Among Five Approaches",
+        "cited_by_count": 16098,
+        "openalex_id": "https://openalex.org/W2971035958"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Sanjaya",
+        "title": "STRATEGI PEMBELAJARAN : BERORIENTASI STANDAR PROSES PENDIDIKAN",
+        "cited_by_count": 5286,
+        "openalex_id": "https://openalex.org/W2754538221"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Subali",
+        "title": "DEVELOPING LOCAL WISDOM BASED SCIENCE LEARNING DESIGN TO ESTABLISH POSITIVE CHAR",
+        "cited_by_count": 42,
+        "openalex_id": "https://openalex.org/W2172611511"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Sari",
+        "title": "Blended Learning sebagai Alternatif Model Pembelajaran Inovatif di Masa Post-Pan",
+        "cited_by_count": 95,
+        "openalex_id": "https://openalex.org/W3185178349"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Ndiung",
+        "title": "Pengembangan instrumen tes hasil belajar matematika peserta didik sekolah dasar ",
+        "cited_by_count": 94,
+        "openalex_id": "https://openalex.org/W3033333106"
+      },
+      {
+        "concept": "Humanities",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Mbagho",
+        "title": "Pembelajaran Matematika Realistik dalam Meningkatkan Hasil Belajar Matematika Ma",
+        "cited_by_count": 31,
+        "openalex_id": "https://openalex.org/W3106552092"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Unknown",
+        "title": "Qualitative Data Analysis: An Expanded Sourcebook",
+        "cited_by_count": 45602,
+        "openalex_id": "https://openalex.org/W1556808170"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Strauss",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 38908,
+        "openalex_id": "https://openalex.org/W1658908529"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Creswell",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 35400,
+        "openalex_id": "https://openalex.org/W1714723801"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Braun",
+        "title": "Using thematic analysis in psychology",
+        "cited_by_count": 171356,
+        "openalex_id": "https://openalex.org/W1979290264"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Hsieh",
+        "title": "Three Approaches to Qualitative Content Analysis",
+        "cited_by_count": 42463,
+        "openalex_id": "https://openalex.org/W2142225512"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25673,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "ภู่พันธ์",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 12929,
+        "openalex_id": "https://openalex.org/W3013171296"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Wuetherick",
+        "title": "Basics of Qualitative Research: Techniques and Procedures for Developing Grounde",
+        "cited_by_count": 8418,
+        "openalex_id": "https://openalex.org/W1615506555"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Fusch",
+        "title": "Are We There Yet? Data Saturation in Qualitative Research",
+        "cited_by_count": 4292,
+        "openalex_id": "https://openalex.org/W1780778418"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kovach",
+        "title": "Conversation Method in Indigenous Research",
+        "cited_by_count": 569,
+        "openalex_id": "https://openalex.org/W1557346151"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Tomaszewski",
+        "title": "Planning Qualitative Research: Design and Decision Making for New Researchers",
+        "cited_by_count": 349,
+        "openalex_id": "https://openalex.org/W3113008897"
+      },
+      {
+        "concept": "Qualitative research",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Biasutti",
+        "title": "Teacher Professional Development: Experiences in an International Project on Int",
+        "cited_by_count": 33,
+        "openalex_id": "https://openalex.org/W3147866837"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "1980s",
+        "year": 1985,
+        "first_author": "D’Ambrósio",
+        "title": "Ethnomathematics and its Place in the History and Pedagogy of Mathematics.",
+        "cited_by_count": 944,
+        "openalex_id": "https://openalex.org/W316331165"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Rowlands",
+        "title": "Where would formal, academic mathematics stand in a curriculum informed by ethno",
+        "cited_by_count": 85,
+        "openalex_id": "https://openalex.org/W1587443918"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Orey",
+        "title": "Ethnomathematics and cultural representations: teaching in highly diverse contex",
+        "cited_by_count": 59,
+        "openalex_id": "https://openalex.org/W2160522685"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Bishop",
+        "title": "Critical Challenges in Researching Cultural Issues in Mathematics Education",
+        "cited_by_count": 29,
+        "openalex_id": "https://openalex.org/W2057165925"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Rosa",
+        "title": "Ethnomathematics : the cultural aspects of mathematics.",
+        "cited_by_count": 220,
+        "openalex_id": "https://openalex.org/W2113777133"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2010s",
+        "year": 2017,
+        "first_author": "Fouze",
+        "title": "Development of Mathematical Thinking through Integration of Ethnomathematic Folk",
+        "cited_by_count": 109,
+        "openalex_id": "https://openalex.org/W2768816050"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Widada",
+        "title": "Realistic mathematics learning based on the ethnomathematics in Bengkulu to impr",
+        "cited_by_count": 95,
+        "openalex_id": "https://openalex.org/W2896495670"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Prahmana",
+        "title": "LEARNING GEOMETRY AND VALUES FROM PATTERNS: ETHNOMATHEMATICS ON THE BATIK PATTER",
+        "cited_by_count": 162,
+        "openalex_id": "https://openalex.org/W3111024888"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Ethnomathematics",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Mania",
+        "title": "Teachers’ Perception toward the Use of Ethnomathematics Approach in Teaching Mat",
+        "cited_by_count": 79,
+        "openalex_id": "https://openalex.org/W3136914647"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Wilson",
+        "title": "Research Is Ceremony: Indigenous Research Methods",
+        "cited_by_count": 3547,
+        "openalex_id": "https://openalex.org/W7236838"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Nakata",
+        "title": "The Cultural Interface",
+        "cited_by_count": 706,
+        "openalex_id": "https://openalex.org/W1552794487"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Lavallée",
+        "title": "Practical Application of an Indigenous Research Framework and Two Qualitative In",
+        "cited_by_count": 600,
+        "openalex_id": "https://openalex.org/W1637548193"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Setyono",
+        "title": "The representation of multicultural values in the Indonesian Ministry of Educati",
+        "cited_by_count": 225,
+        "openalex_id": "https://openalex.org/W2919212624"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2010s",
+        "year": 2011,
+        "first_author": "Sarra",
+        "title": "Strong and Smart - Towards a Pedagogy for Emancipation: Education for First Peop",
+        "cited_by_count": 155,
+        "openalex_id": "https://openalex.org/W2892768759"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Mawere",
+        "title": "Indigenous Knowledge and Public Education in Sub-Saharan Africa",
+        "cited_by_count": 139,
+        "openalex_id": "https://openalex.org/W1721786573"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kovach",
+        "title": "Conversation Method in Indigenous Research",
+        "cited_by_count": 569,
+        "openalex_id": "https://openalex.org/W1557346151"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Hoppers",
+        "title": "Research on Indigenous knowledge systems: the search for cognitive justice",
+        "cited_by_count": 45,
+        "openalex_id": "https://openalex.org/W3201556080"
+      },
+      {
+        "concept": "Indigenous",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Battiste",
+        "title": "Indigenous and Trans-Systemic Knowledge Systems",
+        "cited_by_count": 26,
+        "openalex_id": "https://openalex.org/W3167850970"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1950s",
+        "year": 1953,
+        "first_author": "Skiff",
+        "title": "Concept formation and education",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2015457093"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1970s",
+        "year": 1978,
+        "first_author": "Vygotsky",
+        "title": "Mind in Society: The Development of Higher Psychological Processes",
+        "cited_by_count": 53847,
+        "openalex_id": "https://openalex.org/W2135943618"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1980s",
+        "year": 1989,
+        "first_author": "Schoenfeld",
+        "title": "Explorations of Students' Mathematical Beliefs and Behavior",
+        "cited_by_count": 479,
+        "openalex_id": "https://openalex.org/W2053349864"
+      },
+      {
+        "concept": "Perception",
+        "decade": "1990s",
+        "year": 1993,
+        "first_author": "Hunter",
+        "title": "Mathematics and the Real World",
+        "cited_by_count": 5,
+        "openalex_id": "https://openalex.org/W2066746407"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2005,
+        "first_author": "Koehler",
+        "title": "What Happens When Teachers Design Educational Technology? The Development of Tec",
+        "cited_by_count": 1408,
+        "openalex_id": "https://openalex.org/W2132687596"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Norris",
+        "title": "Analyzing Multimodal Interaction: A Methodological Framework",
+        "cited_by_count": 599,
+        "openalex_id": "https://openalex.org/W236105861"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Goldstone",
+        "title": "The Transfer of Scientific Principles Using Concrete and Idealized Simulations",
+        "cited_by_count": 444,
+        "openalex_id": "https://openalex.org/W2027429247"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Gibson",
+        "title": "The Ecological Approach to Visual Perception",
+        "cited_by_count": 8716,
+        "openalex_id": "https://openalex.org/W4301141993"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Markus",
+        "title": "Cultures and Selves",
+        "cited_by_count": 1507,
+        "openalex_id": "https://openalex.org/W2122801086"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Koh",
+        "title": "Examining the technological pedagogical content knowledge of Singapore pre‐servi",
+        "cited_by_count": 354,
+        "openalex_id": "https://openalex.org/W1799394224"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Prahmana",
+        "title": "LEARNING GEOMETRY AND VALUES FROM PATTERNS: ETHNOMATHEMATICS ON THE BATIK PATTER",
+        "cited_by_count": 162,
+        "openalex_id": "https://openalex.org/W3111024888"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Mania",
+        "title": "Teachers’ Perception toward the Use of Ethnomathematics Approach in Teaching Mat",
+        "cited_by_count": 79,
+        "openalex_id": "https://openalex.org/W3136914647"
+      },
+      {
+        "concept": "Perception",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Rodrı́guez-Muñiz",
+        "title": "Secondary Mathematics Teachers’ Perception of Their Readiness for Emergency Remo",
+        "cited_by_count": 70,
+        "openalex_id": "https://openalex.org/W3163670343"
+      },
+      {
+        "concept": "Management science",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Lincoln",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "cited_by_count": 3450,
+        "openalex_id": "https://openalex.org/W1997084088"
+      },
+      {
+        "concept": "Management science",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Borasi",
+        "title": "On the nature of problems",
+        "cited_by_count": 61,
+        "openalex_id": "https://openalex.org/W1532201046"
+      },
+      {
+        "concept": "Management science",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Strauss",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 38908,
+        "openalex_id": "https://openalex.org/W1658908529"
+      },
+      {
+        "concept": "Management science",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Creswell",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 35400,
+        "openalex_id": "https://openalex.org/W1714723801"
+      },
+      {
+        "concept": "Management science",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Fraenkel",
+        "title": "How to Design and Evaluate Research in Education",
+        "cited_by_count": 13428,
+        "openalex_id": "https://openalex.org/W1493632016"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Creswell",
+        "title": "Educational Research: Planning, Conducting, and Evaluating Quantitative and Qual",
+        "cited_by_count": 25673,
+        "openalex_id": "https://openalex.org/W1539265701"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Bowen",
+        "title": "Document Analysis as a Qualitative Research Method",
+        "cited_by_count": 10786,
+        "openalex_id": "https://openalex.org/W1983981789"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2000s",
+        "year": 2008,
+        "first_author": "Corbin",
+        "title": "Basics of qualitative research : techniques and procedures for developing ground",
+        "cited_by_count": 7702,
+        "openalex_id": "https://openalex.org/W3022452870"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "ภู่พันธ์",
+        "title": "Research Design: Qualitative, Quantitative, and Mixed Methods Approaches",
+        "cited_by_count": 12929,
+        "openalex_id": "https://openalex.org/W3013171296"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Wuetherick",
+        "title": "Basics of Qualitative Research: Techniques and Procedures for Developing Grounde",
+        "cited_by_count": 8418,
+        "openalex_id": "https://openalex.org/W1615506555"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Tie",
+        "title": "Grounded theory research: A design framework for novice researchers",
+        "cited_by_count": 1772,
+        "openalex_id": "https://openalex.org/W2906994370"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Tomaszewski",
+        "title": "Planning Qualitative Research: Design and Decision Making for New Researchers",
+        "cited_by_count": 349,
+        "openalex_id": "https://openalex.org/W3113008897"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Isaksen",
+        "title": "Developing Creative Potential: The Power of Process, People, and Place",
+        "cited_by_count": 22,
+        "openalex_id": "https://openalex.org/W4367053231"
+      },
+      {
+        "concept": "Management science",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Kesorn",
+        "title": "Development of an assessment tool for mathematical reading, analytical thinking ",
+        "cited_by_count": 20,
+        "openalex_id": "https://openalex.org/W3086531271"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "1980s",
+        "year": 1987,
+        "first_author": "Gudmundsdóttir",
+        "title": "Pedagogical Content Knowledge in Social Studies",
+        "cited_by_count": 295,
+        "openalex_id": "https://openalex.org/W2071180021"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "1990s",
+        "year": 1995,
+        "first_author": "Ladson‐Billings",
+        "title": "Toward a Theory of Culturally Relevant Pedagogy",
+        "cited_by_count": 7297,
+        "openalex_id": "https://openalex.org/W2143565172"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Mishra",
+        "title": "Technological Pedagogical Content Knowledge: A Framework for Teacher Knowledge",
+        "cited_by_count": 2692,
+        "openalex_id": "https://openalex.org/W4245034476"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Gay",
+        "title": "Developing Cultural Critical Consciousness and Self-Reflection in Preservice Tea",
+        "cited_by_count": 967,
+        "openalex_id": "https://openalex.org/W2021172671"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Howard",
+        "title": "Culturally Relevant Pedagogy: Ingredients for Critical Teacher Reflection",
+        "cited_by_count": 912,
+        "openalex_id": "https://openalex.org/W2112270402"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Pantić",
+        "title": "Developing teachers as agents of inclusion and social justice",
+        "cited_by_count": 325,
+        "openalex_id": "https://openalex.org/W1898948438"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2010s",
+        "year": 2013,
+        "first_author": "Unknown",
+        "title": "Mathematics Teachers in Transition",
+        "cited_by_count": 270,
+        "openalex_id": "https://openalex.org/W562218581"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Sullivan",
+        "title": "Supporting teachers in structuring mathematics lessons involving challenging tas",
+        "cited_by_count": 136,
+        "openalex_id": "https://openalex.org/W2015086934"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Fischer",
+        "title": "Pre-service teachers’ beliefs about multilingualism in school: an evaluation of ",
+        "cited_by_count": 46,
+        "openalex_id": "https://openalex.org/W3010757592"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Galanti",
+        "title": "Enriching TPACK in mathematics education: using digital interactive notebooks in",
+        "cited_by_count": 30,
+        "openalex_id": "https://openalex.org/W3115453946"
+      },
+      {
+        "concept": "Teacher education",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Smith",
+        "title": "Validating a TPACK instrument for 7–12 mathematics in-service middle and high sc",
+        "cited_by_count": 17,
+        "openalex_id": "https://openalex.org/W4220816798"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1950s",
+        "year": 1953,
+        "first_author": "Skiff",
+        "title": "Concept formation and education",
+        "cited_by_count": 1,
+        "openalex_id": "https://openalex.org/W2015457093"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1970s",
+        "year": 1979,
+        "first_author": "Hocevar",
+        "title": "Ideational fluency as a confounding factor in the measurement of originality.",
+        "cited_by_count": 222,
+        "openalex_id": "https://openalex.org/W2060213942"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Lincoln",
+        "title": "But is it rigorous? Trustworthiness and authenticity in naturalistic evaluation",
+        "cited_by_count": 3450,
+        "openalex_id": "https://openalex.org/W1997084088"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "1990s",
+        "year": 1990,
+        "first_author": "Verschaffel",
+        "title": "Do nonsemantic factors also influence the solution process of addition and subtr",
+        "cited_by_count": 16,
+        "openalex_id": "https://openalex.org/W2301628094"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Carter",
+        "title": "Keepin' It RealSchool Success Beyond Black and White",
+        "cited_by_count": 590,
+        "openalex_id": "https://openalex.org/W611939667"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Weinstein",
+        "title": "Toward a Conception of Culturally Responsive Classroom Management",
+        "cited_by_count": 558,
+        "openalex_id": "https://openalex.org/W2117194370"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Wolfradt",
+        "title": "Individual differences in creativity: personality, story writing, and hobbies",
+        "cited_by_count": 323,
+        "openalex_id": "https://openalex.org/W2041351660"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Fusch",
+        "title": "Are We There Yet? Data Saturation in Qualitative Research",
+        "cited_by_count": 4292,
+        "openalex_id": "https://openalex.org/W1780778418"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Markus",
+        "title": "Cultures and Selves",
+        "cited_by_count": 1507,
+        "openalex_id": "https://openalex.org/W2122801086"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "Divergent Thinking as an Indicator of Creative Potential",
+        "cited_by_count": 1282,
+        "openalex_id": "https://openalex.org/W2019602329"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Hidayati",
+        "title": "Exploring the Implementation of Local Wisdom-Based Character Education among Ind",
+        "cited_by_count": 233,
+        "openalex_id": "https://openalex.org/W3011092114"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Wu",
+        "title": "A Systematic Review of Creativity-Related Studies Applying the Remote Associates",
+        "cited_by_count": 77,
+        "openalex_id": "https://openalex.org/W3094561493"
+      },
+      {
+        "concept": "Social psychology",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Weiss",
+        "title": "On the Trail of Creativity: Dimensionality of Divergent Thinking and its Relatio",
+        "cited_by_count": 73,
+        "openalex_id": "https://openalex.org/W3044846350"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "1980s",
+        "year": 1986,
+        "first_author": "Borasi",
+        "title": "On the nature of problems",
+        "cited_by_count": 61,
+        "openalex_id": "https://openalex.org/W1532201046"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Batanero",
+        "title": "Effect of the implicit combinatorial model on combinatorial reasoning in seconda",
+        "cited_by_count": 137,
+        "openalex_id": "https://openalex.org/W1569287319"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Hedden",
+        "title": "Individual differences in executive processing predict susceptibility to interfe",
+        "cited_by_count": 211,
+        "openalex_id": "https://openalex.org/W2121001056"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Ηλία",
+        "title": "Exploring strategy use and strategy flexibility in non-routine problem solving b",
+        "cited_by_count": 169,
+        "openalex_id": "https://openalex.org/W1989827855"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Chiu",
+        "title": "Adapting Teacher Interventions to Student Needs During Cooperative Learning: How",
+        "cited_by_count": 140,
+        "openalex_id": "https://openalex.org/W2116642370"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Park",
+        "title": "The role of expressive writing in math anxiety.",
+        "cited_by_count": 238,
+        "openalex_id": "https://openalex.org/W2135766655"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Wei",
+        "title": "Gender Differences in Children’s Arithmetic Performance Are Accounted for by Gen",
+        "cited_by_count": 129,
+        "openalex_id": "https://openalex.org/W2164307357"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2010s",
+        "year": 2019,
+        "first_author": "Menggo",
+        "title": "Needs Analysis of Academic-English Speaking Material in Promoting 21st Century S",
+        "cited_by_count": 97,
+        "openalex_id": "https://openalex.org/W2953197393"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Pereira",
+        "title": "Suspending OpenMP Tasks on Asynchronous Events: Extending the Taskwait Construct",
+        "cited_by_count": 12930,
+        "openalex_id": "https://openalex.org/W4381304672"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Yao",
+        "title": "Preservice teachers’ mathematical understanding exhibited in problem posing and ",
+        "cited_by_count": 54,
+        "openalex_id": "https://openalex.org/W3164419415"
+      },
+      {
+        "concept": "Task (project management)",
+        "decade": "2020s",
+        "year": 2023,
+        "first_author": "Anyichie",
+        "title": "Examining Classroom Contexts in Support of Culturally Diverse Learners’ Engageme",
+        "cited_by_count": 33,
+        "openalex_id": "https://openalex.org/W4320716747"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "1990s",
+        "year": 1994,
+        "first_author": "Cobb",
+        "title": "Where Is the Mind? Constructivist and Sociocultural Perspectives on Mathematical",
+        "cited_by_count": 1096,
+        "openalex_id": "https://openalex.org/W2141672108"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "1990s",
+        "year": 1997,
+        "first_author": "Gravemeijer",
+        "title": "Solving word problems: A case of modelling?",
+        "cited_by_count": 99,
+        "openalex_id": "https://openalex.org/W1985041284"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2000s",
+        "year": 2004,
+        "first_author": "Shulman",
+        "title": "How and what teachers learn: a shifting perspective",
+        "cited_by_count": 898,
+        "openalex_id": "https://openalex.org/W2137520444"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Gravemeijer",
+        "title": "Design research from a learning design perspective",
+        "cited_by_count": 622,
+        "openalex_id": "https://openalex.org/W2896482604"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Moschkovich",
+        "title": "A Situated and Sociocultural Perspective on Bilingual Mathematics Learners",
+        "cited_by_count": 492,
+        "openalex_id": "https://openalex.org/W1981821355"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2010s",
+        "year": 2016,
+        "first_author": "Sitorus",
+        "title": "Students’ creative thinking process stages: Implementation of realistic mathemat",
+        "cited_by_count": 135,
+        "openalex_id": "https://openalex.org/W2520811502"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Bray",
+        "title": "Enhancing student engagement through the affordances of mobile technology: a 21s",
+        "cited_by_count": 129,
+        "openalex_id": "https://openalex.org/W2173266908"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Verschaffel",
+        "title": "Reconceptualising Word Problems as Exercises in Mathematical Modelling",
+        "cited_by_count": 80,
+        "openalex_id": "https://openalex.org/W37767770"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Rosa",
+        "title": "An Ethnomathematical Perspective of STEM Education in a Glocalized World",
+        "cited_by_count": 34,
+        "openalex_id": "https://openalex.org/W3191417940"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Huang",
+        "title": "Inquiry-Based Learning Practices in Lower-Secondary Mathematics Education Report",
+        "cited_by_count": 25,
+        "openalex_id": "https://openalex.org/W3086009733"
+      },
+      {
+        "concept": "Perspective (graphical)",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Morales-López",
+        "title": "TPACK of Prospective Mathematics Teachers at an Early Stage of Training",
+        "cited_by_count": 13,
+        "openalex_id": "https://openalex.org/W3172368056"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Shulman",
+        "title": "Merging Content Knowledge and Pedagogy: An Interview with Lee Shulman.",
+        "cited_by_count": 55,
+        "openalex_id": "https://openalex.org/W188073560"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2003,
+        "first_author": "Guskey",
+        "title": "What Makes Professional Development Effective?",
+        "cited_by_count": 840,
+        "openalex_id": "https://openalex.org/W2025882631"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Baines",
+        "title": "Improving the effectiveness of collaborative group work in primary schools: effe",
+        "cited_by_count": 132,
+        "openalex_id": "https://openalex.org/W2023752672"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Delucchi",
+        "title": "The Efficacy of Collaborative Learning Groups in an Undergraduate Statistics Cou",
+        "cited_by_count": 74,
+        "openalex_id": "https://openalex.org/W1985370391"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2014,
+        "first_author": "Flewitt",
+        "title": "New directions for early literacy in a digital age: The iPad",
+        "cited_by_count": 352,
+        "openalex_id": "https://openalex.org/W2105785021"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Lucas",
+        "title": "Teacher Preparation for Linguistically Diverse Classrooms",
+        "cited_by_count": 219,
+        "openalex_id": "https://openalex.org/W589373653"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2010s",
+        "year": 2018,
+        "first_author": "Epstein",
+        "title": "School, family, and community partnerships in teachers’ professional work",
+        "cited_by_count": 172,
+        "openalex_id": "https://openalex.org/W2801749334"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Krajcik",
+        "title": "Assessing the Effect of Project-Based Learning on Science Learning in Elementary",
+        "cited_by_count": 79,
+        "openalex_id": "https://openalex.org/W4308126618"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Rodrı́guez-Muñiz",
+        "title": "Secondary Mathematics Teachers’ Perception of Their Readiness for Emergency Remo",
+        "cited_by_count": 70,
+        "openalex_id": "https://openalex.org/W3163670343"
+      },
+      {
+        "concept": "Medical education",
+        "decade": "2020s",
+        "year": 2021,
+        "first_author": "Biasutti",
+        "title": "Teacher Professional Development: Experiences in an International Project on Int",
+        "cited_by_count": 33,
+        "openalex_id": "https://openalex.org/W3147866837"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "1990s",
+        "year": 1992,
+        "first_author": "Kagan",
+        "title": "Implication of Research on Teacher Belief",
+        "cited_by_count": 1853,
+        "openalex_id": "https://openalex.org/W2006148913"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Wolfradt",
+        "title": "Individual differences in creativity: personality, story writing, and hobbies",
+        "cited_by_count": 323,
+        "openalex_id": "https://openalex.org/W2041351660"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2007,
+        "first_author": "Hwang",
+        "title": "Multiple Representation Skills and Creativity Effects on Mathematical Problem So",
+        "cited_by_count": 221,
+        "openalex_id": "https://openalex.org/W2132485424"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2000s",
+        "year": 2002,
+        "first_author": "Fauzan",
+        "title": "Applying Realistic Mathematics Education (RME) in teaching geometry in Indonesia",
+        "cited_by_count": 82,
+        "openalex_id": "https://openalex.org/W1504977500"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Forceville",
+        "title": "The Routledge Handbook of Multimodal Analysis",
+        "cited_by_count": 1658,
+        "openalex_id": "https://openalex.org/W2057099835"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Runco",
+        "title": "Divergent Thinking as an Indicator of Creative Potential",
+        "cited_by_count": 1282,
+        "openalex_id": "https://openalex.org/W2019602329"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2010s",
+        "year": 2012,
+        "first_author": "Silvia",
+        "title": "Making creative metaphors: The importance of fluid intelligence for creative tho",
+        "cited_by_count": 274,
+        "openalex_id": "https://openalex.org/W2048824073"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Maskur",
+        "title": "The Effectiveness of Problem Based Learning and Aptitude Treatment Interaction i",
+        "cited_by_count": 192,
+        "openalex_id": "https://openalex.org/W3024044401"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2022,
+        "first_author": "Suherman",
+        "title": "Assessment of mathematical creative thinking: A systematic review",
+        "cited_by_count": 145,
+        "openalex_id": "https://openalex.org/W4221027849"
+      },
+      {
+        "concept": "Creativity",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Yayuk",
+        "title": "Primary School Students’ Creative Thinking Skills in Mathematics Problem Solving",
+        "cited_by_count": 106,
+        "openalex_id": "https://openalex.org/W3043467764"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "1970s",
+        "year": 1976,
+        "first_author": "Williams",
+        "title": "The development of a modern mathematics curriculum in Africa",
+        "cited_by_count": 7,
+        "openalex_id": "https://openalex.org/W59467493"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "1980s",
+        "year": 1983,
+        "first_author": "Hildreth",
+        "title": "The Use of Strategies in Estimating Measurements",
+        "cited_by_count": 39,
+        "openalex_id": "https://openalex.org/W182531969"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "1980s",
+        "year": 1980,
+        "first_author": "Davies",
+        "title": "On highest common factor and least common multiple in the secondary school mathe",
+        "cited_by_count": 2,
+        "openalex_id": "https://openalex.org/W1971132869"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "1990s",
+        "year": 1998,
+        "first_author": "Smith",
+        "title": "Reflections on Practice: Selecting and Creating Mathematical Tasks: From Researc",
+        "cited_by_count": 290,
+        "openalex_id": "https://openalex.org/W3081291493"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "1990s",
+        "year": 1996,
+        "first_author": "Verschaffel",
+        "title": "Using and Applying Mathematics in Education",
+        "cited_by_count": 206,
+        "openalex_id": "https://openalex.org/W30597350"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2000s",
+        "year": 2006,
+        "first_author": "Gutstein",
+        "title": "Reading and Writing the World with Mathematics: Toward a Pedagogy for Social Jus",
+        "cited_by_count": 773,
+        "openalex_id": "https://openalex.org/W648235829"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2000s",
+        "year": 2001,
+        "first_author": "Heuvel‐Panhuizen",
+        "title": "Mathematics education in the Netherlands: A guided tour 1",
+        "cited_by_count": 121,
+        "openalex_id": "https://openalex.org/W29180882"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2000s",
+        "year": 2009,
+        "first_author": "Averill",
+        "title": "Culturally Responsive Teaching of Mathematics: Three Models from Linked Studies",
+        "cited_by_count": 83,
+        "openalex_id": "https://openalex.org/W184151316"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2010s",
+        "year": 2015,
+        "first_author": "Akkuş",
+        "title": "The Common Core State Standards for Mathematics",
+        "cited_by_count": 2531,
+        "openalex_id": "https://openalex.org/W2097330897"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Walle",
+        "title": "Elementary and Middle School Mathematics: Teaching Developmentally",
+        "cited_by_count": 1598,
+        "openalex_id": "https://openalex.org/W2139975194"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2010s",
+        "year": 2010,
+        "first_author": "Leonard",
+        "title": "The Nuances and Complexities of Teaching Mathematics for Cultural Relevance and ",
+        "cited_by_count": 177,
+        "openalex_id": "https://openalex.org/W2104325850"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Czarnocha",
+        "title": "Philosophy of Mathematics Education",
+        "cited_by_count": 880,
+        "openalex_id": "https://openalex.org/W2067822693"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2020s",
+        "year": 2020,
+        "first_author": "Yayuk",
+        "title": "Primary School Students’ Creative Thinking Skills in Mathematics Problem Solving",
+        "cited_by_count": 106,
+        "openalex_id": "https://openalex.org/W3043467764"
+      },
+      {
+        "concept": "Connected Mathematics",
+        "decade": "2020s",
+        "year": 2024,
+        "first_author": "Wulandari",
+        "title": "Integration of Ethnomathematics Teaching Materials in Mathematics Learning in El",
+        "cited_by_count": 26,
+        "openalex_id": "https://openalex.org/W4390976180"
+      }
+    ]
+  },
+  "cooccurrence": {
+    "n_refs_with_multiple_concepts": 1084,
+    "n_unique_pairs": 345,
+    "top_pairs": [
+      {
+        "concepts": [
+          "Mathematics education",
+          "Psychology"
+        ],
+        "count": 515
+      },
+      {
+        "concepts": [
+          "Mathematics education",
+          "Pedagogy"
+        ],
+        "count": 387
+      },
+      {
+        "concepts": [
+          "Pedagogy",
+          "Psychology"
+        ],
+        "count": 314
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Mathematics education"
+        ],
+        "count": 298
+      },
+      {
+        "concepts": [
+          "Mathematics",
+          "Mathematics education"
+        ],
+        "count": 179
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Psychology"
+        ],
+        "count": 173
+      },
+      {
+        "concepts": [
+          "Pedagogy",
+          "Sociology"
+        ],
+        "count": 167
+      },
+      {
+        "concepts": [
+          "Mathematics education",
+          "Sociology"
+        ],
+        "count": 146
+      },
+      {
+        "concepts": [
+          "Psychology",
+          "Sociology"
+        ],
+        "count": 125
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Mathematics"
+        ],
+        "count": 105
+      },
+      {
+        "concepts": [
+          "Curriculum",
+          "Pedagogy"
+        ],
+        "count": 94
+      },
+      {
+        "concepts": [
+          "Curriculum",
+          "Mathematics education"
+        ],
+        "count": 92
+      },
+      {
+        "concepts": [
+          "Context (archaeology)",
+          "Mathematics education"
+        ],
+        "count": 91
+      },
+      {
+        "concepts": [
+          "Cognitive psychology",
+          "Psychology"
+        ],
+        "count": 85
+      },
+      {
+        "concepts": [
+          "Mathematics education",
+          "Teaching method"
+        ],
+        "count": 85
+      },
+      {
+        "concepts": [
+          "Computer science",
+          "Pedagogy"
+        ],
+        "count": 84
+      },
+      {
+        "concepts": [
+          "Developmental psychology",
+          "Psychology"
+        ],
+        "count": 81
+      },
+      {
+        "concepts": [
+          "Cognition",
+          "Psychology"
+        ],
+        "count": 76
+      },
+      {
+        "concepts": [
+          "Mathematics education",
+          "Test (biology)"
+        ],
+        "count": 70
+      },
+      {
+        "concepts": [
+          "Pedagogy",
+          "Teaching method"
+        ],
+        "count": 69
+      }
+    ]
+  }
+}

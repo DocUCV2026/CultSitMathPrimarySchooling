@@ -1,0 +1,425 @@
+{
+  "session_id": "20260306_163620",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T16:36:54.196594",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME)",
+        "definition": "An educational approach that contextualizes mathematical concepts within real-world scenarios to enhance understanding and engagement.",
+        "evidence": [
+          "[Adha2024] The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.",
+          "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios."
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Arwadi2018",
+          "Cahyo2023",
+          "Irdawati2019"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual learning",
+          "Problem-solving"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics",
+        "definition": "The integration of cultural practices and indigenous knowledge into mathematics education to make learning more relevant and engaging.",
+        "evidence": [
+          "[Basri2025] This study aims to develop Madurese ethnomathematics-based teaching materials for the topic of flat geometry.",
+          "[Lestari2025] Embracing inclusivity and integrating cultural artifacts into mathematics teaching and learning has sparked the attention of many researchers for decades."
+        ],
+        "articles": [
+          "Basri2025",
+          "Hadebe-Ndlovu2025",
+          "Gyamerah2025",
+          "Labuem2025",
+          "Lestari2025",
+          "Mei2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural relevance",
+          "Indigenous knowledge"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally Responsive Teaching",
+        "definition": "Teaching practices that acknowledge and incorporate students' cultural backgrounds to enhance learning and engagement.",
+        "evidence": [
+          "[Cunningham2021] Drawing on Martin's (2000) mathematics identity framework and McCarthy Foubert's (2019) Racial Realist Parent Engagement framework, the author argues that Black parents' experiential knowledge of race and racism in mathematical spaces positions them to teach their children about the everyday importance and usefulness of mathematics.",
+          "[Suh2024] This study explores the integration of culturally responsive mathematical modeling (CRMM) in primary grades to promote racial justice and critical consciousness."
+        ],
+        "articles": [
+          "Cunningham2021",
+          "Suh2024",
+          "Turner2023",
+          "Gyamerah2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Social justice",
+          "Equity in education"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Problem-Based Learning",
+        "definition": "An instructional approach that engages students in solving real-world problems to develop critical thinking and problem-solving skills.",
+        "evidence": [
+          "[Bunlang2024] The purpose of this paper is to explore students' mathematization through a flow of lessons using the Thailand Lesson Study Incorporated Open Approach (TLSOA) to improve the excellence of instruction.",
+          "[Mei2025] Integrating ethnomathematics into the problem-based model makes it more practical and capable of supporting the design of innovative learning processes for higher-order creative thinking skills."
+        ],
+        "articles": [
+          "Bunlang2024",
+          "Mei2025",
+          "Suh2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Critical thinking",
+          "Creative thinking"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Professional Development",
+        "definition": "Programs and initiatives aimed at enhancing teachers' skills and knowledge to improve classroom instruction.",
+        "evidence": [
+          "[Anderson2017] This paper reports on the early stages of the conceptualisation and implementation of the Accelerated Inclusive Mathematics-Early Understandings (AIM EU) project, a project whose major goals are to advance theory and practice in the improvement of Foundation to Year 2 (F-2) teachers' capacity to teach mathematics.",
+          "[Turner2023] This study focuses on the impact of a professional development program focused on culturally responsive mathematical modeling on 8 kindergarten through 2nd grade teachers' practices in modeling lessons."
+        ],
+        "articles": [
+          "Anderson2017",
+          "Turner2023",
+          "Padilla-Escorcia2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Instructional improvement",
+          "Pedagogical strategies"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Mathematical Cognition",
+        "definition": "The mental processes involved in understanding and applying mathematical concepts.",
+        "evidence": [
+          "[Irdawati2019] Mathematical cognition is a fundamental skill in studying mathematics at the elementary school level.",
+          "[Lazic2025] The purpose of the paper is to emphasize the importance of promoting and developing logical-combinatorial thinking in students at an early age, in initial mathematics teaching."
+        ],
+        "articles": [
+          "Irdawati2019",
+          "Lazic2025"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cognitive development",
+          "Logical thinking"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Interdisciplinary Learning",
+        "definition": "An educational approach that integrates multiple subject areas to provide a more holistic learning experience.",
+        "evidence": [
+          "[Furner2021] The study of ancient civilizations, such as the Maya, can employ historical contexts to introduce elementary level students to the evolution and logic of today's mathematics.",
+          "[Gxekwa2017] This article aims to highlight how some elements of isiXhosa children's poetry can be used to help pre-service teachers to teach and integrate mathematics and life skills with literacy in Foundation Phase (FP)."
+        ],
+        "articles": [
+          "Furner2021",
+          "Gxekwa2017"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural integration",
+          "Literacy and numeracy"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Community and Parental Involvement",
+        "definition": "The engagement of community members and parents in the educational process to support student learning.",
+        "evidence": [
+          "[Diaz2017] We found TCs incorporated the youth's funds to develop and implement authentic math and science lessons with them.",
+          "[Cunningham2021] Black parents are often presumed to be uninvolved in their children's education, especially in mathematics."
+        ],
+        "articles": [
+          "Diaz2017",
+          "Cunningham2021"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Funds of knowledge",
+          "Cultural capital"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "The abstracts frequently emphasize the importance of contextual and culturally relevant teaching methods in mathematics education. There is a notable focus on integrating indigenous knowledge and real-world scenarios to enhance student engagement and understanding. However, some abstracts lack detailed methodological descriptions or quantitative results, which limits the depth of analysis.",
+    "grounding_notes": "Some themes, such as 'Mathematical Cognition' and 'Community and Parental Involvement,' have fewer supporting abstracts, indicating a lower frequency in this batch. Confidence in these themes is high due to clear verbatim evidence, but the limited number of articles may affect their prominence in the overall dataset.",
+    "_hallucination_control": {
+      "total_themes": 8,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME)",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Arwadi2018",
+            "Cahyo2023",
+            "Irdawati2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics",
+          "evidence_verified": [
+            {
+              "quote": "[Basri2025] This study aims to develop Madurese ethnomathematics-based teaching materials for the topic of flat geometry.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Lestari2025] Embracing inclusivity and integrating cultural artifacts into mathematics teaching and learning has sparked the attention of many researchers for decades.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Basri2025",
+            "Hadebe-Ndlovu2025",
+            "Gyamerah2025",
+            "Labuem2025",
+            "Lestari2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally Responsive Teaching",
+          "evidence_verified": [
+            {
+              "quote": "[Cunningham2021] Drawing on Martin's (2000) mathematics identity framework and McCarthy Foubert's (2019) Racial Realist Parent Engagement framework, the author argues that Black parents' experiential knowledge of race and racism in mathematical spaces positions them to teach their children about the everyday importance and usefulness of mathematics.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Suh2024] This study explores the integration of culturally responsive mathematical modeling (CRMM) in primary grades to promote racial justice and critical consciousness.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Cunningham2021",
+            "Suh2024",
+            "Turner2023",
+            "Gyamerah2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Problem-Based Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Bunlang2024] The purpose of this paper is to explore students' mathematization through a flow of lessons using the Thailand Lesson Study Incorporated Open Approach (TLSOA) to improve the excellence of instruction.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Mei2025] Integrating ethnomathematics into the problem-based model makes it more practical and capable of supporting the design of innovative learning processes for higher-order creative thinking skills.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Bunlang2024",
+            "Mei2025",
+            "Suh2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Professional Development",
+          "evidence_verified": [
+            {
+              "quote": "[Anderson2017] This paper reports on the early stages of the conceptualisation and implementation of the Accelerated Inclusive Mathematics-Early Understandings (AIM EU) project, a project whose major goals are to advance theory and practice in the improvement of Foundation to Year 2 (F-2) teachers' capacity to teach mathematics.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Turner2023] This study focuses on the impact of a professional development program focused on culturally responsive mathematical modeling on 8 kindergarten through 2nd grade teachers' practices in modeling lessons.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Anderson2017",
+            "Turner2023",
+            "Padilla-Escorcia2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Mathematical Cognition",
+          "evidence_verified": [
+            {
+              "quote": "[Irdawati2019] Mathematical cognition is a fundamental skill in studying mathematics at the elementary school level.",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Lazic2025] The purpose of the paper is to emphasize the importance of promoting and developing logical-combinatorial thinking in students at an early age, in initial mathematics teaching.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Irdawati2019",
+            "Lazic2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Interdisciplinary Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Furner2021] The study of ancient civilizations, such as the Maya, can employ historical contexts to introduce elementary level students to the evolution and logic of today's mathematics.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Gxekwa2017] This article aims to highlight how some elements of isiXhosa children's poetry can be used to help pre-service teachers to teach and integrate mathematics and life skills with literacy in Foundation Phase (FP).",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Furner2021",
+            "Gxekwa2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Community and Parental Involvement",
+          "evidence_verified": [
+            {
+              "quote": "[Diaz2017] We found TCs incorporated the youth's funds to develop and implement authentic math and science lessons with them.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Cunningham2021] Black parents are often presumed to be uninvolved in their children's education, especially in mathematics.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Diaz2017",
+            "Cunningham2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

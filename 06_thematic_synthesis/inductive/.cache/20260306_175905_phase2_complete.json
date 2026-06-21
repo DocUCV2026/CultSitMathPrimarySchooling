@@ -1,0 +1,83 @@
+{
+  "session_id": "20260306_175905",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T18:01:59.395056",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Ethnomathematics",
+        "theme_b": "Indigenous Knowledge Integration",
+        "relationship_type": "association",
+        "description": "Ethnomathematics frequently incorporates Indigenous Knowledge Integration as a subtheme, indicating a strong associative relationship where cultural practices are embedded into mathematics education.",
+        "n_studies_support": 13,
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Culturally Responsive Teaching",
+        "theme_b": "Ethnomathematics",
+        "relationship_type": "complementary",
+        "description": "Culturally Responsive Teaching and Ethnomathematics both emphasize the importance of cultural relevance in education, suggesting complementary approaches to enhancing student engagement and understanding.",
+        "n_studies_support": 11,
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Problem-Based Learning",
+        "relationship_type": "association",
+        "description": "Realistic Mathematics Education (RME) and Problem-Based Learning both focus on real-world applications of mathematics, indicating an associative relationship where practical problem-solving is central.",
+        "n_studies_support": 3,
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Teacher Professional Development",
+        "theme_b": "Culturally Responsive Teaching",
+        "relationship_type": "association",
+        "description": "Teacher Professional Development often includes training on Culturally Responsive Teaching, suggesting an associative relationship where professional growth supports culturally relevant pedagogy.",
+        "n_studies_support": 3,
+        "robustness": "Medium"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Integration of cultural and real-world contexts in mathematics education",
+        "components": [
+          "Ethnomathematics",
+          "Culturally Responsive Teaching",
+          "Realistic Mathematics Education (RME)"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Focus on student-centered and problem-solving approaches",
+        "components": [
+          "Problem-Based Learning",
+          "Student Engagement",
+          "Critical Thinking"
+        ],
+        "frequency": "Medium"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Cultural Relevance in Mathematics Education",
+        "justification": "Themes like Ethnomathematics and Culturally Responsive Teaching highlight the importance of cultural context in enhancing student engagement and understanding.",
+        "coverage": "Approximately 39% of studies",
+        "research_potential": "Further research could explore the impact of cultural relevance on long-term student outcomes and the scalability of these approaches."
+      },
+      {
+        "axis": "Practical Application of Mathematics",
+        "justification": "Themes such as Realistic Mathematics Education (RME) and Problem-Based Learning emphasize the application of mathematics in real-world scenarios.",
+        "coverage": "Approximately 16% of studies",
+        "research_potential": "Future studies could investigate the effectiveness of these approaches in diverse educational settings and their impact on critical thinking skills."
+      }
+    ],
+    "gaps_and_contradictions": "Notable gaps include limited research on the interplay between Interdisciplinary Learning and other themes, as well as the robustness of Mathematical Literacy as a standalone theme. Contradictions may arise in the implementation of culturally responsive practices across different cultural contexts.",
+    "_theme_reference_check": {
+      "valid_references": 8,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

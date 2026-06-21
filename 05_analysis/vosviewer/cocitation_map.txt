@@ -1,0 +1,12 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	Heinze (2009)	0.9933	2.1603	2	1	2	2			https://openalex.org/W1971942446
+2	Heuvel‐Panhuizen (2003)	0.5518	2.595	2	1	2	4			https://openalex.org/W1991260663
+3	Leonard (2010)	-1.8018	-1.6868	4	1	2	2			https://openalex.org/W2104325850
+4	Ladson‐Billings (1995)	-2.2433	-1.2521	4	1	2	3			https://openalex.org/W2143565172
+5	Bakker (2004)	0.5518	-2.1603	5	1	2	2			https://openalex.org/W1593960541
+6	Gravemeijer (2009)	0.9933	-2.595	5	1	2	2			https://openalex.org/W1987992425
+7	Rosa (2011)	-1.7658	1.4482	3	2	5	3			https://openalex.org/W2113777133
+8	Arisetyawan (2014)	-2.207	1.2435	3	2	4	2			https://openalex.org/W2189189048
+9	W6677273892	-2.0948	1.7167	3	2	5	3			https://openalex.org/W6677273892
+10	Phelan (2011)	2.2793	0.2174	1	1	2	2			https://openalex.org/W2133766618
+11	W6746919339	2.7207	-0.2174	1	1	2	2			https://openalex.org/W6746919339

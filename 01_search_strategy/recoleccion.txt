@@ -1,0 +1,312 @@
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" OR "mathematics learning" OR numeracy OR "mathematical literacy"
+
+37687
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" OR "mathematics learning" OR numeracy
+
+37069
+
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" OR "mathematics learning"
+
+30115
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" 
+
+26342
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching"
+
+24376
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics"
+
+21360
+
+"mathematics education" OR "math education" OR "mathematics instruction"
+18927
+
+"mathematics education" OR "math education"
+17350
+"mathematics education"
+16454
+
+
+"mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching"
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "K-5" OR "K-6" OR "early grades" OR "lower elementary" OR "upper elementary"
+
+4419
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "K-5" OR "K-6" OR "early grades" OR "lower elementary"
+4389
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "K-5" OR "K-6" OR "early grades" 
+
+4388
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "K-5" OR "K-6" 
+4345
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "K-5"
+4334
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" 
+4320
+
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" 
+4241
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4"
+4136
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2" OR "grade 3" 
+4061
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" OR "grade 2"
+3942
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1" OR "grade 1" 
+3903
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" OR "grades 1"
+3903
+"primary school" OR "elementary school" OR "elementary education" OR "primary education" 
+3788
+"primary school" OR "elementary school" OR "elementary education" 
+3453
+"primary school" OR "elementary school"
+3295
+"primary school" OR 
+1949
+
+("primary school" OR "elementary school" OR "primary education" OR "elementary education"
+ OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "grades 1")
+
+
+
+
+
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+  OR "funds of knowledge" OR "place-based" OR "community-based"
+  OR "problem-based learning" OR "project-based learning"
+
+1415
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+  OR "funds of knowledge" OR "place-based" OR "community-based"
+  OR "problem-based learning" 
+1401
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+  OR "funds of knowledge" OR "place-based" OR "community-based"
+1370
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+  OR "funds of knowledge" OR "place-based"
+1368
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+  OR "funds of knowledge" 
+1365
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog"
+1363
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*" OR "culturally responsive teach*" 
+1363
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+  OR "culturally relevant pedagog*"
+1361
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics OR ethnomathematic*
+
+1358
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+  OR ethnomathematics 
+1358
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+  OR (contextual* AND (problem* OR task* OR mathemat*))
+
+1338
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+  OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+1269
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*" OR MEA*
+
+1240
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" OR "model-eliciting activit*"
+171
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling" OR "mathematical modeling" 
+169
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+  OR "mathematical modelling"
+169
+
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" OR RME
+134
+
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+  OR "realistic mathematics education" 
+130
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+
+17
+"situated learning" OR "situated cognition"
+  OR "authentic learning" OR "authentic task*"
+11
+"situated learning" OR "situated cognition"
+  OR "authentic learning" 
+10
+"situated learning" OR "situated cognition"
+8
+"situated learning" 
+6
+
+
+"situated learning" OR "situated cognition"
+OR "authentic learning" OR "authentic task*" OR "authentic problem*"
+OR "realistic mathematics education" OR RME
+OR "mathematical modelling" OR "mathematical modeling"
+OR "model-eliciting activit*"
+OR ("real world" AND (problem* OR task* OR activit* OR situation*))
+OR (contextual* AND (problem* OR task* OR mathemat*))
+OR ethnomathematics OR ethnomathematic*
+OR "culturally relevant pedagog*" OR "culturally responsive teach*" OR "culturally sustaining pedagog*"
+OR "funds of knowledge" OR "place-based" OR "community-based"
+OR "problem-based learning" OR "project-based learning"
+
+
+
+(
+  DE "Mathematics Education" OR DE "Mathematics Instruction" OR DE "Elementary School Mathematics"
+)
+AND
+(
+  DE "Elementary Education" OR DE "Primary Education"
+)
+AND
+(
+  DE "Problem Based Learning" OR DE "Project Based Learning" OR DE "Problem Solving"
+  OR TX ("realistic mathematics education" OR RME)
+  OR TX ("mathematical modeling" OR "mathematical modelling" OR "mathematical model*")
+  OR TX ("model-eliciting activit*")
+  OR TX ("situated learning" OR "situated cognition")
+  OR TX ("authentic learning" OR "authentic task*" OR "authentic problem*")
+  OR TX (("real world" OR "real-life" OR everyday OR contextual*) AND (problem* OR task* OR activit*) AND (mathemat* OR numeracy))
+  OR TX (ethnomathematics OR ethnomathematic* OR "funds of knowledge")
+  OR TX ("culturally responsive" OR "culturally relevant" OR "culturally sustaining" OR "place-based" OR "community-based")
+)
+
+
+( "mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" OR "mathematics learning" OR numeracy ) AND  ( "primary school" OR "elementary school" OR "primary education" OR "elementary education" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "grades 1" ) AND ( "realistic mathematics education" OR RME OR "mathematical modelling" OR "mathematical modeling" OR "modeling task*" OR "modelling task*" OR "model-eliciting activit" OR ( ( authentic OR contextual OR "real world" OR "real-life" OR everyday ) AND ( problem* OR task OR activit OR mathemat ) ) OR ethnomathematics OR ethnomathematic OR "funds of knowledge" OR "place-based" OR "community-based" OR "culturally relevant pedagogy" OR "culturally responsive teach" OR "culturally sustaining pedagogy" ) ) 
+
+ontext-based learning" OR "situated learning" OR "place-based education" OR "community-based learning" OR "real-world problems" OR "authentic learning" OR "ethnomathematics" OR "culturally relevant pedagogy" OR "problem-based learning" OR "project-based learning" OR "challenge-based learning" )
+
+
+"situated learning" OR  "real-world problems" OR "authentic learning" OR "ethnomathematics" OR "culturally relevant pedagogy" OR "problem-based learning" OR "project-based learning"
+
+AND
+
+( mathematics OR math* )
+
+AND
+( "primary" OR "elementary" OR "elementary school" OR "primary school" )
+
+564 RESULTADOS
+
+AGREGAR AL PRIMER BLOQUE "context-based learning" SOLO AUMENTA A 566
+ "place-based education"  A 567
+"challenge-based learning"  566
+
+
+
+

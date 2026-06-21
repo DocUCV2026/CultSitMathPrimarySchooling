@@ -1,0 +1,262 @@
+{
+  "session_id": "20260306_163620",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T16:37:16.609026",
+  "data": {
+    "themes": [
+      {
+        "name": "Culturally Responsive Teaching",
+        "definition": "Teaching practices that incorporate students' cultural backgrounds and linguistic needs to enhance learning, particularly in STEM subjects.",
+        "evidence": [
+          "[Min2023] This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.",
+          "[Owusu2023] By describing math-rich games from Ghanaian culture and showing where they fit into the curriculum, we aim to provide teachers with examples of incorporating cultural games into their instruction."
+        ],
+        "articles": [
+          "Min2023",
+          "Owusu2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematics",
+          "Language Learning"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics",
+        "definition": "The integration of cultural artifacts and practices into mathematics education to make learning relevant and engaging.",
+        "evidence": [
+          "[Motseki2026] The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.",
+          "[Payadnya2025] This study aims to explore the Balinese traditional counting system, 'Wa Pat Nem Tus Dasa,' as a culturally embedded tool to enhance numeracy skills in early mathematics education."
+        ],
+        "articles": [
+          "Motseki2026",
+          "Payadnya2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Games",
+          "Local Wisdom"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Problem Solving Skills",
+        "definition": "The development of students' ability to solve mathematical problems through various teaching strategies and approaches.",
+        "evidence": [
+          "[Nugraheni2021] This study aimed to develop an eligible learning materials and test the effectiveness of learning materials based on realistic mathematics education to enhance the problem solving skill of primary school students.",
+          "[Zeljic2021] In this study we examine three different contexts of verbally set problems: Realistic, arithmetic/algebraic and geometric."
+        ],
+        "articles": [
+          "Nugraheni2021",
+          "Zeljic2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Realistic Mathematics Education",
+          "Critical Thinking"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education",
+        "definition": "An approach to teaching mathematics that uses real-world contexts and problems to help students understand mathematical concepts.",
+        "evidence": [
+          "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life.",
+          "[Syafriafdi2019] The purpose of study was to develop a Mathematics learning tool based on a realistic, valid and effective mathematical approach to improve the ability of fraction concepts."
+        ],
+        "articles": [
+          "Nugraha2020",
+          "Syafriafdi2019"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual Learning",
+          "Ethnomathematics"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Professional Development",
+        "definition": "Efforts to improve teachers' pedagogical skills and knowledge through training, resources, and reflective practices.",
+        "evidence": [
+          "[Wilson2017] Professional documentation from three different sources were analysed in relation to the national document 'Tataiako: Cultural Competencies for Teachers of Maori Learners,' which was used as a key course resource in a year-one mathematics education course for preservice teachers.",
+          "[Zubainur2020] This study aims to investigate teacher understanding of the characteristics of RME through watching video lessons."
+        ],
+        "articles": [
+          "Wilson2017",
+          "Zubainur2020"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Competencies",
+          "Reflective Practice"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Several abstracts emphasize the importance of integrating cultural elements into mathematics education, highlighting the role of ethnomathematics and culturally responsive teaching. Problem-solving skills and realistic mathematics education are recurrent themes, often linked to improving students' understanding and engagement. Teacher professional development is also a notable focus, particularly in relation to cultural competencies and reflective practices.",
+    "grounding_notes": "Some abstracts lack detailed methods or results, which limits the depth of analysis. Themes were identified based on explicit mentions in the abstracts, avoiding any inferred information.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.93,
+      "total_hallucination_flags": 1,
+      "verification_details": [
+        {
+          "theme_name": "Culturally Responsive Teaching",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Owusu2023] By describing math-rich games from Ghanaian culture and showing where they fit into the curriculum, we aim to provide teachers with examples of incorporating cultural games into their instruction.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Min2023",
+            "Owusu2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics",
+          "evidence_verified": [
+            {
+              "quote": "[Motseki2026] The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Payadnya2025] This study aims to explore the Balinese traditional counting system, 'Wa Pat Nem Tus Dasa,' as a culturally embedded tool to enhance numeracy skills in early mathematics education.",
+              "score": 0.45,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Motseki2026",
+            "Payadnya2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.45): '[Payadnya2025] This study aims to explore the Bali...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Problem Solving Skills",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraheni2021] This study aimed to develop an eligible learning materials and test the effectiveness of learning materials based on realistic mathematics education to enhance the problem solving skill of primary school students.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zeljic2021] In this study we examine three different contexts of verbally set problems: Realistic, arithmetic/algebraic and geometric.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Nugraheni2021",
+            "Zeljic2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Syafriafdi2019] The purpose of study was to develop a Mathematics learning tool based on a realistic, valid and effective mathematical approach to improve the ability of fraction concepts.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Nugraha2020",
+            "Syafriafdi2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Professional Development",
+          "evidence_verified": [
+            {
+              "quote": "[Wilson2017] Professional documentation from three different sources were analysed in relation to the national document 'Tataiako: Cultural Competencies for Teachers of Maori Learners,' which was used as a key course resource in a year-one mathematics education course for preservice teachers.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zubainur2020] This study aims to investigate teacher understanding of the characteristics of RME through watching video lessons.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Wilson2017",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

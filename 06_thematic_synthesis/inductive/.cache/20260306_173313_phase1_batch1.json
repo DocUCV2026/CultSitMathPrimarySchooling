@@ -1,0 +1,391 @@
+{
+  "session_id": "20260306_173313",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T17:34:32.499502",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME) Integration",
+        "definition": "Application of Realistic Mathematics Education principles to contextualize abstract mathematical concepts through real-world scenarios or cultural contexts.",
+        "evidence": [
+          "[Adha2024] using IRME in the context of Bukit Sulap tourism",
+          "[Altiner2024] concept cartoons... intricately weave mathematical concepts into the fabric of real-world scenarios",
+          "[Arwadi2018] applying the principle of Realistic Mathematics Education"
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Arwadi2018",
+          "Cahyo2023",
+          "Irdawati2019"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual learning",
+          "Cultural relevance"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics and Cultural Integration",
+        "definition": "Incorporation of indigenous knowledge, cultural artifacts, or local practices into mathematics instruction to enhance relevance and engagement.",
+        "evidence": [
+          "[Basri2025] Madurese ethnomathematics-based digital teaching materials",
+          "[Hadebe-Ndlovu2025] using indigenous Amagende game... to enhance mathematics performance",
+          "[Lestari2025] geometric patterns of the Papua crown... culturally inclusive mathematics learning"
+        ],
+        "articles": [
+          "Basri2025",
+          "Hadebe-Ndlovu2025",
+          "Gyamerah2025",
+          "Labuem2025",
+          "Lestari2025",
+          "Mei2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Traditional artifacts",
+          "Indigenous games"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Critical/Creative Thinking Development",
+        "definition": "Pedagogical focus on enhancing problem-solving, reasoning, or creative thinking skills through specialized teaching models or materials.",
+        "evidence": [
+          "[Basri2025] enhance students’ critical thinking skills in solving problems",
+          "[Lazic2025] promote logical-combinatorial thinking... through contextual examples",
+          "[Mei2025] improve student's creative thinking via ethnomathematics-based problem-solving"
+        ],
+        "articles": [
+          "Basri2025",
+          "Cahyo2023",
+          "Lazic2025",
+          "Mei2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "HOTS questions",
+          "Abstraction ability"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      },
+      {
+        "name": "Collaborative Learning Environments",
+        "definition": "Use of communal, small-group, or peer-supported instructional contexts to enhance mathematical understanding.",
+        "evidence": [
+          "[Coleman2017] communal learning context... outperformed individualistic context",
+          "[Hebe2025] maths clubs... enabled by participant collaboration",
+          "[Chaves2023] established a community of practice with teachers"
+        ],
+        "articles": [
+          "Coleman2017",
+          "Hebe2025",
+          "Chaves2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Communal problem-solving",
+          "Peer interaction"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally Responsive Teacher Development",
+        "definition": "Professional development frameworks addressing culturally relevant pedagogy and anti-colonial approaches to mathematics instruction.",
+        "evidence": [
+          "[Anderson2017] culturally relevant mathematics pedagogy for Indigenous/low-SES students",
+          "[Gyamerah2025] reimagining curricula to embrace Indigenous Ghanaian knowledges",
+          "[Suh2024] culturally responsive mathematical modeling (CRMM)... to promote racial justice"
+        ],
+        "articles": [
+          "Anderson2017",
+          "Turner2023",
+          "Gyamerah2025",
+          "Suh2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Funds of knowledge",
+          "Anti-colonial pedagogy"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      },
+      {
+        "name": "Innovative Pedagogical Tools",
+        "definition": "Development/use of non-traditional instructional resources like comics, digital materials, or visual artifacts to teach abstract concepts.",
+        "evidence": [
+          "[Canbulut2022] educational comics... increase teaching efficiency",
+          "[Basri2025] web-based teaching materials guided by visualization aspects",
+          "[Furner2021] integrating Mayan culture through visual arts/technology"
+        ],
+        "articles": [
+          "Canbulut2022",
+          "Basri2025",
+          "Furner2021",
+          "Gxekwa2017"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Multimedia resources",
+          "Hands-on activities"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      }
+    ],
+    "meta_observations": "Dominant focus on cultural integration (11/30 articles) and RME (5/30). Teacher development themes are frequently tied to equity agendas. Most studies use qualitative/design-based methods with limited quantitative validation.",
+    "grounding_notes": "Some themes (e.g., 'Innovative Pedagogical Tools') aggregate multiple tool types due to insufficient evidence for sub-themes. 'Culturally Responsive Teacher Development' combines explicit mentions of teacher training with implicit curriculum redesign efforts.",
+    "_hallucination_control": {
+      "total_themes": 6,
+      "avg_grounding_score": 0.49,
+      "total_hallucination_flags": 13,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME) Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] using IRME in the context of Bukit Sulap tourism",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Altiner2024] concept cartoons... intricately weave mathematical concepts into the fabric of real-world scenarios",
+              "score": 0.79,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Arwadi2018] applying the principle of Realistic Mathematics Education",
+              "score": 0.88,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Arwadi2018",
+            "Cahyo2023",
+            "Irdawati2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics and Cultural Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Basri2025] Madurese ethnomathematics-based digital teaching materials",
+              "score": 0.86,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Hadebe-Ndlovu2025] using indigenous Amagende game... to enhance mathematics performance",
+              "score": 0.4,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Lestari2025] geometric patterns of the Papua crown... culturally inclusive mathematics learning",
+              "score": 0.55,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Hadebe-Ndlovu2025",
+            "Gyamerah2025",
+            "Labuem2025",
+            "Lestari2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.40): '[Hadebe-Ndlovu2025] using indigenous Amagende game...'",
+            "Quote not found in source texts (score=0.55): '[Lestari2025] geometric patterns of the Papua crow...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Critical/Creative Thinking Development",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Basri2025] enhance students’ critical thinking skills in solving problems",
+              "score": 0.67,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Lazic2025] promote logical-combinatorial thinking... through contextual examples",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Mei2025] improve student's creative thinking via ethnomathematics-based problem-solving",
+              "score": 0.45,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Cahyo2023",
+            "Lazic2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.67), not verbatim: '[Basri2025] enhance students’ critical thinking sk...'",
+            "Quote not found in source texts (score=0.50): '[Lazic2025] promote logical-combinatorial thinking...'",
+            "Quote not found in source texts (score=0.45): '[Mei2025] improve student's creative thinking via ...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Collaborative Learning Environments",
+          "evidence_verified": [
+            {
+              "quote": "[Chaves2023] established a community of practice with teachers",
+              "score": 0.75,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Coleman2017] communal learning context... outperformed individualistic context",
+              "score": 0.43,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Hebe2025] maths clubs... enabled by participant collaboration",
+              "score": 0.29,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Coleman2017",
+            "Hebe2025",
+            "Chaves2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.43): '[Coleman2017] communal learning context... outperf...'",
+            "Quote not found in source texts (score=0.29): '[Hebe2025] maths clubs... enabled by participant c...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally Responsive Teacher Development",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Anderson2017] culturally relevant mathematics pedagogy for Indigenous/low-SES students",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Gyamerah2025] reimagining curricula to embrace Indigenous Ghanaian knowledges",
+              "score": 0.38,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Suh2024] culturally responsive mathematical modeling (CRMM)... to promote racial justice",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Anderson2017",
+            "Turner2023",
+            "Gyamerah2025",
+            "Suh2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Anderson2017] culturally relevant mathematics ped...'",
+            "Quote not found in source texts (score=0.38): '[Gyamerah2025] reimagining curricula to embrace In...'",
+            "Quote not found in source texts (score=0.50): '[Suh2024] culturally responsive mathematical model...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Innovative Pedagogical Tools",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Canbulut2022] educational comics... increase teaching efficiency",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Basri2025] web-based teaching materials guided by visualization aspects",
+              "score": 0.33,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Furner2021] integrating Mayan culture through visual arts/technology",
+              "score": 0.25,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Canbulut2022",
+            "Basri2025",
+            "Furner2021",
+            "Gxekwa2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Canbulut2022] educational comics... increase teac...'",
+            "Quote not found in source texts (score=0.33): '[Basri2025] web-based teaching materials guided by...'",
+            "Quote not found in source texts (score=0.25): '[Furner2021] integrating Mayan culture through vis...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

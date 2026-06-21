@@ -1,0 +1,165 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	Idul Adha	2.4659	0.3081	1	3	3	1	2024.0		
+2	Zulkardi Zulkardi	2.6549	0.227	1	3	4	2	2021.0		
+3	Ratu Ilma Indra Putri	2.5688	0.0284	1	6	8	3	2020.0		
+4	Somakim Somakim	2.4395	0.0355	1	6	7	2	2021.0		
+5	Emel Çilingir	2.4994	0.3489	2	0	0	1	2024.0		
+6	Robyn Anderson	2.3086	0.4548	3	3	3	1	2017.0		
+7	Alexander Stütz	2.4889	0.9538	3	3	3	1	2017.0		
+8	Thomas J. Cooper	2.1487	0.7946	3	3	3	1	2017.0		
+9	Rod Nason	2.6487	0.614	3	3	3	1	2017.0		
+10	Fajar Arwadi	2.5965	-0.1979	1	4	4	1	2018.0		
+11	Bustang Bustang	2.328	-0.1447	1	4	4	1	2018.0		
+12	Djadir	2.4463	-0.2564	1	4	4	1	2018.0		
+13	Hasan Basri	2.2989	1.139	5	6	6	1	2025.0		
+14	Ukhti Raudhatul Jannah	1.9082	1.5654	5	6	6	1	2025.0		
+15	Sri Indriati Hasanah	2.0175	1.0757	5	6	6	1	2025.0		
+16	Nindian Puspa Dewi	2.1004	1.3526	5	6	6	1	2025.0		
+17	Fatimah Azzahra	2.3853	1.4135	5	6	6	1	2025.0		
+18	Ubaidillah	2.191	1.6268	5	6	6	1	2025.0		
+19	Faridah Hanim Yahya	1.8207	1.2883	5	6	6	1	2025.0		
+20	Sunti Bunlang	2.1626	1.5939	6	2	2	1	2024.0		
+21	Maitree Inprasitha	1.7153	1.4222	6	2	2	1	2024.0		
+22	Narumon Changsri	1.7902	1.8954	6	2	2	1	2024.0		
+23	Aji Nur Cahyo	1.8579	1.672	7	1	1	1	2023.0		
+24	Sri Sutarni	1.4164	2.1068	7	1	1	1	2023.0		
+25	Carlos Iván Bucheli Chaves	1.5723	1.8858	8	1	1	1	2023.0		
+26	Publio Suárez	1.1309	2.3205	8	1	1	1	2023.0		
+27	Chuswatun Chasanah	0.8645	2.0591	9	2	2	1	2020.0		
+28	Riyadi Riyadi	1.3117	2.2309	9	2	2	1	2020.0		
+29	Budi Usodo	0.9394	2.5323	9	2	2	1	2020.0		
+30	Abour H. Cherif	0.6052	2.6569	10	2	2	1	2017.0		
+31	Stefanos Gialamas	0.5303	2.1837	10	2	2	1	2017.0		
+32	Angeliki Stamati	0.9775	2.3555	10	2	2	1	2017.0		
+33	Sean T. Coleman	0.231	2.2266	11	4	4	1	2017.0		
+34	Adrian Wayne Bruce	0.6032	2.6023	11	4	4	1	2017.0		
+35	Lamar Jamison White	0.3104	2.7502	11	4	4	1	2017.0		
+36	A. Wade Boykin	0.0796	2.5166	11	4	4	1	2017.0		
+37	Kenneth M. Tyler	0.5548	2.277	11	4	4	1	2017.0		
+38	Headman Hebe	-0.2207	2.7174	12	1	1	1	2025.0		
+39	Gasenakeletso Ennie Hebe	0.2207	2.2826	12	1	1	1	2025.0		
+40	Ji Yeong	-0.455	2.7328	13	2	2	1	2020.0		
+41	Christa Jackson	-0.5298	2.2596	13	2	2	1	2020.0		
+42	Ricardo Martí­nez	-0.0826	2.4313	13	2	2	1	2020.0		
+43	A Irdawati	-0.9543	2.489	14	3	3	1	2019.0		
+44	Ratna Marlina	-0.7945	2.1492	14	3	3	1	2019.0		
+45	Marlina Marlina	-0.4543	2.3084	14	3	3	1	2019.0		
+46	Irda Murni	-0.6142	2.6482	14	3	3	1	2019.0		
+47	Iván Andrés Padilla-Escorcia	-1.2126	2.0591	15	2	2	1	2025.0		
+48	Martha Leticia García Rodríguez	-0.7653	2.2309	15	2	2	1	2025.0		
+49	Álvaro Aguilar-González	-1.1377	2.5323	15	2	2	1	2025.0		
+50	Jennifer Suh	-1.0695	2.165	16	6	6	1	2024.0		
+51	Julia Aguirre	-1.1559	1.8905	16	6	6	1	2024.0		
+52	Erin E. Turner	-1.634	2.0398	16	6	6	1	2024.0		
+53	Mary Alice Carlson	-1.2637	2.3784	16	6	6	1	2024.0		
+54	Elizabeth W. Fulton	-1.5465	2.3169	16	6	6	1	2024.0		
+55	Holly Tate	-1.4372	1.8272	16	6	6	1	2024.0		
+56	Elzena McVicar	-1.3543	2.1041	16	6	6	1	2024.0		
+57	Kenneth Gyamerah	-1.6048	1.9655	17	0	0	1	2025.0		
+58	Susana Labuem	-2.1394	1.7275	18	3	3	1	2025.0		
+59	Cholis Sa’dijah	-1.6394	1.5468	18	3	3	1	2025.0		
+60	I Nengah Parta	-1.7992	1.8866	18	3	3	1	2025.0		
+61	I Made Sulandra	-1.9795	1.3877	18	3	3	1	2025.0		
+62	Bojan Lazić	2.4461	-0.558	43	4	4	1	2025.0		
+63	Sanja Maričić	2.3575	-0.7269	43	6	6	2	2023.0		
+64	Valéria Pintér Krekić	2.5461	-0.7423	43	4	4	1	2025.0		
+65	Josip Ivanović	2.5708	-0.5305	43	4	4	1	2025.0		
+66	Dunja Rakić Nađ	2.6379	-0.6537	43	4	4	1	2025.0		
+67	Nining Puji Lestari	-2.3195	1.3142	20	4	4	1	2025.0		
+68	Luluk Wahyu Nengsih	-2.5503	1.0806	20	4	4	1	2025.0		
+69	Sadrack Luden Pagiling	-2.3989	0.7906	20	4	4	1	2025.0		
+70	Ade Yamin	-2.0751	0.841	20	4	4	1	2025.0		
+71	Asep Rosadi	-2.0267	1.1663	20	4	4	1	2025.0		
+72	An Mei	-2.3515	0.5946	21	4	4	1	2025.0		
+73	Marsigit Marsigit	-2.4781	0.7058	21	5	5	2	2023.0		
+74	Lusila Andriani Purwastuti	-2.2254	0.6315	21	4	4	1	2025.0		
+75	Rahmat Hidayat	-2.2221	0.7715	21	4	4	1	2025.0		
+76	Ahmad Fauzi Mohd Ayub	-2.3481	0.8091	21	4	4	1	2025.0		
+77	Mina Min	-2.7246	0.4461	22	3	3	1	2023.0		
+78	Ashley Whitehead	-2.2246	0.2655	22	3	3	1	2023.0		
+79	Cacey Wells	-2.5647	0.1063	22	3	3	1	2023.0		
+80	Valarie L. Akerson	-2.3844	0.6053	22	3	3	1	2023.0		
+81	Puleng Motseki	-2.5992	0.2582	23	2	2	1	2026.0		
+82	Zingiswa Jojo	-2.674	-0.215	23	2	2	1	2026.0		
+83	Mishack T. Gumbo	-2.2268	-0.0432	23	2	2	1	2026.0		
+84	Jayaluxmi Naidoo	-2.6953	-0.1384	24	1	1	1	2017.0		
+85	Nokuphiwa Delisile. Mkhabela	-2.2538	-0.5732	24	1	1	1	2017.0		
+86	Sabina Ndiung	-2.3451	-0.9694	25	5	7	1	2021.0		
+87	Sariyasa Sariyasa	-2.6682	-0.729	25	5	7	1	2021.0		
+88	Emilianus Jehadus	-2.4456	-0.7682	25	7	14	2	2021.0		
+89	Ratih Ayu Apsari	-2.33	-0.6118	25	7	14	2	2021.0		
+90	Universitas Katolik Indonesia Santu Paulus Ruteng, Indonesia, rebasarong@gmail.com	-2.4802	-0.4415	25	5	7	1	2021.0		
+91	Universitas Mataram, Indonesia, ra.apsari@unram.ac.id	-2.1233	-0.7061	25	5	7	1	2021.0		
+92	Lutfi Putri Nugraheni	-2.7671	0.7133	21	1	1	1	2021.0		
+93	Trisna Nugraha	-2.3732	-0.7803	26	2	2	1	2020.0		
+94	M. Maulana	-2.4481	-1.2535	26	2	2	1	2020.0		
+95	Palupi Mutiasih	-2.0009	-1.0818	26	2	2	1	2020.0		
+96	Patrick Owusu	-2.3238	-1.1342	27	1	1	1	2023.0		
+97	Akosua O Addo	-1.8824	-1.569	27	1	1	1	2023.0		
+98	Duygu Özdemir	-1.6687	-1.8545	28	1	1	1	2021.0		
+99	Duygu ÖZDEMİR	-2.1101	-1.4198	28	1	1	1	2021.0		
+100	I Putu Ade Andre Payadnya	-1.3897	-1.7617	29	4	4	1	2025.0		
+101	I Made Dharma Atmaja	-1.9133	-1.8473	29	4	4	1	2025.0		
+102	Putu Ledyari Noviyanti	-1.762	-2.1373	29	4	4	1	2025.0		
+103	Kadek Adi Wibawa	-1.6825	-1.6137	29	4	4	1	2025.0		
+104	I Gusti Agung Ngurah Trisna Jayantika	-1.4382	-2.0869	29	4	4	1	2025.0		
+105	Afifah Rani Permatasari	-1.6241	-2.0465	30	5	5	1	2025.0		
+106	Nur Hayati	-1.265	-2.3669	30	5	5	1	2025.0		
+107	Eka Sulistyorini	-1.1668	-1.8962	30	5	5	1	2025.0		
+108	Sri Rejeki	-1.5364	-2.3101	30	5	5	1	2025.0		
+109	Riyan Hidayat	-1.4382	-1.8393	30	5	5	1	2025.0		
+110	Rini Setyaningsih	-1.0791	-2.1598	30	5	5	1	2025.0		
+111	S Phukongchana	-1.3633	-1.9822	31	1	1	1	2019.0		
+112	Sampan Thinwiangthong	-1.1001	-2.2187	31	4	4	2	2021.5		
+113	IA Salami	-0.4836	-2.6161	32	1	1	1	2017.0		
+114	Chinedu Okeke	-0.925	-2.1814	32	1	1	1	2017.0		
+115	Carly Sawatzki	-0.3675	-2.4863	33	0	0	1	2017.0		
+116	D Selvianiresa	0.2207	-2.7174	34	1	1	1	2017.0		
+117	Sufyani Prabawanto	-0.2207	-2.2826	34	1	1	1	2017.0		
+118	Chaoran Shen	0.5406	-2.2676	35	5	5	1	2025.0		
+119	Qingyuan Chen	0.4424	-2.7384	35	5	5	1	2025.0		
+120	Nan Zhang	0.2692	-2.2108	35	5	5	1	2025.0		
+121	Fengxin Diao	0.0833	-2.4179	35	5	5	1	2025.0		
+122	Pengfei Liu	0.6283	-2.5312	35	5	5	1	2025.0		
+123	Xinlin Zhou	0.171	-2.6815	35	5	5	1	2025.0		
+124	Supriadi Supriadi	0.925	-2.6161	36	1	1	1	2024.0		
+125	Muhammad Hanif	0.4836	-2.1814	36	1	1	1	2024.0		
+126	Agustan Syamsuddin	1.2597	-2.0705	37	7	7	1	2025.0		
+127	Idawati Idawati	1.0175	-1.9785	37	7	7	1	2025.0		
+128	Andi Mulawakan Firdaus	0.7907	-2.1038	37	7	7	1	2025.0		
+129	Andi Aswani	1.1864	-2.5343	37	7	7	1	2025.0		
+130	Maharida Manindar	1.3347	-2.3203	37	7	7	1	2025.0		
+131	English Language Education, Universitas Muhammadiyah Makassar, Makassar, Indonesia	0.7518	-2.362	37	7	7	1	2025.0		
+132	Sharifah Osman	1.0386	-2.2736	37	7	7	1	2025.0		
+133	Nurfirzanah Fadzil	0.9289	-2.5497	37	7	7	1	2025.0		
+134	Syahrial Syahrial	1.5506	-2.3007	38	4	4	1	2020.0		
+135	Asrial Asrial	1.3062	-1.8275	38	4	4	1	2020.0		
+136	Maison Maison	1.599	-1.9754	38	4	4	1	2020.0		
+137	Amirul Mukminin	1.0754	-2.0611	38	4	4	1	2020.0		
+138	Dwi Agus Kurniawan	1.2268	-2.3511	38	4	4	1	2020.0		
+139	Non Syafriafdi	1.5123	-2.1373	39	4	4	1	2019.0		
+140	Ahmad Fauzan	1.8846	-1.7617	39	4	4	1	2019.0		
+141	I Made Arnawa	1.5918	-1.6137	39	4	4	1	2019.0		
+142	Syafri Anwar	1.361	-1.8473	39	4	4	1	2019.0		
+143	Wahyu Widada	1.8361	-2.0869	39	4	4	1	2019.0		
+144	Duangmanee Ya-amphan	-0.8397	-2.4528	31	3	3	1	2024.0		
+145	Phailath Sythong	-0.8449	-2.2472	31	3	3	1	2024.0		
+146	Hiroki Ishizaka	-1.0446	-2.4695	31	3	3	1	2024.0		
+147	Lisa Virdinarti Putra	1.9795	-1.3877	40	3	3	1	2024.0		
+148	Sukestiyarno	1.6394	-1.5468	40	3	3	1	2024.0		
+149	Masrukan	2.1394	-1.7275	40	3	3	1	2024.0		
+150	Joko Widodo	1.7992	-1.8866	40	3	3	1	2024.0		
+151	Cathery Yeh	2.1821	-1.3132	41	0	0	1	2017.0		
+152	Rezan Yılmaz	2.0534	-0.8212	42	1	1	1	2021.0		
+153	Merve Dündar	2.4948	-1.2559	42	1	1	1	2021.0		
+154	Marijana Zeljić	2.1594	-0.9376	43	2	2	1	2021.0		
+155	Milana Dabić Boričić	2.0733	-0.7814	43	2	2	1	2021.0		
+156	Lili Zhou	2.4511	-0.3287	44	0	0	1	2025.0		
+157	Cut Morina Zubainur	-1.8531	1.2613	19	3	3	1	2020.0		
+158	Rahmah Johar	-2.013	1.6011	19	3	3	1	2020.0		
+159	Rahmi Hayati	-2.3531	1.4419	19	3	3	1	2020.0		
+160	Muhammad Ikhsan	-2.1933	1.1021	19	3	3	1	2020.0		
+161	Eka Zuliana	2.184	0.789	4	3	3	1	2023.0		
+162	Siti Irene Astuti Dwiningrum	2.0241	1.1288	4	3	3	1	2023.0		
+163	Ariyadi Wijaya	2.5241	0.9482	4	3	3	1	2023.0		
+164	Yoppy Wahyu Purnomo	2.3642	1.288	4	3	3	1	2023.0		

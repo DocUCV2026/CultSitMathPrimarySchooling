@@ -1,0 +1,135 @@
+{
+  "session_id": "20260306_175905",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-03-06T18:02:35.368170",
+  "data": {
+    "frameworks": [
+      {
+        "approach": "Cultural and Practical Integration Framework",
+        "justification": "This framework emphasizes the integration of cultural relevance and practical application in mathematics education, reflecting the robust findings related to Ethnomathematics, Culturally Responsive Teaching, and Realistic Mathematics Education (RME).",
+        "general_objective": "To explore how cultural relevance and practical application enhance mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Investigate the impact of Ethnomathematics on student engagement and understanding.",
+            "key_themes": [
+              "Ethnomathematics"
+            ],
+            "n_studies_support": "13",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Examine the role of Culturally Responsive Teaching in improving learning outcomes.",
+            "key_themes": [
+              "Culturally Responsive Teaching"
+            ],
+            "n_studies_support": "11",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Assess the effectiveness of Realistic Mathematics Education (RME) in real-world problem-solving.",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)"
+            ],
+            "n_studies_support": "7",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "51%",
+        "strengths": [
+          "Strong focus on high-robustness themes",
+          "Integrates cultural and practical dimensions"
+        ],
+        "limitations": [
+          "Limited coverage of low-robustness themes"
+        ]
+      },
+      {
+        "approach": "Professional Development and Pedagogical Strategies Framework",
+        "justification": "This framework focuses on the role of teacher professional development and pedagogical strategies in enhancing mathematics education, reflecting findings related to Teacher Professional Development and Culturally Responsive Teaching.",
+        "general_objective": "To evaluate the impact of professional development and pedagogical strategies on mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Analyze the effectiveness of Teacher Professional Development programs.",
+            "key_themes": [
+              "Teacher Professional Development"
+            ],
+            "n_studies_support": "3",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Explore the integration of Culturally Responsive Teaching in professional development.",
+            "key_themes": [
+              "Culturally Responsive Teaching"
+            ],
+            "n_studies_support": "11",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Investigate the relationship between pedagogical strategies and student engagement.",
+            "key_themes": [
+              "Student Engagement"
+            ],
+            "n_studies_support": "2",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "26%",
+        "strengths": [
+          "Focus on teacher development",
+          "Explores relational aspects"
+        ],
+        "limitations": [
+          "Limited coverage of practical application themes"
+        ]
+      },
+      {
+        "approach": "Interdisciplinary and Critical Thinking Framework",
+        "justification": "This framework highlights the importance of interdisciplinary learning and critical thinking in mathematics education, reflecting findings related to Interdisciplinary Learning and Critical Thinking.",
+        "general_objective": "To assess the role of interdisciplinary learning and critical thinking in mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Evaluate the impact of Interdisciplinary Learning on student understanding.",
+            "key_themes": [
+              "Interdisciplinary Learning"
+            ],
+            "n_studies_support": "2",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Examine the development of Critical Thinking skills through mathematics education.",
+            "key_themes": [
+              "Critical Thinking"
+            ],
+            "n_studies_support": "2",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Investigate the relationship between Problem-Based Learning and Critical Thinking.",
+            "key_themes": [
+              "Problem-Based Learning",
+              "Critical Thinking"
+            ],
+            "n_studies_support": "3",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "11%",
+        "strengths": [
+          "Focus on critical thinking",
+          "Explores interdisciplinary connections"
+        ],
+        "limitations": [
+          "Limited coverage of high-robustness themes"
+        ]
+      }
+    ],
+    "recommendation": "The Cultural and Practical Integration Framework is recommended due to its comprehensive coverage of high-robustness themes and its integrative approach to cultural relevance and practical application in mathematics education.",
+    "_theme_reference_check": {
+      "valid_references": 10,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "session_id": "20260306_111529",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T11:17:57.200828",
+  "data": {
+    "themes": [
+      {
+        "name": "Philosophical values in architectural elements",
+        "definition": "The ethical and cultural values embodied in Javanese mosque architecture and ornaments, such as relationships with God and humans, and moral traits like openness and humility.",
+        "evidence": [
+          "[Zuliana2023] philosophical value and geometrical patterns of the famous architecture and ornament",
+          "[Zuliana2023] relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation and character development",
+          "Ethnomathematical educational integration"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometrical patterns in architectural design",
+        "definition": "The application of mathematical shapes (cuboid, cylinder) and symmetry transformations (rotation) in mosque architecture as a basis for educational resources.",
+        "evidence": [
+          "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematical educational integration",
+          "Geometrical patterns in architecture"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematical educational integration",
+        "definition": "Using cultural contexts like mosque architecture as teaching tools to connect indigenous knowledge to formal mathematical concepts in primary education.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation and character development",
+          "Geometrical patterns in architectural design"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural preservation and character development",
+        "definition": "Using architectural philosophy to foster appreciation for indigenous culture and instill moral values through educational practices.",
+        "evidence": [
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in indigenous culture and good character values"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Philosophical values in architectural elements",
+          "Ethnomathematical educational integration"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 1,
+          "verified": false
+        }
+      },
+      {
+        "name": "Qualitative ethnographic methods in educational research",
+        "definition": "Application of ethnography including observation, documentation, and focus groups with cultural practitioners to explore educational relevance of architectural designs.",
+        "evidence": [
+          "[Zuliana2023] used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Discussion (FGD)",
+          "[Zuliana2023] interviews, observation, and documentation were conducted during the research"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural context analysis",
+          "Collaborative data collection with educators"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "All themes derived from a single article, limiting generalizability. The focus on Javanese mosque architecture reflects a narrow cultural scope. Qualitative methods dominate, contrasting with the lack of quantitative data noted in the abstract.",
+    "grounding_notes": "Evidence relies entirely on Zuliana2023. Some concepts (e.g., 'cultural preservation') appear only once, reducing robustness. The quality issues (missing objective, conclusion) constrained analysis of research context.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.86,
+      "total_hallucination_flags": 1,
+      "verification_details": [
+        {
+          "theme_name": "Philosophical values in architectural elements",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] philosophical value and geometrical patterns of the famous architecture and ornament",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometrical patterns in architectural design",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematical educational integration",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural preservation and character development",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in indigenous culture and good character values",
+              "score": 0.59,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.59): '[Zuliana2023] the philosophical significance of th...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Qualitative ethnographic methods in educational research",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Discussion (FGD)",
+              "score": 0.82,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Zuliana2023] interviews, observation, and documentation were conducted during the research",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

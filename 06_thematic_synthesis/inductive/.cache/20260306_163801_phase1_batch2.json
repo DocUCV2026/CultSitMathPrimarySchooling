@@ -1,0 +1,351 @@
+{
+  "session_id": "20260306_163801",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T16:42:17.154930",
+  "data": {
+    "themes": [
+      {
+        "name": "Culturally Embedded Mathematics Instruction",
+        "definition": "Integration of cultural artifacts, practices, and student backgrounds into mathematics pedagogy to enhance relevance and engagement. This approach emphasizes leveraging learners' cultural funds of knowledge and contextualizing mathematical concepts through ethnomathematics.",
+        "evidence": [
+          "[Min2023] 'pre-service teachers' lively voices...unpack their beliefs on the characteristics of culturally and linguistically responsive math and science teaching'",
+          "[Motseki2026] 'Ndebele artifacts present an opportunity for teachers to teach geometry...modify geometry and other content and teaching techniques'",
+          "[Owusu2023] 'mathematical concepts found in cultural games can teach children in grades 4-6 mathematics...show where they fit into the curriculum'"
+        ],
+        "articles": [
+          "Min2023",
+          "Motseki2026",
+          "Owusu2023",
+          "Nugraha2020",
+          "Payadnya2025",
+          "Syahrial2020",
+          "Permatasari2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "ethnomathematics",
+          "cultural relevance",
+          "contextual teaching",
+          "funds of knowledge"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education (RME) Application",
+        "definition": "Pedagogical approach linking abstract mathematics to real-world scenarios through problem-solving contexts. Involves using models, progressive formalization, and student-centered exploration to foster deeper conceptual understanding.",
+        "evidence": [
+          "[Ndiung2021] 'Treffinger learning model using RME principles...better than conventional learning model'",
+          "[Putrawangsa2021] 'spatial representation of percentage in the form of a bar model...pedagogical concepts of RME'",
+          "[Zubainur2020] 'real problems...using models or symbols to scaffold students from concrete to more formal knowledge'"
+        ],
+        "articles": [
+          "Ndiung2021",
+          "Putrawangsa2021",
+          "Nugraheni2021",
+          "Putri2018",
+          "Syafriafdi2019",
+          "Zubainur2020",
+          "Permatasari2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "contextual problem-solving",
+          "mathematical modeling",
+          "progressive formalization"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Technological and Innovative Pedagogical Approaches",
+        "definition": "Utilization of digital tools and novel teaching methods to enhance mathematical engagement and understanding. Includes game-based learning, mobile applications, and transdisciplinary knowledge management frameworks.",
+        "evidence": [
+          "[Ng2025] 'Minecraft: Education Edition with Padlet, Telegram, and YouTube...transdisciplinary knowledge management framework'",
+          "[Supriadi2024] 'Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through traditional games'",
+          "[Zhou2025] 'Family Math Night event on preservice teachers' perceptions...teaching mathematics at Family Math Night in relevant ways'"
+        ],
+        "articles": [
+          "Ng2025",
+          "Supriadi2024",
+          "Zhou2025",
+          "Payadnya2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "digital collaboration",
+          "game-based learning",
+          "mobile learning"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Development of Mathematical Reasoning Through Contextual Representations",
+        "definition": "Use of visual-schematic models and concrete-pictorial-abstraction sequences to support conceptual understanding of mathematical operations, proportions, and symbolic relationships.",
+        "evidence": [
+          "[Putrawangsa2021] 'bar helps visualize proportional relationship...switch thinking between magnitudes'",
+          "[Phukongchana2019] 'set of symbolic representations: number sentences, mathematical signs, drawing a line, circle, and arrow'",
+          "[Zeljic2021] 'not even in geometric context did students use visual representations'"
+        ],
+        "articles": [
+          "Putrawangsa2021",
+          "Phukongchana2019",
+          "Zeljic2021",
+          "Ndiung2021",
+          "VirdinartiPutra2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "spatial reasoning",
+          "visual-schematic representations",
+          "proportional thinking"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Competency and Cross-Cultural Pedagogical Integration",
+        "definition": "Challenges and strategies in preparing educators to implement culturally responsive and contextually relevant mathematics instruction, including understanding of RME characteristics and creative thinking development.",
+        "evidence": [
+          "[Zubainur2020] 'teacher did not understand three of the five characteristics of RME...did not realize relationship between mathematical concepts'",
+          "[Supriadi2024] 'students experienced epistemological obstacles...deficiency in creativity'",
+          "[Wilson2017] 'preservice teachers used [cultural competency resources] to identify important teaching practices'"
+        ],
+        "articles": [
+          "Zubainur2020",
+          "Supriadi2024",
+          "Wilson2017",
+          "Nugraha2020",
+          "Syahrial2020"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "teacher preparedness",
+          "cultural competency",
+          "creative thinking obstacles"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      }
+    ],
+    "meta_observations": "Emerging pattern of cultural contextualization across multiple themes indicates strong emphasis on decolonizing mathematics pedagogy. Contrast between symbolic and situational mathematical abilities (Shen2025) emerged as unexpected but recurring subtheme. Several studies (Ng2025, Zhou2025) demonstrate innovative community-school partnerships.",
+    "grounding_notes": "Cross-cutting themes related to technology-enhanced learning had limited direct evidence compared to cultural contextualization themes. Some concepts like 'situational mathematical ability' (Shen2025) were mentioned only once but conceptually linked to other themes.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.44,
+      "total_hallucination_flags": 12,
+      "verification_details": [
+        {
+          "theme_name": "Culturally Embedded Mathematics Instruction",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Min2023] 'pre-service teachers' lively voices...unpack their beliefs on the characteristics of culturally and linguistically responsive math and science teaching'",
+              "score": 0.71,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Motseki2026] 'Ndebele artifacts present an opportunity for teachers to teach geometry...modify geometry and other content and teaching techniques'",
+              "score": 0.53,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Owusu2023] 'mathematical concepts found in cultural games can teach children in grades 4-6 mathematics...show where they fit into the curriculum'",
+              "score": 0.64,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Min2023",
+            "Motseki2026",
+            "Owusu2023",
+            "Nugraha2020",
+            "Payadnya2025",
+            "Syahrial2020",
+            "Permatasari2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.71), not verbatim: '[Min2023] 'pre-service teachers' lively voices...u...'",
+            "Quote not found in source texts (score=0.53): '[Motseki2026] 'Ndebele artifacts present an opport...'",
+            "Paraphrase detected (score=0.64), not verbatim: '[Owusu2023] 'mathematical concepts found in cultur...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education (RME) Application",
+          "evidence_verified": [
+            {
+              "quote": "[Zubainur2020] 'real problems...using models or symbols to scaffold students from concrete to more formal knowledge'",
+              "score": 0.81,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Ndiung2021] 'Treffinger learning model using RME principles...better than conventional learning model'",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Putrawangsa2021] 'spatial representation of percentage in the form of a bar model...pedagogical concepts of RME'",
+              "score": 0.69,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Ndiung2021",
+            "Putrawangsa2021",
+            "Nugraheni2021",
+            "Putri2018",
+            "Syafriafdi2019",
+            "Zubainur2020",
+            "Permatasari2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Ndiung2021] 'Treffinger learning model using RME ...'",
+            "Paraphrase detected (score=0.69), not verbatim: '[Putrawangsa2021] 'spatial representation of perce...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Technological and Innovative Pedagogical Approaches",
+          "evidence_verified": [
+            {
+              "quote": "[Supriadi2024] 'Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through traditional games'",
+              "score": 0.81,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Ng2025] 'Minecraft: Education Edition with Padlet, Telegram, and YouTube...transdisciplinary knowledge management framework'",
+              "score": 0.62,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Zhou2025] 'Family Math Night event on preservice teachers' perceptions...teaching mathematics at Family Math Night in relevant ways'",
+              "score": 0.44,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Ng2025",
+            "Supriadi2024",
+            "Zhou2025",
+            "Payadnya2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.62), not verbatim: '[Ng2025] 'Minecraft: Education Edition with Padlet...'",
+            "Quote not found in source texts (score=0.44): '[Zhou2025] 'Family Math Night event on preservice ...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Development of Mathematical Reasoning Through Contextual Representations",
+          "evidence_verified": [
+            {
+              "quote": "[Zeljic2021] 'not even in geometric context did students use visual representations'",
+              "score": 0.82,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Putrawangsa2021] 'bar helps visualize proportional relationship...switch thinking between magnitudes'",
+              "score": 0.3,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Phukongchana2019] 'set of symbolic representations: number sentences, mathematical signs, drawing a line, circle, and arrow'",
+              "score": 0.53,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Putrawangsa2021",
+            "Phukongchana2019",
+            "Zeljic2021",
+            "Ndiung2021",
+            "VirdinartiPutra2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.30): '[Putrawangsa2021] 'bar helps visualize proportiona...'",
+            "Quote not found in source texts (score=0.53): '[Phukongchana2019] 'set of symbolic representation...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Competency and Cross-Cultural Pedagogical Integration",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Zubainur2020] 'teacher did not understand three of the five characteristics of RME...did not realize relationship between mathematical concepts'",
+              "score": 0.58,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Supriadi2024] 'students experienced epistemological obstacles...deficiency in creativity'",
+              "score": 0.38,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Wilson2017] 'preservice teachers used [cultural competency resources] to identify important teaching practices'",
+              "score": 0.25,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Zubainur2020",
+            "Supriadi2024",
+            "Wilson2017",
+            "Nugraha2020",
+            "Syahrial2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.58): '[Zubainur2020] 'teacher did not understand three o...'",
+            "Quote not found in source texts (score=0.38): '[Supriadi2024] 'students experienced epistemologic...'",
+            "Quote not found in source texts (score=0.25): '[Wilson2017] 'preservice teachers used [cultural c...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

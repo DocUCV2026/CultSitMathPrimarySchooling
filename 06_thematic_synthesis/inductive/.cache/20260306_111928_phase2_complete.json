@@ -1,0 +1,128 @@
+{
+  "session_id": "20260306_111928",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T11:23:43.346216",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Ethnomathematical and Cultural Approaches",
+        "relationship_type": "complementary",
+        "description": "Both emphasize cultural contexts but differ in focus: RME uses interactive tasks tied to localized scenarios, while Ethnomathematical Approaches integrate indigenous knowledge and artifacts for relevance.",
+        "n_studies_support": "5-7",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Culturally Responsive Pedagogy",
+        "relationship_type": "association",
+        "description": "Shared connection to social justice and equity through contextualized learning; RME’s localized scenarios align with Culturally Responsive Pedagogy’s emphasis on community-relevant contexts.",
+        "n_studies_support": "4-6",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Visual and Technological Tools",
+        "theme_b": "Collaborative and Play-Based Strategies",
+        "relationship_type": "association",
+        "description": "Digital engagement strategies (e.g., gamified interfaces) are linked to gamification of learning, often facilitating communal problem-solving activities.",
+        "n_studies_support": "6-8",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Ethnomathematical and Cultural Approaches",
+        "theme_b": "Culturally Responsive Pedagogy",
+        "relationship_type": "complementary",
+        "description": "Ethnomathematical Approaches prioritize local wisdom integration, while Culturally Responsive Pedagogy focuses on teacher cultural competence and social justice modeling.",
+        "n_studies_support": "3-5",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Metacognitive and Problem-Solving Skills",
+        "theme_b": "Realistic Mathematics Education (RME)",
+        "relationship_type": "causation",
+        "description": "RME’s contextualized problem-solving directly fosters critical thinking and 21st-century competencies by grounding abstract concepts in real-life scenarios.",
+        "n_studies_support": "4-6",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Visual and Technological Tools",
+        "theme_b": "Ethnomathematical and Cultural Approaches",
+        "relationship_type": "contradiction",
+        "description": "Tension exists between high-tech visual tools (e.g., digital media) and traditional/indigenous methods (e.g., local wisdom integration), suggesting divergent approaches to cultural relevance.",
+        "n_studies_support": "2-3",
+        "robustness": "Low"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Cultural Context Integration",
+        "components": [
+          "Realistic Mathematics Education (RME)",
+          "Ethnomathematical and Cultural Approaches"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Technology-Enhanced Engagement",
+        "components": [
+          "Visual and Technological Tools",
+          "Collaborative and Play-Based Strategies"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Social Justice and Localized Learning",
+        "components": [
+          "Realistic Mathematics Education (RME)",
+          "Culturally Responsive Pedagogy"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Multimodal Collaborative Learning",
+        "components": [
+          "Visual and Technological Tools",
+          "Collaborative and Play-Based Strategies",
+          "Realistic Mathematics Education (RME)"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Problem-Solving Across Contexts",
+        "components": [
+          "Metacognitive and Problem-Solving Skills",
+          "Realistic Mathematics Education (RME)"
+        ],
+        "frequency": "Medium"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Cultural Context Integration",
+        "justification": "RME, Ethnomathematical Approaches, and Culturally Responsive Pedagogy all foreground cultural relevance but through distinct mechanisms (contextualization, preservation, equity).",
+        "coverage": "54%",
+        "research_potential": "Clarifies how different cultural integration models affect student engagement and equity outcomes."
+      },
+      {
+        "axis": "Technology vs. Traditional Methods",
+        "justification": "Contradictory use of high-tech tools (Visual Tools) versus indigenous/local wisdom (Ethnomathematical Approaches) to address cultural relevance.",
+        "coverage": "37%",
+        "research_potential": "Highlights tensions between modernization and preservation in mathematics education."
+      },
+      {
+        "axis": "Problem-Solving and Social Dynamics",
+        "justification": "RME, Collaborative Strategies, and Metacognitive Skills intersect in promoting critical thinking through individual and communal problem-solving.",
+        "coverage": "39%",
+        "research_potential": "Informs strategies for balancing structured problem-solving with peer interaction and self-regulation."
+      }
+    ],
+    "gaps_and_contradictions": "Notable gaps include limited integration of Metacognitive Skills with Culturally Responsive Pedagogy (only 5 studies) and unresolved contradictions between technology-driven and traditional cultural approaches. Few studies examine how 21st-century competencies interact with ethnically diverse or socially just pedagogies. The low robustness of conflicting relationships (e.g., Visual Tools vs. Ethnomathematical) suggests underexplored trade-offs in instructional design.",
+    "_theme_reference_check": {
+      "valid_references": 12,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

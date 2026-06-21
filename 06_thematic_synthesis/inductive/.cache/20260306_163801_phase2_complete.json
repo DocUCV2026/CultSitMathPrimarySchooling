@@ -1,0 +1,105 @@
+{
+  "session_id": "20260306_163801",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T16:44:27.207792",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Cultural and Ethnomathematical Integration",
+        "relationship_type": "complementary",
+        "description": "RME’s contextual problem-solving aligns with cultural integration’s focus on community-based problems. Both use contextualized tasks to bridge formal mathematics with lived experiences.",
+        "n_studies_support": "7",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Problem-Solving and Mathematical Reasoning",
+        "relationship_type": "association",
+        "description": "RME’s collaborative-exploratory strategies overlap with problem-solving’s emphasis on open-ended tasks and visual-spatial representation for conceptual exploration.",
+        "n_studies_support": "6",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Cultural and Ethnomathematical Integration",
+        "theme_b": "Technological and Innovative Pedagogical Tools",
+        "relationship_type": "association",
+        "description": "Cultural game-based applications integrate ethnomathematical artifacts (e.g., traditional games) with digital tools to modernize cultural practices in mathematics instruction.",
+        "n_studies_support": "4",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Problem-Solving and Mathematical Reasoning",
+        "theme_b": "Technological and Innovative Pedagogical Tools",
+        "relationship_type": "complementary",
+        "description": "Digital collaboration platforms enhance visual-spatial reasoning by enabling shared problem-solving in virtual environments.",
+        "n_studies_support": "3",
+        "robustness": "Low"
+      },
+      {
+        "theme_a": "Cultural and Ethnomathematical Integration",
+        "theme_b": "Teacher Competency in Contextual Mathematics",
+        "relationship_type": "causation",
+        "description": "Cultural pedagogical challenges (e.g., lack of training in ethnomathematical practices) hinder effective implementation of culturally responsive instruction.",
+        "n_studies_support": "4",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Teacher Competency in Contextual Mathematics",
+        "theme_b": "Realistic Mathematics Education (RME)",
+        "relationship_type": "contradiction",
+        "description": "Teacher gaps in RME principles (e.g., progressive formalization) sometimes result in rigid task design, conflicting with RME’s student-centered discovery approach.",
+        "n_studies_support": "3",
+        "robustness": "Low"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Integration of RME and cultural themes in task design",
+        "components": [
+          "Realistic Mathematics Education (RME)",
+          "Cultural and Ethnomathematical Integration"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Technology-enhanced cultural problem-solving",
+        "components": [
+          "Cultural and Ethnomathematical Integration",
+          "Technological and Innovative Pedagogical Tools"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Problem-solving with visual-digital scaffolding",
+        "components": [
+          "Problem-Solving and Mathematical Reasoning",
+          "Technological and Innovative Pedagogical Tools"
+        ],
+        "frequency": "Medium"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Contextualization Depth in Pedagogy",
+        "justification": "Differentiates themes by how deeply they embed cultural/reality-based contexts (e.g., RME vs. Cultural Integration vs. Teacher Competency challenges).",
+        "coverage": "50%",
+        "research_potential": "Clarifies how varying levels of contextualization affect student engagement and equity."
+      },
+      {
+        "axis": "Innovation Spectrum: Tradition vs. Technology",
+        "justification": "Maps traditional (ethno-mathematics) and modern (digital tools) innovations, highlighting tensions between preservation and modernization.",
+        "coverage": "30%",
+        "research_potential": "Reveals gaps in synthesizing cultural knowledge with 21st-century tools."
+      }
+    ],
+    "gaps_and_contradictions": "Limited research on merging RME principles with scalable digital tools. Contradictions exist between teacher-reported difficulties adapting cultural methods and studies advocating tech-enhanced cultural games. Few studies address systemic barriers (e.g., policy or curricular constraints) linking Teacher Competency with broader implementation.",
+    "_theme_reference_check": {
+      "valid_references": 12,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

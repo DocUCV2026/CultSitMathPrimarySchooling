@@ -1,0 +1,904 @@
+{
+  "fwci": {
+    "n_articles_with_fwci": 33,
+    "n_articles_with_percentile": 33,
+    "fwci_mean": 4.498,
+    "fwci_median": 1.074,
+    "fwci_std": 8.148,
+    "pct_above_1": 54.5,
+    "pct_top_10": 12.1,
+    "pct_top_1": 3.0,
+    "fwci_by_topic": [
+      {
+        "topic": "STEM Education",
+        "median": 26.1405,
+        "mean": 26.1405,
+        "n": 1
+      },
+      {
+        "topic": "Science Education and Pedagogy",
+        "median": 8.7683,
+        "mean": 8.7683,
+        "n": 1
+      },
+      {
+        "topic": "Parental Involvement in Education",
+        "median": 6.7153,
+        "mean": 6.7153,
+        "n": 1
+      },
+      {
+        "topic": "African Education and Politics",
+        "median": 5.0269,
+        "mean": 5.0269,
+        "n": 1
+      },
+      {
+        "topic": "Educational Games and Gamification",
+        "median": 4.4867,
+        "mean": 4.4867,
+        "n": 1
+      },
+      {
+        "topic": "Mathematics Education and Teaching Techniques",
+        "median": 1.9165,
+        "mean": 8.225185714285715,
+        "n": 7
+      },
+      {
+        "topic": "Cognitive and developmental aspects of mathematical skills",
+        "median": 1.5073,
+        "mean": 1.6124333333333336,
+        "n": 3
+      },
+      {
+        "topic": "Mathematics Education and Pedagogy",
+        "median": 1.05315,
+        "mean": 2.7744750000000002,
+        "n": 12
+      },
+      {
+        "topic": "Social Skills and Education",
+        "median": 0.9583,
+        "mean": 0.9583,
+        "n": 1
+      },
+      {
+        "topic": "Mathematics Education and Programs",
+        "median": 0.4123,
+        "mean": 0.4123,
+        "n": 1
+      },
+      {
+        "topic": "Statistics Education and Methodologies",
+        "median": 0.2332,
+        "mean": 0.2332,
+        "n": 1
+      },
+      {
+        "topic": "Educational Assessment and Pedagogy",
+        "median": 0.0,
+        "mean": 0.0,
+        "n": 1
+      },
+      {
+        "topic": "Education, Law, and Society",
+        "median": 0.0,
+        "mean": 0.0,
+        "n": 1
+      },
+      {
+        "topic": "Vascular anomalies and interventions",
+        "median": 0.0,
+        "mean": 0.0,
+        "n": 1
+      }
+    ],
+    "fwci_temporal": [
+      {
+        "year": 2016,
+        "median": 5.601,
+        "mean": 5.601,
+        "n": 2
+      },
+      {
+        "year": 2017,
+        "median": 5.027,
+        "mean": 10.467,
+        "n": 3
+      },
+      {
+        "year": 2018,
+        "median": 1.029,
+        "mean": 1.029,
+        "n": 2
+      },
+      {
+        "year": 2019,
+        "median": 0.0,
+        "mean": 4.087,
+        "n": 3
+      },
+      {
+        "year": 2020,
+        "median": 9.052,
+        "mean": 9.052,
+        "n": 1
+      },
+      {
+        "year": 2021,
+        "median": 0.464,
+        "mean": 0.464,
+        "n": 1
+      },
+      {
+        "year": 2023,
+        "median": 1.917,
+        "mean": 4.486,
+        "n": 5
+      },
+      {
+        "year": 2024,
+        "median": 1.27,
+        "mean": 2.317,
+        "n": 6
+      },
+      {
+        "year": 2025,
+        "median": 0.0,
+        "mean": 5.075,
+        "n": 9
+      },
+      {
+        "year": 2026,
+        "median": 0.0,
+        "mean": 0.0,
+        "n": 1
+      }
+    ]
+  },
+  "price_index": {
+    "n_articles": 39,
+    "price_index_mean": 43.8,
+    "price_index_median": 42.3,
+    "median_ref_age_mean": 7.5,
+    "median_ref_age_median": 6.0,
+    "total_refs": 1212,
+    "median_ref_age_overall": 6.0,
+    "price_index_temporal": [
+      {
+        "year": 2017,
+        "median_pi": 34.5,
+        "n": 8
+      },
+      {
+        "year": 2018,
+        "median_pi": 33.4,
+        "n": 2
+      },
+      {
+        "year": 2019,
+        "median_pi": 64.5,
+        "n": 3
+      },
+      {
+        "year": 2020,
+        "median_pi": 41.7,
+        "n": 3
+      },
+      {
+        "year": 2021,
+        "median_pi": 10.2,
+        "n": 4
+      },
+      {
+        "year": 2023,
+        "median_pi": 37.8,
+        "n": 5
+      },
+      {
+        "year": 2024,
+        "median_pi": 40.4,
+        "n": 5
+      },
+      {
+        "year": 2025,
+        "median_pi": 51.5,
+        "n": 8
+      },
+      {
+        "year": 2026,
+        "median_pi": 66.7,
+        "n": 1
+      }
+    ]
+  },
+  "concept_evolution": {
+    "n_concepts_total": 204,
+    "n_top_concepts": 25,
+    "top_concepts": [
+      "Mathematics",
+      "Education",
+      "Mathematics education",
+      "Psychology",
+      "Computer science",
+      "Pedagogy",
+      "Sociology",
+      "Context (archaeology)",
+      "Social psychology",
+      "Teaching method",
+      "Philosophy",
+      "Biology",
+      "Programming language",
+      "Linguistics",
+      "Political science",
+      "Law",
+      "Artificial intelligence",
+      "Process (computing)",
+      "Operating system",
+      "Geography",
+      "Archaeology",
+      "Physics",
+      "Paleontology",
+      "Indonesian",
+      "Professional development"
+    ],
+    "lifecycles": [
+      {
+        "concept": "Mathematics",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 49,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Education",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 49,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Mathematics education",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 44,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Psychology",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2017,
+        "total": 36,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Computer science",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2025,
+        "total": 29,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Pedagogy",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2017,
+        "total": 27,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Sociology",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2023,
+        "total": 12,
+        "phase": "active"
+      },
+      {
+        "concept": "Context (archaeology)",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2017,
+        "total": 10,
+        "phase": "foundational"
+      },
+      {
+        "concept": "Social psychology",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2024,
+        "total": 10,
+        "phase": "active"
+      },
+      {
+        "concept": "Teaching method",
+        "first_year": 2017,
+        "last_year": 2026,
+        "peak_year": 2025,
+        "total": 10,
+        "phase": "active"
+      },
+      {
+        "concept": "Philosophy",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2023,
+        "total": 9,
+        "phase": "active"
+      },
+      {
+        "concept": "Biology",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2021,
+        "total": 9,
+        "phase": "active"
+      },
+      {
+        "concept": "Programming language",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2021,
+        "total": 8,
+        "phase": "active"
+      },
+      {
+        "concept": "Linguistics",
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2020,
+        "total": 7,
+        "phase": "active"
+      },
+      {
+        "concept": "Political science",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2017,
+        "total": 7,
+        "phase": "active"
+      },
+      {
+        "concept": "Law",
+        "first_year": 2017,
+        "last_year": 2025,
+        "peak_year": 2017,
+        "total": 7,
+        "phase": "active"
+      },
+      {
+        "concept": "Artificial intelligence",
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2017,
+        "total": 7,
+        "phase": "active"
+      },
+      {
+        "concept": "Process (computing)",
+        "first_year": 2017,
+        "last_year": 2021,
+        "peak_year": 2017,
+        "total": 7,
+        "phase": "declining"
+      },
+      {
+        "concept": "Operating system",
+        "first_year": 2017,
+        "last_year": 2021,
+        "peak_year": 2017,
+        "total": 7,
+        "phase": "declining"
+      },
+      {
+        "concept": "Geography",
+        "first_year": 2018,
+        "last_year": 2024,
+        "peak_year": 2018,
+        "total": 6,
+        "phase": "active"
+      },
+      {
+        "concept": "Archaeology",
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2024,
+        "total": 6,
+        "phase": "active"
+      },
+      {
+        "concept": "Physics",
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2018,
+        "total": 6,
+        "phase": "active"
+      },
+      {
+        "concept": "Paleontology",
+        "first_year": 2017,
+        "last_year": 2021,
+        "peak_year": 2021,
+        "total": 6,
+        "phase": "active"
+      },
+      {
+        "concept": "Indonesian",
+        "first_year": 2018,
+        "last_year": 2025,
+        "peak_year": 2018,
+        "total": 5,
+        "phase": "active"
+      },
+      {
+        "concept": "Professional development",
+        "first_year": 2017,
+        "last_year": 2024,
+        "peak_year": 2017,
+        "total": 5,
+        "phase": "active"
+      }
+    ],
+    "diversity": [
+      {
+        "year": 2017,
+        "shannon": 3.9302,
+        "n_concepts": 73
+      },
+      {
+        "year": 2018,
+        "shannon": 3.4147,
+        "n_concepts": 32
+      },
+      {
+        "year": 2019,
+        "shannon": 2.8865,
+        "n_concepts": 20
+      },
+      {
+        "year": 2020,
+        "shannon": 3.3428,
+        "n_concepts": 36
+      },
+      {
+        "year": 2021,
+        "shannon": 3.7348,
+        "n_concepts": 51
+      },
+      {
+        "year": 2023,
+        "shannon": 3.6765,
+        "n_concepts": 47
+      },
+      {
+        "year": 2024,
+        "shannon": 3.6633,
+        "n_concepts": 51
+      },
+      {
+        "year": 2025,
+        "shannon": 4.011,
+        "n_concepts": 84
+      },
+      {
+        "year": 2026,
+        "shannon": 2.6391,
+        "n_concepts": 14
+      }
+    ]
+  },
+  "topic_flow": {
+    "status": "no_data"
+  },
+  "beauty_coefficient": {
+    "n_articles": 12,
+    "top_sleeping_beauties": [
+      {
+        "key": "Irdawati2019",
+        "title": "Realistic Mathematics Education (RME) Approach to Enhance Mathematical Cognition",
+        "year": 2019,
+        "beauty_coefficient": 3.0,
+        "peak_year": 2023,
+        "peak_citations": 2,
+        "cited_by_count": 5,
+        "sleeping_years": 4
+      },
+      {
+        "key": "Sawatzki2017",
+        "title": "Lessons in financial literacy task design: authentic, imaginable, useful",
+        "year": 2017,
+        "beauty_coefficient": 2.54,
+        "peak_year": 2022,
+        "peak_citations": 6,
+        "cited_by_count": 29,
+        "sleeping_years": 5
+      },
+      {
+        "key": "Coleman2017",
+        "title": "Communal and Individual Learning Contexts as They Relate to Mathematics Achievem",
+        "year": 2017,
+        "beauty_coefficient": 2.5,
+        "peak_year": 2019,
+        "peak_citations": 5,
+        "cited_by_count": 23,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Zuliana2023",
+        "title": "The Geometrical Patterns and Philosophical Value of Javanese Traditional Mosque ",
+        "year": 2023,
+        "beauty_coefficient": 1.5,
+        "peak_year": 2025,
+        "peak_citations": 5,
+        "cited_by_count": 8,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Salami2017",
+        "title": "Transformation and decolonisation of mathematics education for sustainable devel",
+        "year": 2017,
+        "beauty_coefficient": 1.0,
+        "peak_year": 2020,
+        "peak_citations": 3,
+        "cited_by_count": 11,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Owusu2023",
+        "title": "Alikoto: Mathematics instruction and cultural games in Ghana",
+        "year": 2023,
+        "beauty_coefficient": 0.83,
+        "peak_year": 2025,
+        "peak_citations": 11,
+        "cited_by_count": 15,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Naidoo2017",
+        "title": "Teaching data handling in foundation phase: Teachers' experiences",
+        "year": 2017,
+        "beauty_coefficient": 0.5,
+        "peak_year": 2019,
+        "peak_citations": 1,
+        "cited_by_count": 4,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Zeljic2021",
+        "title": "Problem Solving in Realistic, Arithmetic/algebraic and Geometric Context",
+        "year": 2021,
+        "beauty_coefficient": 0.5,
+        "peak_year": 2023,
+        "peak_citations": 1,
+        "cited_by_count": 3,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Selvianiresa2017",
+        "title": "Contextual Teaching and Learning Approach of Mathematics in Primary Schools",
+        "year": 2017,
+        "beauty_coefficient": 0.25,
+        "peak_year": 2023,
+        "peak_citations": 25,
+        "cited_by_count": 110,
+        "sleeping_years": 6
+      },
+      {
+        "key": "Chasanah2020",
+        "title": "The effectiveness of learning models on written mathematical communication skill",
+        "year": 2020,
+        "beauty_coefficient": 0.14,
+        "peak_year": 2023,
+        "peak_citations": 14,
+        "cited_by_count": 52,
+        "sleeping_years": 3
+      },
+      {
+        "key": "Syafriafdi2019",
+        "title": "The tools of mathematics learning based on realistic mathematics education appro",
+        "year": 2019,
+        "beauty_coefficient": 0.09,
+        "peak_year": 2021,
+        "peak_citations": 24,
+        "cited_by_count": 56,
+        "sleeping_years": 2
+      },
+      {
+        "key": "Putri2018",
+        "title": "Learning fraction through the context of Asian Games 2018",
+        "year": 2018,
+        "beauty_coefficient": 0.0,
+        "peak_year": 2021,
+        "peak_citations": 3,
+        "cited_by_count": 12,
+        "sleeping_years": 3
+      }
+    ],
+    "b_mean": 1.07,
+    "b_median": 0.67,
+    "b_max": 3.0
+  },
+  "css_classification": {
+    "n_articles": 62,
+    "beta_1": 9.4,
+    "beta_2": 33.5,
+    "beta_3": 69.0,
+    "all_betas": [
+      9.4,
+      33.5,
+      69.0
+    ],
+    "class_distribution": {
+      "Poorly cited": 48,
+      "Fairly cited": 10,
+      "Remarkably cited": 3,
+      "Outstandingly cited": 1
+    },
+    "outstanding_articles": [
+      {
+        "key": "Selvianiresa2017",
+        "title": "Contextual Teaching and Learning Approach of Mathematics in Primary Schools",
+        "year": 2017,
+        "cited_by_count": 110,
+        "css_class": "Outstandingly cited"
+      }
+    ]
+  },
+  "outgrow_index": {
+    "n_articles": 38,
+    "cr_mean": 0.1386,
+    "cr_median": 0.068,
+    "top_outgrowers": [
+      {
+        "key": "Chasanah2020",
+        "title": "The effectiveness of learning models on written mathematical communication skill",
+        "year": 2020,
+        "cited_by_count": 52,
+        "n_refs": 47,
+        "rank_in_refs": 13,
+        "outgrow_index": 0.7292
+      },
+      {
+        "key": "Ndiung2021",
+        "title": "The Effect of Treffinger Creative Learning Model with the Use RME Principles on ",
+        "year": 2021,
+        "cited_by_count": 58,
+        "n_refs": 38,
+        "rank_in_refs": 16,
+        "outgrow_index": 0.5897
+      },
+      {
+        "key": "Motseki2026",
+        "title": "Transforming mathematics teaching through Ndebele art: an ethnomathematics persp",
+        "year": 2026,
+        "cited_by_count": 8,
+        "n_refs": 15,
+        "rank_in_refs": 8,
+        "outgrow_index": 0.5
+      },
+      {
+        "key": "Cherif2017",
+        "title": "Developing Mathematical Knowledge and Skills through the Awareness Approach of T",
+        "year": 2017,
+        "cited_by_count": 10,
+        "n_refs": 4,
+        "rank_in_refs": 3,
+        "outgrow_index": 0.4
+      },
+      {
+        "key": "Sawatzki2017",
+        "title": "Lessons in financial literacy task design: authentic, imaginable, useful",
+        "year": 2017,
+        "cited_by_count": 29,
+        "n_refs": 48,
+        "rank_in_refs": 33,
+        "outgrow_index": 0.3265
+      },
+      {
+        "key": "Syafriafdi2019",
+        "title": "The tools of mathematics learning based on realistic mathematics education appro",
+        "year": 2019,
+        "cited_by_count": 56,
+        "n_refs": 6,
+        "rank_in_refs": 5,
+        "outgrow_index": 0.2857
+      },
+      {
+        "key": "Nugraha2020",
+        "title": "Sundanese Ethnomathematics Context in Primary School Learning",
+        "year": 2020,
+        "cited_by_count": 26,
+        "n_refs": 24,
+        "rank_in_refs": 18,
+        "outgrow_index": 0.28
+      },
+      {
+        "key": "Salami2017",
+        "title": "Transformation and decolonisation of mathematics education for sustainable devel",
+        "year": 2017,
+        "cited_by_count": 11,
+        "n_refs": 15,
+        "rank_in_refs": 12,
+        "outgrow_index": 0.25
+      },
+      {
+        "key": "Zuliana2023",
+        "title": "The Geometrical Patterns and Philosophical Value of Javanese Traditional Mosque ",
+        "year": 2023,
+        "cited_by_count": 8,
+        "n_refs": 37,
+        "rank_in_refs": 29,
+        "outgrow_index": 0.2368
+      },
+      {
+        "key": "Chaves2023",
+        "title": "Improvement of pedagogical practices in mathematics from the intercultural Persp",
+        "year": 2023,
+        "cited_by_count": 1,
+        "n_refs": 26,
+        "rank_in_refs": 22,
+        "outgrow_index": 0.1852
+      },
+      {
+        "key": "Syahrial2020",
+        "title": "Ethnoconstructivism Analysis: Study of Pedagogic Mathematics Competence of Prima",
+        "year": 2020,
+        "cited_by_count": 24,
+        "n_refs": 32,
+        "rank_in_refs": 27,
+        "outgrow_index": 0.1818
+      },
+      {
+        "key": "Payadnya2025",
+        "title": "Exploring \"Wa Pat Nem Tus Dasa\": the potential of a Balinese traditional mod 2 c",
+        "year": 2025,
+        "cited_by_count": 2,
+        "n_refs": 34,
+        "rank_in_refs": 29,
+        "outgrow_index": 0.1714
+      },
+      {
+        "key": "Altiner2024",
+        "title": "Exploring measurement estimation strategies through concept cartoons designed wi",
+        "year": 2024,
+        "cited_by_count": 6,
+        "n_refs": 23,
+        "rank_in_refs": 20,
+        "outgrow_index": 0.1667
+      },
+      {
+        "key": "Owusu2023",
+        "title": "Alikoto: Mathematics instruction and cultural games in Ghana",
+        "year": 2023,
+        "cited_by_count": 15,
+        "n_refs": 22,
+        "rank_in_refs": 20,
+        "outgrow_index": 0.1304
+      },
+      {
+        "key": "Bunlang2024",
+        "title": "Students' mathematization in mathematics classrooms using the Thailand lesson st",
+        "year": 2024,
+        "cited_by_count": 2,
+        "n_refs": 16,
+        "rank_in_refs": 15,
+        "outgrow_index": 0.1176
+      }
+    ]
+  },
+  "citation_genealogy_h1": {
+    "n_refs_total": 1216,
+    "n_unique_concepts": 1503,
+    "n_unique_topics": 98,
+    "top_concepts": [
+      {
+        "concept": "Psychology",
+        "freq": 869
+      },
+      {
+        "concept": "Mathematics education",
+        "freq": 855
+      },
+      {
+        "concept": "Computer science",
+        "freq": 657
+      },
+      {
+        "concept": "Pedagogy",
+        "freq": 543
+      },
+      {
+        "concept": "Mathematics",
+        "freq": 489
+      },
+      {
+        "concept": "Sociology",
+        "freq": 451
+      },
+      {
+        "concept": "Philosophy",
+        "freq": 351
+      },
+      {
+        "concept": "Political science",
+        "freq": 300
+      },
+      {
+        "concept": "Law",
+        "freq": 265
+      },
+      {
+        "concept": "Biology",
+        "freq": 250
+      },
+      {
+        "concept": "Artificial intelligence",
+        "freq": 212
+      },
+      {
+        "concept": "Epistemology",
+        "freq": 193
+      },
+      {
+        "concept": "Neuroscience",
+        "freq": 159
+      },
+      {
+        "concept": "Social science",
+        "freq": 157
+      },
+      {
+        "concept": "Paleontology",
+        "freq": 154
+      },
+      {
+        "concept": "Social psychology",
+        "freq": 151
+      },
+      {
+        "concept": "Linguistics",
+        "freq": 143
+      },
+      {
+        "concept": "Physics",
+        "freq": 137
+      },
+      {
+        "concept": "Engineering",
+        "freq": 132
+      },
+      {
+        "concept": "Context (archaeology)",
+        "freq": 128
+      },
+      {
+        "concept": "Programming language",
+        "freq": 128
+      },
+      {
+        "concept": "Curriculum",
+        "freq": 126
+      },
+      {
+        "concept": "Statistics",
+        "freq": 121
+      },
+      {
+        "concept": "Teaching method",
+        "freq": 120
+      },
+      {
+        "concept": "Archaeology",
+        "freq": 113
+      }
+    ],
+    "ref_year_range": "1953-2025",
+    "ref_year_median": 2014
+  }
+}

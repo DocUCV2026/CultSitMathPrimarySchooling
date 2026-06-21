@@ -1,0 +1,286 @@
+{
+  "session_id": "20260306_111529",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T11:16:09.740226",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME) application",
+        "definition": "An approach contextualizing mathematical concepts through real-world scenarios and cultural contexts to enhance understanding, particularly for abstract topics like polyhedrons and multiplication principles.",
+        "evidence": [
+          "[Adha2024] 'The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.'",
+          "[Altiner2024] 'Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios.'"
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Irdawati2019"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "context-based learning",
+          "HOTS (Higher Order Thinking Skills)"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural integration in mathematics education",
+        "definition": "Incorporating local traditions, indigenous knowledge, and ethnomathematical practices to enrich learning relevance and engagement, particularly for Indigenous, low-SES, and minority students.",
+        "evidence": [
+          "[Basri2025] 'The development of the teaching materials is based on aspects of content, language, the integration of Madurese ethnomathematics, critical thinking indicators, and character development.'",
+          "[Gyamerah2025] 'Teachers articulated three distinct approaches to Indigenous knowledge integration into mathematics and science curricular: the Practical Inclusionist, which views IGK as supplementary; the Critical Incorporationist...'"
+        ],
+        "articles": [
+          "Basri2025",
+          "Gyamerah2025",
+          "Labuem2025",
+          "Lestari2025",
+          "Hortelano2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "ethnomathematics",
+          "intercultural pedagogy"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Problem-solving and critical thinking strategies",
+        "definition": "Focus on developing mathematical reasoning through structured approaches like measurement estimation strategies, logical-combinatorial thinking, and real-world problem modeling.",
+        "evidence": [
+          "[Altiner2024] 'Concept cartoon activities incorporated measurement estimation strategies such as prior knowledge, unit iteration/separation, segmentation/chunking, and comparison.'",
+          "[Lazic2025] 'An appropriate selection of content can significantly influence the optimal development of logical-combinatorial thinking in students.'"
+        ],
+        "articles": [
+          "Altiner2024",
+          "Lazic2025",
+          "Mei2025",
+          "Cherif2017",
+          "Diaz2017"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "HOTS",
+          "mathematization"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Pedagogical practices for marginalized student groups",
+        "definition": "Strategies addressing equity in mathematics education through funds of knowledge, culturally responsive teaching, and community-based approaches for Indigenous, Black, and rural students.",
+        "evidence": [
+          "[Cunningham2021] 'Black parents' experiential knowledge of race and racism...positions them to teach their children about the everyday importance and usefulness of mathematics.'",
+          "[Coleman2017] 'Pretest to posttest gains showed that students randomly selected for the communal learning context significantly outperformed students who learned in the individualistic context.'"
+        ],
+        "articles": [
+          "Cunningham2021",
+          "Coleman2017",
+          "Anderson2017",
+          "Diaz2017",
+          "Lestari2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "culturally responsive pedagogy",
+          "communal learning"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Digital tools and visual aids in mathematics instruction",
+        "definition": "Use of comics, concept cartoons, digital teaching materials, and visualization techniques to enhance engagement and comprehension across mathematical topics.",
+        "evidence": [
+          "[Canbulut2022] 'Not only that, it also helps expand students' thinking through the introduction of contextualized mathematics.'",
+          "[Bekiroglu2024] 'The relationship of the activities in the Greek Primary School 3rd-grade textbook with real life was analyzed based on Gainsburg's classification.'"
+        ],
+        "articles": [
+          "Canbulut2022",
+          "Bekiroglu2024",
+          "Furner2021",
+          "Padilla-Escorcia2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "medium",
+        "related_concepts": [
+          "interactive media",
+          "graphical representations"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Themes cluster around culturally contextualized pedagogy (RME and ethnomathematics), cognitive strategies (problem-solving), equity-focused practices, and technology integration. Surprisingly high emphasis on cultural relevance compared to traditional Western methods, with 4/5 themes linking mathematics to local contexts. Several abstracts show methodological limitations (e.g., no quantitative data) but maintain consistent thematic focus.",
+    "grounding_notes": "All themes are directly supported by verbatim evidence from the listed articles. Some concepts like 'HOTS' appear across multiple themes but are cited only where explicitly stated. Padilla-Escorcia2025 contributed minimal evidence due to truncated content but was included for the digital tools theme.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.93,
+      "total_hallucination_flags": 1,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME) application",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] 'The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Altiner2024] 'Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Irdawati2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural integration in mathematics education",
+          "evidence_verified": [
+            {
+              "quote": "[Basri2025] 'The development of the teaching materials is based on aspects of content, language, the integration of Madurese ethnomathematics, critical thinking indicators, and character development.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Gyamerah2025] 'Teachers articulated three distinct approaches to Indigenous knowledge integration into mathematics and science curricular: the Practical Inclusionist, which views IGK as supplementary; the Critical Incorporationist...'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Basri2025",
+            "Gyamerah2025",
+            "Labuem2025",
+            "Lestari2025",
+            "Hortelano2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Problem-solving and critical thinking strategies",
+          "evidence_verified": [
+            {
+              "quote": "[Altiner2024] 'Concept cartoon activities incorporated measurement estimation strategies such as prior knowledge, unit iteration/separation, segmentation/chunking, and comparison.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Lazic2025] 'An appropriate selection of content can significantly influence the optimal development of logical-combinatorial thinking in students.'",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Altiner2024",
+            "Lazic2025",
+            "Mei2025",
+            "Cherif2017",
+            "Diaz2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Pedagogical practices for marginalized student groups",
+          "evidence_verified": [
+            {
+              "quote": "[Coleman2017] 'Pretest to posttest gains showed that students randomly selected for the communal learning context significantly outperformed students who learned in the individualistic context.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Cunningham2021] 'Black parents' experiential knowledge of race and racism...positions them to teach their children about the everyday importance and usefulness of mathematics.'",
+              "score": 0.61,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Cunningham2021",
+            "Coleman2017",
+            "Anderson2017",
+            "Diaz2017",
+            "Lestari2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.61), not verbatim: '[Cunningham2021] 'Black parents' experiential know...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Digital tools and visual aids in mathematics instruction",
+          "evidence_verified": [
+            {
+              "quote": "[Canbulut2022] 'Not only that, it also helps expand students' thinking through the introduction of contextualized mathematics.'",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Bekiroglu2024] 'The relationship of the activities in the Greek Primary School 3rd-grade textbook with real life was analyzed based on Gainsburg's classification.'",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Canbulut2022",
+            "Bekiroglu2024",
+            "Furner2021",
+            "Padilla-Escorcia2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

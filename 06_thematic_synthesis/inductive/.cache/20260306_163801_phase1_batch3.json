@@ -1,0 +1,260 @@
+{
+  "session_id": "20260306_163801",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T16:43:11.507827",
+  "data": {
+    "themes": [
+      {
+        "name": "Ethnomathematical Study",
+        "definition": "Integration of cultural artifacts and practices into mathematics education, using indigenous architecture as a pedagogical resource. Emphasizes interpreting mathematical concepts through cultural contexts.",
+        "evidence": [
+          "[Zuliana2023] Aim. This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns...",
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Context Integration",
+          "Geometry Education",
+          "Philosophical Values"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Javanese Mosque Geometrical Patterns",
+        "definition": "Identification and analysis of specific geometric shapes (cuboid, cylinder), symmetrical designs, and transformation patterns (rotation) in mosque architecture as learning resources for geometry.",
+        "evidence": [
+          "[Zuliana2023] the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning...",
+          "[Zuliana2023] symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Mathematical Learning",
+          "Architectural Ornamentation",
+          "Geometry Transformation"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Philosophical Values in Architecture",
+        "definition": "Moral and spiritual principles embedded in mosque design, emphasizing relationships (humans, God, community), Islamic tenets (iman, ikhsan), and virtues like openness, honesty, and humility.",
+        "evidence": [
+          "[Zuliana2023] philosophical value... relationship between humans and God, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience...",
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Preservation",
+          "Ethical Values",
+          "Islam"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometry Education Application",
+        "definition": "Pedagogical use of cultural artifacts (e.g., mosques) to teach geometry in primary schools, linking spatial reasoning with historical-architectural examples.",
+        "evidence": [
+          "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry",
+          "[Zuliana2023] starting point to the mathematical learning process"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematics",
+          "Mathematical Learning",
+          "Primary School Curriculum"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural Context Integration in Math Learning",
+        "definition": "Using local cultural practices and artifacts as a foundational framework for understanding mathematical concepts, aiming to preserve heritage while enhancing educational content.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture..."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural Preservation",
+          "Ethnomathematics",
+          "Educational Resource"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Focus on linking cultural artifacts (mosques) with geometry education and values education. Heavy reliance on qualitative methods despite absence of quantitative data. Single-article focus limits theme frequency variability.",
+    "grounding_notes": "All themes grounded in explicit text; no extrapolation beyond verbatim statements. Confidence scores high for directly cited themes; frequency marked Low due to singleton dataset.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.86,
+      "total_hallucination_flags": 2,
+      "verification_details": [
+        {
+          "theme_name": "Ethnomathematical Study",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Zuliana2023] Aim. This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns...",
+              "score": 0.3,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.30): '[Zuliana2023] Aim. This study is an ethnomathemati...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Javanese Mosque Geometrical Patterns",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning...",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Philosophical Values in Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Zuliana2023] philosophical value... relationship between humans and God, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience...",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Zuliana2023] philosophical value... relationship ...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometry Education Application",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] starting point to the mathematical learning process",
+              "score": 0.88,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural Context Integration in Math Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture...",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

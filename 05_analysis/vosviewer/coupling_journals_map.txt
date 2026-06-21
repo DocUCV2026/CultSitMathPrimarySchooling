@@ -1,0 +1,33 @@
+id	label	x	y	cluster	weight<Links>	weight<Total link strength>	weight<Citations>	score<Avg. pub. year>	description	url
+1	Humanities and Social Sciences Communications	2.298	-1.163	12	2	4	6			
+2	Mathematics Teacher Education and Development	2.0899	1.2064	2	3	4	4			
+3	Journal of Physics: Conference Series	2.218	-1.2591	12	8	9	128			
+4	Multidisciplinary Science Journal	1.0293	2.3824	3	1	1	0			
+5	International Journal for Lesson and Learning Studies	0.1792	2.6074	4	2	2	2			
+6	AIP Conference Proceedings	-1.2252	2.1582	5	0	0	2			
+7	REVISTA CIENCIAS PEDAGOGICAS E INNOVACION	-1.9444	1.0326	6	1	1	1			
+8	European Journal of Educational Research	2.2476	-1.4373	12	2	2	52			
+9	Journal of Education and Practice	-2.4676	0.0762	7	0	0	10			
+10	Journal of Black Psychology	-2.1768	-1.2617	8	0	0	23			
+11	20	-2.3858	1.4674	6	1	1	2			
+12	Interdisciplinary Journal of Problem-based Learning	2.1579	1.2604	2	4	5	0			
+13	Educational Considerations	-0.2904	2.5461	4	1	1	0			
+14	Malaysian Journal of Mathematical Sciences	2.2566	1.5276	2	2	2	2			
+15	International Journal of Research in Education and Science	2.1361	0.9827	2	1	1	0			
+16	Diaspora, Indigenous, and Minority Education	0.1467	2.3269	4	2	2	8			
+17	Research in Education	0.2386	2.1811	4	1	1	4			
+18	International Journal of Instruction	-0.1934	2.7457	4	2	2	58			
+19	Elementary School Forum (Mimbar Sekolah Dasar)	1.111	-2.3744	11	4	7	26			
+20	Cogent Education	-0.1171	2.5842	4	9	10	15			
+21	Acta Didactica Napocensia	2.0079	-1.2292	12	2	2	9			
+22	Journal for Multicultural Education	1.4707	1.9477	3	1	1	2			
+23	Perspectives in Education	2.579	0.0384	1	0	0	11			
+24	Mathematics Education Research Journal	-1.2735	-2.1379	9	0	0	29			
+25	European Journal of Psychology of Education	-0.0232	-2.5233	10	0	0	3			
+26	Asten Journal of Teacher Education	2.2123	1.4066	2	2	2	1			
+27	International Journal of Evaluation and Research in Education	1.4953	-2.2196	11	3	6	24			
+28	Universal Journal of Educational Research	1.837	-1.2037	12	1	1	56			
+29	Malaysian Journal of Learning and Instruction	0.0363	2.5085	4	4	5	2			
+30	Journal of Urban Mathematics Education	2.1375	1.1163	2	3	3	9			
+31	Egitim ve Bilim	2.3819	-1.2077	12	2	3	3			
+32	Journal of Education Culture and Society	1.1437	-1.9012	11	4	6	8			

@@ -1,0 +1,278 @@
+{
+  "session_id": "20260306_095534",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T10:08:54.819201",
+  "data": {
+    "themes": [
+      {
+        "name": "Ethnomathematical Study",
+        "definition": "Research that aims to describe and interpret cultural artifacts, such as architecture, to understand and apply mathematical concepts, specifically in educational contexts, using ethnographic methods.",
+        "evidence": [
+          "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque.",
+          "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Dis-cussion (FGD)."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "ethnographic method",
+          "cultural artifacts",
+          "qualitative analysis"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Philosophical Values in Javanese Mosque Architecture",
+        "definition": "The moral and spiritual principles embedded in the design and ornamentation of traditional mosques, including relationships between humans and God, faith, and virtues such as kindness and honesty.",
+        "evidence": [
+          "[Zuliana2023] it was found that there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "good character values",
+          "indigenous culture",
+          "spiritual principles"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometrical Patterns in Cultural Architecture",
+        "definition": "The mathematical shapes and transformations, such as cuboids, cylinders, symmetry, and rotations, present in traditional architecture and ornaments, used as a basis for learning.",
+        "evidence": [
+          "[Zuliana2023] The second indicates the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "symmetrical patterns",
+          "geometry transformation",
+          "cuboid",
+          "cylinder"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Mathematics Learning in Primary Education",
+        "definition": "The application of insights from cultural and geometrical studies to teach geometry in primary schools, emphasizing practical utility for educators.",
+        "evidence": [
+          "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry.",
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "geometry teaching",
+          "primary school teachers",
+          "educational resource"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural Context for Educational Resources",
+        "definition": "Using indigenous culture and artifacts as a starting point or context for developing and implementing learning materials, particularly in mathematics education.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "indigenous culture",
+          "mathematical learning resource",
+          "starting point"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Fostering Interest in Culture and Character",
+        "definition": "The role of philosophical and cultural elements in promoting appreciation for indigenous culture and instilling good character values through educational artifacts.",
+        "evidence": [
+          "[Zuliana2023] In addition, the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "philosophical significance",
+          "good character values",
+          "indigenous culture"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "The study integrates ethnography, mathematics education, and cultural philosophy, using qualitative methods and focusing on practical application in primary schools. Themes emerge clearly from the explicit structure of the abstract (Aim, Methods, Results, Conclusions).",
+    "grounding_notes": "Only one abstract is analyzed in this batch, so themes are based on limited data. All evidence is verbatim from the provided abstract. The quality note indicates potential missing elements, but extraction relied solely on explicit text. Some themes have fewer direct quotes, but all are supported by stated content.",
+    "_hallucination_control": {
+      "total_themes": 6,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Ethnomathematical Study",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Dis-cussion (FGD).",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Philosophical Values in Javanese Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] it was found that there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometrical Patterns in Cultural Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] The second indicates the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Mathematics Learning in Primary Education",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry.",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural Context for Educational Resources",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Fostering Interest in Culture and Character",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] In addition, the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

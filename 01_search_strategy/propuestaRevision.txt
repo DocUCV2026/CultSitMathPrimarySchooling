@@ -1,0 +1,33 @@
+Contexto
+
+In primary education, mathematics learning is increasingly framed as a situated and culturally mediated process, where students make sense of mathematical ideas through the cultural practices, artifacts, languages, and everyday experiences that structure their communities. This perspective has consolidated several partially overlapping research communities. One line of scholarship emphasizes ethnomathematics and the integration of local cultural knowledge into classroom instruction. A second line foregrounds culturally responsive / culturally sustaining pedagogies and cultural inclusivity, focusing on engagement, identity, equity, and participation in mathematics learning. A third line focuses on contextual learning approaches, including Realistic Mathematics Education (RME), authentic tasks, and mathematical modeling, which operationalize “real-life” contexts as vehicles for conceptual development and problem-solving. Finally, a complementary strand—especially visible in early grades—highlights play-based pedagogy and early mathematics foundations, which sometimes intersect with cultural resources when play and community practices are used as meaningful contexts.
+
+Despite the richness of this landscape, the literature remains conceptually fragmented across traditions (ethnomathematics vs. culturally responsive mathematics education vs. RME/modeling vs. play-based approaches), with uneven integration between communities and variability in how “culture” is operationalized (as identity, as local knowledge, as artifacts, as community practices, or as contextual realism). A bibliometric mapping is therefore needed to clarify how the field has evolved, which conceptual frameworks dominate, where cross-fertilization occurs, and what gaps remain—particularly within research explicitly focused on primary/elementary mathematics education. 
+
+Pregunta de investigacion (PICO)
+
+- P (Poblacion/Problema): Students, teachers, classrooms, and curricula in primary/elementary education (Grades 1–6) in formal schooling contexts worldwide.
+- I (Intervencion): Research on mathematics education that integrates cultural resources and/or community-based contexts, operationalized through constructs such as: ethnomathematics, funds of knowledge, place-based/community-based education, culturally relevant/responsive/sustaining pedagogy, and cultural inclusivity; including studies that connect these constructs to contextual frameworks such as RME, authentic tasks, or mathematical modeling.
+- C (Comparacion): Comparisons across grade levels, regions/countries, cultural groups, mathematical content areas, types of cultural integration, or time periods. Comparison is desirable but not mandatory for inclusion.
+- O (Outcome/Resultado): Student engagement and participation, learning outcomes/achievement, numeracy development, problem-solving and modeling competencies, attitudes/identity related to mathematics, and reported instructional/curricular transformations (qualitative and quantitative evidence included).
+
+Pregunta de investigacion formulada
+
+How has culturally situated mathematics education in primary/elementary schooling—encompassing ethnomathematics, cultural inclusivity, and culturally responsive/sustaining pedagogies, and their intersections with contextual approaches such as RME, authentic tasks, mathematical modeling, and play-based learning—been researched in the scientific literature, and what are the dominant conceptual frameworks, thematic clusters, collaboration networks, and research gaps? 
+
+Objetivo
+
+To map, synthesize, and critically analyze the scientific literature retrieved from Scopus, Web of Science, and ERIC on culturally situated mathematics education in primary/elementary schooling (Grades 1–6), with emphasis on ethnomathematics and culturally responsive/culturally inclusive approaches, by identifying (a) publication and citation trends, leading authors, sources, institutions, and countries, (b) the intellectual structure of the field through co-citation and bibliographic coupling networks, (c) the conceptual structure through keyword co-occurrence and thematic evolution analyses, and (d) the main research fronts and evidence gaps regarding how cultural resources and community-based contexts are operationalized to enhance student engagement, numeracy development, and mathematics learning outcomes.
+
+Cadena de busqueda
+
+```
+( "mathematics education" OR "math education" OR "mathematics instruction" OR "teaching mathematics" OR "mathematics teaching" OR "mathematics classroom" OR "mathematics learning" OR numeracy ) 
+AND
+ ( "primary school" OR "elementary school" OR "primary education" OR "elementary education" OR "grade 1" OR "grade 2" OR "grade 3" OR "grade 4" OR "grade 5" OR "grade 6" OR "grades 1" ) 
+AND 
+( "realistic mathematics education" OR RME OR "mathematical modelling" OR "mathematical modeling" OR "modeling task*" OR "modelling task*" OR "model-eliciting activit" OR ( ( authentic OR contextual OR "real world" OR "real-life" OR everyday ) 
+AND
+( problem* OR task OR activit OR mathemat ) ) OR ethnomathematics OR ethnomathematic OR "funds of knowledge" OR "place-based" OR "community-based" OR "culturally relevant pedagogy" OR "culturally responsive teach" OR "culturally sustaining pedagogy" ) ) 
+
+```

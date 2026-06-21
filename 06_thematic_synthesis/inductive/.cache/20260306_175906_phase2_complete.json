@@ -1,0 +1,128 @@
+{
+  "session_id": "20260306_175906",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T18:06:23.566866",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Contextually Grounded Mathematics Instruction",
+        "theme_b": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "relationship_type": "complementary",
+        "description": "Both themes share a foundational commitment to embedding mathematics in meaningful, non-abstract contexts. RME and real-world problem contexts frequently draw upon cultural artifacts, local practices, and indigenous knowledge systems as the contextual vehicle. Ethnomathematical tasks are often operationalized through the same contextual problem design logic as RME, making these themes mutually reinforcing in instructional design. Studies implementing one framework frequently incorporate elements of the other.",
+        "n_studies_support": "12-15",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Contextually Grounded Mathematics Instruction",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "causation",
+        "description": "Contextually grounded instructional approaches, particularly RME-based frameworks, are frequently cited as enabling conditions for higher-order thinking. The use of real-world and situational problem contexts creates the cognitive demand necessary for creative and critical thinking, and exposes the gap between symbolic and situational mathematical ability. Studies combining RME with models like Treffinger explicitly position contextual grounding as the mechanism through which higher-order cognition is activated.",
+        "n_studies_support": "6-9",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "association",
+        "description": "Ethnomathematics-based tasks and culturally responsive instructional designs are associated with fostering non-routine problem-solving and creative thinking, as students engage with unfamiliar or culturally embedded mathematical structures. The situational nature of ethnomathematical problems also surfaces the symbolic-situational gap in mathematical representation, linking cultural integration to cognitive development outcomes.",
+        "n_studies_support": "4-6",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Contextually Grounded Mathematics Instruction",
+        "relationship_type": "complementary",
+        "description": "Teacher preparation studies frequently focus on equipping preservice and in-service teachers with the pedagogical knowledge to design and implement contextually grounded instruction, including RME frameworks and real-world task design. Teacher beliefs about the value of contextual learning are shaped through professional development, and readiness to implement RME is a key outcome in teacher education studies.",
+        "n_studies_support": "7-9",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "relationship_type": "complementary",
+        "description": "Professional development programs and preservice teacher education courses increasingly incorporate ethnomathematics and culturally responsive pedagogy as core competencies. Teachers must develop both cultural awareness and instructional strategies to integrate local knowledge systems into mathematics teaching. Studies in teacher preparation often address how teachers form beliefs and skills around culturally and linguistically responsive mathematics instruction.",
+        "n_studies_support": "5-7",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "association",
+        "description": "Teacher preparation studies occasionally address how teachers develop the capacity to design tasks that promote higher-order thinking, including creative and critical thinking. However, this relationship is less directly foregrounded in the taxonomy, suggesting it is an emergent rather than central connection. Teachers' pedagogical knowledge growth may indirectly support higher-order cognitive outcomes in students.",
+        "n_studies_support": "3-5",
+        "robustness": "Low"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Contextual-Cultural Instructional Design: Studies that simultaneously implement RME or real-world problem contexts using culturally specific materials (e.g., traditional games, local artifacts, indigenous practices), effectively merging contextually grounded instruction with ethnomathematical integration into a unified pedagogical approach.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Context-Driven Cognitive Development: Studies that use contextual or ethnomathematical problem designs as the instructional mechanism to develop higher-order thinking skills, particularly creative thinking and the ability to bridge symbolic and situational mathematical representations.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Teacher Preparation for Contextually and Culturally Responsive Mathematics: Studies that prepare preservice or in-service teachers to implement both contextually grounded and culturally responsive mathematics instruction, treating these as interrelated professional competencies.",
+        "components": [
+          "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Full Integration Configuration: A smaller subset of studies that address all four themes simultaneously — designing culturally grounded, contextual instructional materials, preparing teachers to implement them, and measuring higher-order cognitive outcomes in students.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education",
+          "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+        ],
+        "frequency": "Low"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Instructional Context Axis: Abstract-to-Situated Continuum",
+        "justification": "A central tension across the literature is the degree to which mathematics instruction is grounded in real-world, cultural, or everyday contexts versus abstract symbolic systems. This axis captures the core pedagogical orientation of the majority of studies and underpins the relationship between Contextually Grounded Mathematics Instruction, Cultural and Ethnomathematical Integration, and Higher-Order Thinking themes.",
+        "coverage": "~75-80%",
+        "research_potential": "This axis can frame comparative research questions about the relative effectiveness of situated versus abstract instructional approaches on student learning outcomes, motivation, and cognitive development across different cultural and national contexts."
+      },
+      {
+        "axis": "Learner-Teacher Focus Axis: Student Outcomes vs. Teacher Development",
+        "justification": "Studies in this review divide meaningfully between those focused on student learning outcomes (problem-solving, thinking skills, cultural identity) and those focused on teacher knowledge, beliefs, and professional growth. This axis distinguishes the demand side (what students need) from the supply side (what teachers can provide), and highlights the gap between teacher preparation research and student outcome research.",
+        "coverage": "~60-65%",
+        "research_potential": "This axis supports research questions about the alignment between teacher preparation programs and the instructional demands of contextually and culturally responsive mathematics teaching, and whether teacher development translates into measurable student cognitive gains."
+      },
+      {
+        "axis": "Cultural Specificity Axis: Universal Pedagogy vs. Locally Embedded Practice",
+        "justification": "A recurring tension exists between pedagogical frameworks presented as universally applicable (e.g., RME, Treffinger model) and approaches that are deeply embedded in specific cultural, linguistic, or indigenous contexts (e.g., Sundanese ethnomathematics, Ndebele art). This axis captures the degree to which instructional approaches are transferable versus context-dependent.",
+        "coverage": "~50-55%",
+        "research_potential": "This axis can inform research on the scalability and transferability of culturally grounded instructional models, and whether universal frameworks like RME can authentically accommodate local cultural content without diluting either the pedagogical framework or the cultural integrity."
+      },
+      {
+        "axis": "Cognitive Depth Axis: Procedural Competence vs. Higher-Order Thinking",
+        "justification": "Studies vary in the cognitive outcomes they target, ranging from procedural fluency and conceptual understanding to creative thinking, critical reasoning, and symbolic-situational translation. This axis is particularly relevant to the Higher-Order Thinking theme and its intersections with contextual and cultural instruction.",
+        "coverage": "~35-40%",
+        "research_potential": "This axis supports investigation into whether contextual and cultural instructional approaches differentially impact surface-level versus deep cognitive outcomes, and whether higher-order thinking is systematically cultivated or incidentally achieved in these instructional designs."
+      }
+    ],
+    "gaps_and_contradictions": "Several notable gaps and tensions emerge from this taxonomy. First, the relationship between Teacher Preparation and Higher-Order Thinking is underdeveloped: while teacher education studies address contextual and cultural pedagogy, few explicitly examine how teacher development translates into student higher-order cognitive outcomes, leaving a critical causal chain unverified. Second, there is a potential contradiction between the universalist aspirations of RME as a pedagogical framework and the particularist demands of ethnomathematics — studies rarely interrogate whether RME's structural logic can fully accommodate indigenous knowledge systems without subordinating cultural meaning to mathematical utility. Third, the symbolic-situational gap identified in the Higher-Order Thinking theme is not systematically addressed in teacher preparation studies, suggesting that teachers may not be adequately equipped to diagnose or bridge this gap in their students. Fourth, the review appears to underrepresent longitudinal studies: most studies appear to examine short-term instructional interventions, leaving questions about the sustained impact of contextually and culturally grounded instruction on long-term mathematical development unanswered. Fifth, the medium robustness of the Higher-Order Thinking theme (4-6 studies) relative to the other themes suggests this area is emergent and potentially undertheorized within the inductive framework, warranting further primary research. Finally, there is limited evidence of studies that examine negative or null effects of cultural integration or contextual grounding, creating a potential confirmation bias in the literature toward positive outcomes.",
+    "_theme_reference_check": {
+      "valid_references": 12,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

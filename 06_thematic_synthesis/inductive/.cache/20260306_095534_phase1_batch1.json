@@ -1,0 +1,504 @@
+{
+  "session_id": "20260306_095534",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T10:00:06.020610",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME) Approach",
+        "definition": "An educational method that uses real-world contexts and scenarios to teach mathematical concepts, aiming to make mathematics more relatable and understandable for students, often involving contextualized learning activities.",
+        "evidence": [
+          "[Adha2024] Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area",
+          "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME)",
+          "[Irdawati2019] Realistic Mathematics Education (RME) approach to enhance mathematical cognition"
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Arwadi2018",
+          "Cahyo2023",
+          "Chasanah2020",
+          "Irdawati2019"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual learning",
+          "Real-world scenarios",
+          "Hypothetical learning trajectory"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally Responsive and Ethnomathematics Integration",
+        "definition": "Incorporating students' cultural identities, indigenous knowledge, or local traditions into mathematics teaching to create relevant and sustaining pedagogies, often focusing on equity and cultural preservation.",
+        "evidence": [
+          "[Anderson2017] culturally relevant mathematics pedagogy for F-2 Indigenous and low-SES students",
+          "[Basri2025] Madurese ethnomathematics-based teaching materials",
+          "[Gyamerah2025] integration of Indigenous knowledges into education"
+        ],
+        "articles": [
+          "Anderson2017",
+          "Basri2025",
+          "Hadebe-Ndlovu2025",
+          "Chaves2023",
+          "Cunningham2021",
+          "Diaz2017",
+          "Turner2023",
+          "Furner2021",
+          "Gxekwa2017",
+          "Gyamerah2025",
+          "Hortelano2024",
+          "Labuem2025",
+          "Lestari2025",
+          "Mei2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Indigenous knowledges",
+          "Cultural capital",
+          "Funds of knowledge",
+          "Interculturality",
+          "Ethnomathematical Teaching Resource"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Use of Specific Teaching Tools and Methods",
+        "definition": "Employment of innovative instructional materials and strategies such as concept cartoons, educational comics, games, poetry, and mathematics clubs to engage students in learning mathematics and enhance pedagogical effectiveness.",
+        "evidence": [
+          "[Altiner2024] Concept cartoons",
+          "[Canbulut2022] educational comics-supported instruction",
+          "[Hebe2025] mathematics clubs as a strategy"
+        ],
+        "articles": [
+          "Altiner2024",
+          "Canbulut2022",
+          "Hadebe-Ndlovu2025",
+          "Gxekwa2017",
+          "Hebe2025",
+          "Cherif2017",
+          "Bunlang2024",
+          "Lazic2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Interactive learning",
+          "Play-based pedagogy",
+          "Code-switching",
+          "Open-ended problems",
+          "Combinatorial scenarios"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Equity and Inclusion in Mathematics Education",
+        "definition": "Addressing educational disparities by focusing on diverse student populations, including those from marginalized backgrounds, to promote equitable learning outcomes and social justice through culturally responsive practices.",
+        "evidence": [
+          "[Coleman2017] communal learning contexts on academic achievement for African American children",
+          "[I2020] teachers' beliefs toward emergent bilinguals",
+          "[Suh2024] culturally responsive mathematical modeling (CRMM) in primary grades to promote racial justice"
+        ],
+        "articles": [
+          "Anderson2017",
+          "Coleman2017",
+          "Cunningham2021",
+          "Diaz2017",
+          "I2020",
+          "Suh2024",
+          "Turner2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Racial justice",
+          "Deficit to asset-based views",
+          "Culturally relevant teaching",
+          "Third Space",
+          "Parent engagement"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Enhancement of Mathematical Skills and Abilities",
+        "definition": "Focusing on improving students' mathematical competencies such as problem-solving, critical thinking, creative thinking, and logical reasoning through various educational interventions and learning models.",
+        "evidence": [
+          "[Basri2025] enhance students’ critical thinking skills and character",
+          "[Cahyo2023] mathematical literacy ability",
+          "[Mei2025] improve student's creative thinking"
+        ],
+        "articles": [
+          "Basri2025",
+          "Cahyo2023",
+          "Chasanah2020",
+          "Coleman2017",
+          "Irdawati2019",
+          "Lazic2025",
+          "Mei2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Mathematical cognition",
+          "Communication skills",
+          "Logical-combinatorial thinking",
+          "HOTS questions",
+          "Fraction problem solving"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Professional Development and Knowledge",
+        "definition": "Efforts to improve teachers' pedagogical practices, beliefs, and knowledge regarding mathematics teaching, especially in culturally responsive or innovative methods, through professional development programs and reflective practices.",
+        "evidence": [
+          "[Anderson2017] developing a theoretical framework to inform the design of a teacher professional development program",
+          "[I2020] online course designed for teachers to learn how to teach mathematics for emergent bilinguals",
+          "[Turner2023] impact of a professional development program on teachers' practices"
+        ],
+        "articles": [
+          "Anderson2017",
+          "Chaves2023",
+          "Diaz2017",
+          "I2020",
+          "Turner2023",
+          "Padilla-Escorcia2025",
+          "Hortelano2024",
+          "Gyamerah2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Teacher beliefs",
+          "Pedagogical strategies",
+          "Community of practice",
+          "Digital technologies",
+          "Co-creation workshop"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Interdisciplinary and Integrative Learning",
+        "definition": "Combining mathematics with other disciplines such as art, science, technology, or literacy to provide holistic and meaningful learning experiences that connect mathematical concepts to real-life applications.",
+        "evidence": [
+          "[Cherif2017] interdisciplinary activity uses the Developmental Awareness Approach of Teaching and Learning",
+          "[Furner2021] integrating mathematics, visual arts and technology",
+          "[Gxekwa2017] integrate literacy, mathematics and life skills"
+        ],
+        "articles": [
+          "Cherif2017",
+          "Furner2021",
+          "Gxekwa2017",
+          "Bekiroglu2024"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Real-life connections",
+          "Cultural artifacts",
+          "Integrative teaching",
+          "Document analysis"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Many studies emphasize integrating local culture or real-world contexts into mathematics education, with Realistic Mathematics Education (RME) being a common approach. There is a strong focus on equity, inclusion, and addressing diverse student needs through culturally responsive practices. Innovative teaching methods often combine multiple disciplines, and research methodologies vary, with qualitative methods being prevalent.",
+    "grounding_notes": "All evidence quotes are verbatim from the provided abstracts. Some abstracts have quality notes indicating missing elements, but only explicitly stated information was used. Overlap between themes exists, but distinctions are based on observed focus. For Padilla-Escorcia2025, the abstract is truncated, limiting available evidence. No paraphrasing or fabrication was performed.",
+    "_hallucination_control": {
+      "total_themes": 7,
+      "avg_grounding_score": 0.9,
+      "total_hallucination_flags": 3,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME) Approach",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME)",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Irdawati2019] Realistic Mathematics Education (RME) approach to enhance mathematical cognition",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Arwadi2018",
+            "Cahyo2023",
+            "Chasanah2020",
+            "Irdawati2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally Responsive and Ethnomathematics Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Anderson2017] culturally relevant mathematics pedagogy for F-2 Indigenous and low-SES students",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Basri2025] Madurese ethnomathematics-based teaching materials",
+              "score": 0.83,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Gyamerah2025] integration of Indigenous knowledges into education",
+              "score": 0.86,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Anderson2017",
+            "Basri2025",
+            "Hadebe-Ndlovu2025",
+            "Chaves2023",
+            "Cunningham2021",
+            "Diaz2017",
+            "Turner2023",
+            "Furner2021",
+            "Gxekwa2017",
+            "Gyamerah2025",
+            "Hortelano2024",
+            "Labuem2025",
+            "Lestari2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Use of Specific Teaching Tools and Methods",
+          "evidence_verified": [
+            {
+              "quote": "[Canbulut2022] educational comics-supported instruction",
+              "score": 0.8,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Hebe2025] mathematics clubs as a strategy",
+              "score": 0.83,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Altiner2024] Concept cartoons",
+              "score": 0.67,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Altiner2024",
+            "Canbulut2022",
+            "Hadebe-Ndlovu2025",
+            "Gxekwa2017",
+            "Hebe2025",
+            "Cherif2017",
+            "Bunlang2024",
+            "Lazic2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.67), not verbatim: '[Altiner2024] Concept cartoons...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Equity and Inclusion in Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Coleman2017] communal learning contexts on academic achievement for African American children",
+              "score": 0.91,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[I2020] teachers' beliefs toward emergent bilinguals",
+              "score": 0.83,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Suh2024] culturally responsive mathematical modeling (CRMM) in primary grades to promote racial justice",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Anderson2017",
+            "Coleman2017",
+            "Cunningham2021",
+            "Diaz2017",
+            "I2020",
+            "Suh2024",
+            "Turner2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Enhancement of Mathematical Skills and Abilities",
+          "evidence_verified": [
+            {
+              "quote": "[Cahyo2023] mathematical literacy ability",
+              "score": 0.75,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Mei2025] improve student's creative thinking",
+              "score": 0.83,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Basri2025] enhance students’ critical thinking skills and character",
+              "score": 0.62,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Cahyo2023",
+            "Chasanah2020",
+            "Coleman2017",
+            "Irdawati2019",
+            "Lazic2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.62), not verbatim: '[Basri2025] enhance students’ critical thinking sk...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Professional Development and Knowledge",
+          "evidence_verified": [
+            {
+              "quote": "[Anderson2017] developing a theoretical framework to inform the design of a teacher professional development program",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[I2020] online course designed for teachers to learn how to teach mathematics for emergent bilinguals",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Turner2023] impact of a professional development program on teachers' practices",
+              "score": 0.6,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Anderson2017",
+            "Chaves2023",
+            "Diaz2017",
+            "I2020",
+            "Turner2023",
+            "Padilla-Escorcia2025",
+            "Hortelano2024",
+            "Gyamerah2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.60), not verbatim: '[Turner2023] impact of a professional development ...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Interdisciplinary and Integrative Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Cherif2017] interdisciplinary activity uses the Developmental Awareness Approach of Teaching and Learning",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Furner2021] integrating mathematics, visual arts and technology",
+              "score": 0.86,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Gxekwa2017] integrate literacy, mathematics and life skills",
+              "score": 0.86,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Cherif2017",
+            "Furner2021",
+            "Gxekwa2017",
+            "Bekiroglu2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

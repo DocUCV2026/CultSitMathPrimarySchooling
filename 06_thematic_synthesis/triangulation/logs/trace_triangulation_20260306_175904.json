@@ -1,0 +1,52 @@
+{
+  "session_id": "20260306_175904",
+  "started_at": "2026-03-06T17:59:04.534108",
+  "config": {
+    "model_a": "openrouter/deepseek/deepseek-chat",
+    "model_b": "openrouter/anthropic/claude-sonnet-4.6",
+    "n_articles": 62,
+    "article_key": null,
+    "max_citations": 30,
+    "model_equivalence": {
+      "model_a": "deepseek/deepseek-chat",
+      "model_b": "anthropic/claude-sonnet-4.6",
+      "tier_a": 2,
+      "tier_b": null,
+      "equivalent": false,
+      "warning": "Model(s) not in equivalence table: ['anthropic/claude-sonnet-4.6']. Cannot verify tier equivalence. Proceeding anyway — verify manually that models are comparable."
+    }
+  },
+  "operations": [
+    {
+      "timestamp": "2026-03-06T17:59:04.537107",
+      "operation": "phase2e_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-03-06T17:59:06.306765",
+      "operation": "phase2e_analyzers_initialized",
+      "details": {
+        "session_a": "20260306_175905",
+        "session_b": "20260306_175906"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:07:08.719607",
+      "operation": "phase2e_analysis_done",
+      "details": {
+        "session_a": "20260306_175905",
+        "session_b": "20260306_175906"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:07:08.722398",
+      "operation": "phase2e_complete",
+      "details": {
+        "n_themes_a": 9,
+        "n_themes_b": 4,
+        "jaccard_names": 0.2
+      }
+    }
+  ],
+  "completed_at": "2026-03-06T18:07:08.722398"
+}

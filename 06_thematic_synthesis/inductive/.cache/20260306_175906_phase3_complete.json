@@ -1,0 +1,173 @@
+{
+  "session_id": "20260306_175906",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-03-06T18:07:08.708097",
+  "data": {
+    "frameworks": [
+      {
+        "approach": "Instructional Context Continuum Framework",
+        "justification": "This framework is grounded in the most pervasive analytical axis identified across the literature (~75-80% coverage): the degree to which mathematics instruction is situated in real-world, cultural, or everyday contexts versus abstract symbolic systems. The empirical pattern shows that the majority of studies cluster around contextual and cultural instructional design, with a smaller but meaningful cluster examining the cognitive consequences of that situatedness. Organizing the review along this continuum allows direct comparative analysis of instructional approaches and their differential effects on student outcomes.",
+        "general_objective": "To examine how the degree of contextual and cultural situatedness in mathematics instruction shapes student learning outcomes, cognitive development, and mathematical meaning-making across diverse educational settings.",
+        "specific_objectives": [
+          {
+            "text": "To describe and compare the range of contextual and real-world problem designs employed in mathematics instruction, including RME-based frameworks and everyday scenario tasks, and evaluate their reported effects on student conceptual understanding, problem-solving, and motivation.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "15-18",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze how cultural artifacts, indigenous knowledge systems, and linguistically responsive practices are operationalized as instructional contexts in mathematics classrooms, and assess their contribution to student engagement, cultural identity, and mathematical proficiency.",
+            "key_themes": [
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "10-12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To investigate the relationship between contextually and culturally situated instructional approaches and the development of higher-order cognitive skills, including creative thinking, critical reasoning, and symbolic-situational translation in mathematics learners.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "6-9",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "To compare the cognitive outcomes targeted by abstract-symbolic versus situated instructional designs, examining whether contextual grounding differentially supports procedural fluency, conceptual understanding, or higher-order thinking across student populations.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Cultural and Ethnomathematical Integration in Mathematics Education",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "20-25",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "75-80%",
+        "strengths": [
+          "Directly reflects the dominant analytical axis identified inductively across the literature, ensuring high empirical grounding.",
+          "Enables systematic comparative analysis between instructional approaches along a meaningful pedagogical continuum.",
+          "Integrates three of four major themes in a coherent explanatory structure, with clear logical progression from design to outcome.",
+          "Supports both descriptive synthesis and relational analysis, maximizing the analytical utility of available studies."
+        ],
+        "limitations": [
+          "The Teacher Preparation and Professional Development theme is structurally peripheral in this framework, receiving limited direct coverage despite representing 7-9 studies, which may underrepresent the supply-side of instructional quality."
+        ]
+      },
+      {
+        "approach": "Demand-Supply Alignment Framework",
+        "justification": "The Learner-Teacher Focus Axis (~60-65% coverage) reveals a meaningful structural division in the literature between studies focused on student learning outcomes (demand side) and studies focused on teacher knowledge, beliefs, and professional development (supply side). Empirically, the complementary relationships between Teacher Preparation and both Contextually Grounded and Cultural themes are robust (5-9 studies each), suggesting that the field implicitly recognizes a preparation-to-practice pipeline. This framework makes that pipeline explicit and investigable, allowing the review to assess whether teacher development research is aligned with the instructional demands documented in student outcome research.",
+        "general_objective": "To examine the alignment between teacher preparation and professional development for contextually and culturally responsive mathematics instruction and the documented instructional demands and student learning outcomes identified in classroom-based studies.",
+        "specific_objectives": [
+          {
+            "text": "To characterize the knowledge, beliefs, and competencies that preservice and in-service teachers develop through mathematics-focused professional development programs, with particular attention to contextual problem design, RME frameworks, and culturally responsive pedagogy.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching"
+            ],
+            "n_studies_support": "7-9",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze the instructional demands placed on teachers by contextually grounded mathematics approaches, including RME implementation and real-world task design, and assess the extent to which teacher preparation studies address these specific demands.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "7-9",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To examine how teacher preparation programs incorporate ethnomathematical and culturally responsive competencies, and compare the cultural pedagogical knowledge cultivated in teacher education with the cultural integration practices documented in classroom implementation studies.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To assess whether teacher development in contextually and culturally responsive mathematics instruction is associated with student gains in higher-order thinking, identifying gaps between teacher preparation outcomes and documented student cognitive development needs.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "4-6",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "60-70%",
+        "strengths": [
+          "Uniquely foregrounds the Teacher Preparation theme, which is otherwise peripheral in alternative frameworks, ensuring all four themes receive substantive analytical attention.",
+          "Generates high-value practical implications by explicitly examining the pipeline from teacher preparation to classroom implementation to student outcomes.",
+          "Supports comparative analysis across the supply-demand divide, revealing potential misalignments between what teachers are prepared to do and what contextually responsive instruction requires.",
+          "Reflects a genuine empirical gap in the literature, making the framework analytically productive for identifying future research priorities."
+        ],
+        "limitations": [
+          "The relational connections between teacher preparation and student cognitive outcomes are empirically thin in this dataset (4-6 studies), limiting the strength of conclusions that can be drawn about the preparation-to-outcome pipeline and requiring cautious interpretation of relational findings."
+        ]
+      },
+      {
+        "approach": "Cultural Specificity and Transferability Framework",
+        "justification": "The Cultural Specificity Axis (~50-55% coverage) captures a recurring and empirically grounded tension between universally framed pedagogical frameworks (RME, Treffinger model) and deeply locally embedded instructional practices (Sundanese ethnomathematics, Ndebele art, Balinese counting systems). This tension is not merely theoretical; it is operationalized differently across studies in both the Contextually Grounded and Cultural themes, and it has direct implications for how findings can be generalized or transferred. The complementary relationship between these two themes (12-15 studies) is the most robustly supported relationship in the dataset, making this framework empirically well-grounded.",
+        "general_objective": "To examine the tension between universally applicable pedagogical frameworks and locally embedded cultural instructional practices in mathematics education, analyzing how cultural specificity shapes the design, implementation, and transferability of contextually grounded and ethnomathematical approaches.",
+        "specific_objectives": [
+          {
+            "text": "To describe how universally framed pedagogical frameworks such as RME are adapted and implemented across diverse cultural and national contexts, identifying the extent to which local cultural content is incorporated and how this affects fidelity to the original framework.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "15-18",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze how indigenous, local, and cultural knowledge systems are operationalized as mathematical instructional content across different cultural settings, and assess the degree to which these practices are presented as context-specific or as models for broader application.",
+            "key_themes": [
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "10-12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To compare the instructional designs and student outcomes of studies employing universal pedagogical frameworks with those employing locally embedded cultural approaches, examining whether cultural specificity enhances or constrains mathematical learning and higher-order thinking development.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Cultural and Ethnomathematical Integration in Mathematics Education",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "12-15",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To examine how teacher preparation programs navigate the tension between universal pedagogical frameworks and culturally specific instructional practices, and assess whether professional development equips teachers to adapt transferable frameworks to local cultural contexts authentically.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "55-65%",
+        "strengths": [
+          "Addresses the most robustly supported inter-theme relationship in the dataset (Contextually Grounded and Cultural themes, 12-15 studies), ensuring strong empirical grounding for the central comparative analysis.",
+          "Generates novel and practically significant insights about the scalability and transferability of culturally grounded instructional models, a question underexplored in existing reviews.",
+          "Integrates all four themes in a coherent structure, with each theme contributing a distinct analytical layer to the central tension.",
+          "Particularly well-suited to the international and multi-cultural character of the dataset, where studies span Indonesian, African, and Western educational contexts."
+        ],
+        "limitations": [
+          "The Cultural Specificity Axis covers approximately 50-55% of studies, meaning a substantial portion of the dataset—particularly studies focused on abstract cognitive outcomes or general teacher development without explicit cultural framing—may not be fully integrated into this analytical structure, reducing overall coverage relative to the other two frameworks."
+        ]
+      }
+    ],
+    "recommendation": "The Instructional Context Continuum Framework (Framework 1) is recommended as the primary organizing framework for this systematic review. This recommendation is grounded in three empirical justifications. First, it reflects the most pervasive analytical axis identified inductively across the literature (~75-80% coverage), ensuring the highest proportion of studies are meaningfully integrated into the analytical structure. Second, it directly operationalizes the foundational pedagogical tension that unifies the three most robustly supported themes—Contextually Grounded Mathematics Instruction, Cultural and Ethnomathematical Integration, and Higher-Order Thinking—and the strongest inter-theme relationships in the dataset (particularly the causation relationship between contextual grounding and higher-order thinking, supported by 6-9 studies, and the complementary relationship between contextual and cultural themes, supported by 12-15 studies). Third, the continuum structure enables both descriptive synthesis and comparative analysis, maximizing the analytical utility of the available evidence base. The primary limitation—peripheral treatment of the Teacher Preparation theme—can be addressed by incorporating selected specific objectives from the Demand-Supply Alignment Framework (Framework 2) as supplementary analytical dimensions, particularly the objective examining teacher preparation for contextually and culturally responsive instruction. This hybrid approach would extend coverage to approximately 85-90% of the 61 studies while preserving the coherence of the primary analytical structure.",
+    "_theme_reference_check": {
+      "valid_references": 21,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

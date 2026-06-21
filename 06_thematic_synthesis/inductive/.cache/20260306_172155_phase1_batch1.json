@@ -1,0 +1,383 @@
+{
+  "session_id": "20260306_172155",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T17:23:16.442183",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME) Implementation",
+        "definition": "Application of Realistic Mathematics Education principles by contextualizing abstract concepts in real-world scenarios or cultural contexts to enhance comprehension.",
+        "evidence": [
+          "[Adha2024] The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.",
+          "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios.",
+          "[Irdawati2019] Realistic Mathematics Education approach enhanced students' mathematics cognition and encourage students to engage actively in the teaching and learning of mathematics."
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Arwadi2018",
+          "Cahyo2023",
+          "Irdawati2019"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextualization",
+          "Problem-solving"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics and Cultural Integration",
+        "definition": "Incorporation of indigenous knowledge, artifacts, or cultural practices into mathematics instruction to improve relevance and engagement.",
+        "evidence": [
+          "[Basri2025] Development of Madurese ethnomathematics-based digital teaching materials to enhance students’ critical thinking skills and character.",
+          "[Hadebe-Ndlovu2025] Indigenous games like 'Amagende' as a teaching strategy encourages literacy, numeracy, and personal development in early learning.",
+          "[Lestari2025] Using geometry patterns from the Papua Crown in teaching and learning mathematics is predicted to assist learners in learning mathematical concepts contextually."
+        ],
+        "articles": [
+          "Basri2025",
+          "Hadebe-Ndlovu2025",
+          "Lestari2025",
+          "Mei2025",
+          "Gyamerah2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural artifacts",
+          "Indigenous knowledge systems"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Innovative Instructional Materials",
+        "definition": "Use of non-traditional tools such as concept cartoons, educational comics, or digital resources to facilitate interactive and contextual learning.",
+        "evidence": [
+          "[Altiner2024] Concept cartoons [...] present ideas through engaging narratives, encouraging students to tackle problems within the given context.",
+          "[Canbulut2022] Educational comics strengthen the communication between student and teacher, attract attention of the students.",
+          "[Basri2025] Development of Madurese ethnomathematics-based digital teaching materials."
+        ],
+        "articles": [
+          "Altiner2024",
+          "Canbulut2022",
+          "Basri2025",
+          "Furner2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Gamification",
+          "Digital tools"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally Responsive Teaching Strategies",
+        "definition": "Pedagogical approaches that leverage students' cultural identities, funds of knowledge, or communal learning practices to enhance mathematical engagement.",
+        "evidence": [
+          "[Cunningham2021] Black parents supported their children's mathematics identities using four approaches: pragmatic, aspirational, affirmational, and race-conscious.",
+          "[Diaz2017] TCs incorporated the youth's funds to develop and implement authentic math and science lessons with them.",
+          "[Gyamerah2025] Teachers developed exemplar lesson plans that meaningfully embed their distinct indigenous knowledges in core scientific and mathematical topics."
+        ],
+        "articles": [
+          "Cunningham2021",
+          "Diaz2017",
+          "Gyamerah2025",
+          "Suh2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Funds of knowledge",
+          "Communal learning"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Real-World Contextualization",
+        "definition": "Linking mathematical concepts to practical applications in real-life scenarios or social justice issues to improve relevance and critical thinking.",
+        "evidence": [
+          "[Adha2024] The Bukit Sulap tourism context significantly enhanced students' understanding of surface area problems.",
+          "[Suh2024] CRMM tasks can cultivate critical awareness and empathy among students, enabling them to take action to address inequities.",
+          "[Bekiroglu2024] Bringing real-world contexts to mathematics lessons can affect students' attitudes towards mathematics."
+        ],
+        "articles": [
+          "Adha2024",
+          "Suh2024",
+          "Bekiroglu2024",
+          "Cherif2017"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Social justice",
+          "Applied mathematics"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cognitive Skill Development",
+        "definition": "Focus on enhancing critical thinking, creative problem-solving, or logical-combinatorial reasoning through targeted pedagogical strategies.",
+        "evidence": [
+          "[Basri2025] Students’ critical thinking ability after learning with the Madurese Ethnomathematics-based teaching materials was better than that before using the materials.",
+          "[Mei2025] Positive changes in students’ creative thinking abilities before and after implementing the problem-solving model.",
+          "[Lazic2025] An appropriate selection of content can significantly influence the optimal development of logical-combinatorial thinking in students."
+        ],
+        "articles": [
+          "Basri2025",
+          "Mei2025",
+          "Lazic2025",
+          "Chasanah2020"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Critical thinking",
+          "Creative problem-solving"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Dominant themes center on cultural integration (ethnomathematics) and RME, reflecting a global trend in contextualized math education. Many studies use design-based research methods, but few explicitly quantify outcomes. Overlap exists between 'Culturally Responsive Teaching Strategies' and 'Ethnomathematics,' but they are separated here due to distinct focuses (pedagogy vs. curricular content).",
+    "grounding_notes": "Themes like 'Teacher Professional Development' and 'Design-Based Research' were excluded due to insufficient explicit verbatim evidence. Some articles (e.g., Padilla-Escorcia2025) were omitted due to incomplete abstracts. Quotes were prioritized from abstracts with quality issues only when explicitly stated.",
+    "_hallucination_control": {
+      "total_themes": 6,
+      "avg_grounding_score": 0.85,
+      "total_hallucination_flags": 4,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME) Implementation",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Altiner2024] Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving but also intricately weave mathematical concepts into the fabric of real-world scenarios.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Irdawati2019] Realistic Mathematics Education approach enhanced students' mathematics cognition and encourage students to engage actively in the teaching and learning of mathematics.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Arwadi2018",
+            "Cahyo2023",
+            "Irdawati2019"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics and Cultural Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Hadebe-Ndlovu2025] Indigenous games like 'Amagende' as a teaching strategy encourages literacy, numeracy, and personal development in early learning.",
+              "score": 0.89,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Lestari2025] Using geometry patterns from the Papua Crown in teaching and learning mathematics is predicted to assist learners in learning mathematical concepts contextually.",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Basri2025] Development of Madurese ethnomathematics-based digital teaching materials to enhance students’ critical thinking skills and character.",
+              "score": 0.59,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Hadebe-Ndlovu2025",
+            "Lestari2025",
+            "Mei2025",
+            "Gyamerah2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.59): '[Basri2025] Development of Madurese ethnomathemati...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Innovative Instructional Materials",
+          "evidence_verified": [
+            {
+              "quote": "[Canbulut2022] Educational comics strengthen the communication between student and teacher, attract attention of the students.",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Basri2025] Development of Madurese ethnomathematics-based digital teaching materials.",
+              "score": 0.89,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Altiner2024] Concept cartoons [...] present ideas through engaging narratives, encouraging students to tackle problems within the given context.",
+              "score": 0.41,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Altiner2024",
+            "Canbulut2022",
+            "Basri2025",
+            "Furner2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.41): '[Altiner2024] Concept cartoons [...] present ideas...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally Responsive Teaching Strategies",
+          "evidence_verified": [
+            {
+              "quote": "[Diaz2017] TCs incorporated the youth's funds to develop and implement authentic math and science lessons with them.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Gyamerah2025] Teachers developed exemplar lesson plans that meaningfully embed their distinct indigenous knowledges in core scientific and mathematical topics.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Cunningham2021] Black parents supported their children's mathematics identities using four approaches: pragmatic, aspirational, affirmational, and race-conscious.",
+              "score": 0.56,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Cunningham2021",
+            "Diaz2017",
+            "Gyamerah2025",
+            "Suh2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.56): '[Cunningham2021] Black parents supported their chi...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Real-World Contextualization",
+          "evidence_verified": [
+            {
+              "quote": "[Adha2024] The Bukit Sulap tourism context significantly enhanced students' understanding of surface area problems.",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Suh2024] CRMM tasks can cultivate critical awareness and empathy among students, enabling them to take action to address inequities.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Bekiroglu2024] Bringing real-world contexts to mathematics lessons can affect students' attitudes towards mathematics.",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Adha2024",
+            "Suh2024",
+            "Bekiroglu2024",
+            "Cherif2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cognitive Skill Development",
+          "evidence_verified": [
+            {
+              "quote": "[Basri2025] Students’ critical thinking ability after learning with the Madurese Ethnomathematics-based teaching materials was better than that before using the materials.",
+              "score": 0.91,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Lazic2025] An appropriate selection of content can significantly influence the optimal development of logical-combinatorial thinking in students.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Mei2025] Positive changes in students’ creative thinking abilities before and after implementing the problem-solving model.",
+              "score": 0.69,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Mei2025",
+            "Lazic2025",
+            "Chasanah2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.69), not verbatim: '[Mei2025] Positive changes in students’ creative t...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

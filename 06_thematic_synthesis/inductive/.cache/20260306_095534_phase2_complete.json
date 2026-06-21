@@ -1,0 +1,96 @@
+{
+  "session_id": "20260306_095534",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T10:16:06.081593",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Realistic and Contextual Mathematics Education",
+        "theme_b": "Mathematical Skills Enhancement",
+        "relationship_type": "complementary",
+        "description": "Both themes explicitly share 'Problem-solving' as a subtheme, with realistic contexts enhancing the development of mathematical skills.",
+        "n_studies_support": "10-15",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Culturally Responsive and Ethnomathematics Education",
+        "theme_b": "Interdisciplinary and Integrative Learning",
+        "relationship_type": "association",
+        "description": "Both themes involve the use of 'Cultural artifacts' as a subtheme, linking mathematics to real-life and cultural contexts.",
+        "n_studies_support": "3-5",
+        "robustness": "Low"
+      },
+      {
+        "theme_a": "Teacher Professional Development",
+        "theme_b": "Culturally Responsive and Ethnomathematics Education",
+        "relationship_type": "causation",
+        "description": "Teacher Professional Development is defined as improving practices for culturally responsive methods, supporting the implementation of Culturally Responsive Education.",
+        "n_studies_support": "8-10",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Innovative Teaching Tools and Methods",
+        "theme_b": "Mathematical Skills Enhancement",
+        "relationship_type": "association",
+        "description": "Innovative tools aim to engage students and enhance pedagogical effectiveness, which may foster critical thinking and problem-solving skills.",
+        "n_studies_support": "5-7",
+        "robustness": "Medium"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Integration of cultural relevance and real-world contexts to make mathematics meaningful and engaging.",
+        "components": [
+          "Culturally Responsive and Ethnomathematics Education",
+          "Realistic and Contextual Mathematics Education"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Combination of teacher development with innovative pedagogical tools to enhance teaching practices.",
+        "components": [
+          "Teacher Professional Development",
+          "Innovative Teaching Tools and Methods"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Using contextual and culturally responsive approaches to directly improve mathematical skills such as problem-solving.",
+        "components": [
+          "Mathematical Skills Enhancement",
+          "Realistic and Contextual Mathematics Education",
+          "Culturally Responsive and Ethnomathematics Education"
+        ],
+        "frequency": "High"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Contextual and Cultural Relevance in Mathematics Education",
+        "justification": "This axis groups themes that emphasize making mathematics relevant through real-world scenarios and cultural integration, addressing student engagement and equity.",
+        "coverage": "Approximately 60-70% of studies",
+        "research_potential": "Can inform the design of pedagogies that connect mathematics to students' lived experiences and cultural backgrounds, potentially improving learning outcomes and inclusivity."
+      },
+      {
+        "axis": "Pedagogical Innovation and Teacher Empowerment",
+        "justification": "Focuses on the tools, methods, and professional development needed to implement effective and innovative mathematics teaching.",
+        "coverage": "Approximately 30-40% of studies",
+        "research_potential": "Explores how instructional materials and teacher competencies interact to foster effective classroom practices and adapt to diverse educational needs."
+      },
+      {
+        "axis": "Student Competency Development and Integrative Learning",
+        "justification": "Examines the enhancement of mathematical skills and the integration of mathematics with other disciplines for holistic education.",
+        "coverage": "Approximately 20-30% of studies",
+        "research_potential": "Highlights gaps in understanding how interdisciplinary approaches impact skill development, suggesting areas for future research on holistic learning models."
+      }
+    ],
+    "gaps_and_contradictions": "The Interdisciplinary and Integrative Learning theme has low robustness, indicating a significant research gap. No explicit contradictions are noted in the taxonomy, but the interplay between traditional and innovative methods, as well as the scalability of culturally responsive practices, may present under-explored tensions.",
+    "_theme_reference_check": {
+      "valid_references": 8,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

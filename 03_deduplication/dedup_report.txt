@@ -1,0 +1,69 @@
+============================================================
+  DEDUPLICATION REPORT
+============================================================
+
+--- Records per source (raw parsed) ---
+  Scopus  :    367
+  WoS     :     50
+  ERIC    :    253
+  TOTAL   :    670
+
+--- Quality filtering (pre-dedup) ---
+  Removed records missing title or authors:
+    Scopus  :     3
+    ERIC    :     5
+    TOTAL   :     8
+
+  Into dedup:     662
+
+--- Quality filtering (post-merge) ---
+  Removed records without abstract:
+    TOTAL                   :     0
+
+--- Deduplication results ---
+  DOI-based matches:         31
+  Title-fuzzy matches:       21
+  Duplicates removed:        52
+  Unique records:           610
+  Uncertain pairs:            0
+
+--- Records per source (after dedup) ---
+  ERIC                    :   229
+  ERIC+Scopus             :    16
+  ERIC+Scopus+WoS         :     2
+  Scopus                  :   315
+  Scopus+WoS              :    30
+  WoS                     :    18
+
+--- Overlap between source pairs ---
+  ERIC-Scopus     :    18 shared records
+  ERIC-WoS        :     2 shared records
+  Scopus-WoS      :    32 shared records
+
+--- Top 10 largest duplicate groups ---
+   1. [4 recs] ERIC+Scopus          | Division problems with remainder: A study on strategies and interpreta
+   2. [3 recs] ERIC+Scopus+WoS      | Contextualizing Mathematics in Tugu Yogyakarta: A Case Study on Studen
+   3. [3 recs] ERIC+Scopus+WoS      | Mathematics and cultures: A new concept in maintaining cultures throug
+   4. [2 recs] Scopus+WoS           | Elementary teacher practices for culturally responsive mathematical mo
+   5. [2 recs] Scopus+WoS           | How are the cognitive mathematical modelling processes of third grade 
+   6. [2 recs] Scopus+WoS           | Exploring “Wa Pat Nem Tus Dasa”: the potential of a Balinese tradition
+   7. [2 recs] ERIC+Scopus          | Intermediate Phase mathematics teachers’ conceptions of learner-centre
+   8. [2 recs] ERIC+Scopus          | The effect of word problem formulation on the realistic reactions of p
+   9. [2 recs] Scopus+WoS           | Problem-Solving Learning Model Based on Ethnomathematics to Improve St
+  10. [2 recs] Scopus+WoS           | Enhancing functional thinking in grade 5–6 students through a dynamic 
+
+--- Metadata completeness (final export) ---
+  Authors           : 100.0%  [####################]
+  Title             : 100.0%  [####################]
+  Year              : 100.0%  [####################]
+  Abstract          : 100.0%  [####################]
+  DOI               :  57.9%  [###########.........]
+  Journal           : 100.0%  [####################]
+  Volume            :  87.7%  [#################...]
+  Issue             :  79.0%  [###############.....]
+  Pages             :  85.4%  [#################...]
+  Keywords          :  94.6%  [##################..]
+  Affiliations      :  62.0%  [############........]
+  ISSN              :  83.8%  [################....]
+  Language          :  93.6%  [##################..]
+

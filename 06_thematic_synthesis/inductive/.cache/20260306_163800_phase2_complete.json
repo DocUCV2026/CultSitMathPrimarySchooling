@@ -1,0 +1,73 @@
+{
+  "session_id": "20260306_163800",
+  "phase": "2",
+  "batch": null,
+  "timestamp": "2026-03-06T16:40:07.425609",
+  "data": {
+    "key_relationships": [
+      {
+        "theme_a": "Ethnomathematics",
+        "theme_b": "Indigenous Knowledge Integration",
+        "relationship_type": "association",
+        "description": "Ethnomathematics frequently incorporates Indigenous Knowledge Integration to make mathematics education more culturally relevant.",
+        "n_studies_support": 12,
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Culturally Responsive Teaching",
+        "theme_b": "Ethnomathematics",
+        "relationship_type": "complementary",
+        "description": "Culturally Responsive Teaching and Ethnomathematics both emphasize the importance of cultural relevance in education, often overlapping in their approaches.",
+        "n_studies_support": 11,
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Realistic Mathematics Education (RME)",
+        "theme_b": "Problem-Based Learning",
+        "relationship_type": "association",
+        "description": "Realistic Mathematics Education (RME) often employs Problem-Based Learning to contextualize mathematical concepts within real-world scenarios.",
+        "n_studies_support": 5,
+        "robustness": "Medium"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Combination of Ethnomathematics and Culturally Responsive Teaching",
+        "components": [
+          "Ethnomathematics",
+          "Culturally Responsive Teaching"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Combination of Realistic Mathematics Education (RME) and Problem-Based Learning",
+        "components": [
+          "Realistic Mathematics Education (RME)",
+          "Problem-Based Learning"
+        ],
+        "frequency": "Medium"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Cultural Relevance in Mathematics Education",
+        "justification": "Themes like Ethnomathematics and Culturally Responsive Teaching highlight the importance of cultural relevance in mathematics education.",
+        "coverage": "Approximately 37% of studies",
+        "research_potential": "This axis could inform research on how cultural relevance impacts student engagement and learning outcomes."
+      },
+      {
+        "axis": "Real-World Contextualization in Mathematics Education",
+        "justification": "Themes like Realistic Mathematics Education (RME) and Problem-Based Learning emphasize the use of real-world contexts to enhance understanding.",
+        "coverage": "Approximately 21% of studies",
+        "research_potential": "This axis could guide research on the effectiveness of real-world contextualization in improving mathematical literacy and problem-solving skills."
+      }
+    ],
+    "gaps_and_contradictions": "Notable gaps include the limited exploration of Mathematical Literacy and Creative Thinking in Mathematics, which are supported by only a few studies. Additionally, the relationship between Technology in Mathematics Education and other themes remains underexplored.",
+    "_theme_reference_check": {
+      "valid_references": 6,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "model_a": "openrouter/qwen/qwen3-235b-a22b",
+  "model_b": "openrouter/anthropic/claude-sonnet-4-20250514",
+  "triangulation_session_id": "20260306_111928",
+  "phase_2e": {
+    "error": "LLM call failed (OpenRouter): Error code: 400 - {'error': {'message': 'anthropic/claude-sonnet-4-20250514 is not a valid model ID', 'code': 400}, 'user_id': 'user_2uGQK8uqjLMBhtkKJfMoZv5HHv5'}"
+  }
+}

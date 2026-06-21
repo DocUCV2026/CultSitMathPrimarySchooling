@@ -1,0 +1,183 @@
+{
+  "session_id": "20260306_172155",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T17:25:59.734051",
+  "data": {
+    "themes": [
+      {
+        "name": "Philosophical Values of Javanese Mosque Architecture",
+        "definition": "Ethical and spiritual principles embedded in traditional mosque structures, emphasizing human-divine relationships and virtues like faith, kindness, and humility.",
+        "evidence": [
+          "[Zuliana2023] philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Human-divine relationships",
+          "Moral virtues",
+          "Islamic principles"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometrical Patterns and Symmetry",
+        "definition": "Mathematical shapes (cuboid, cylinder), symmetrical patterns, and geometric transformations (rotation) observed in traditional mosque architecture, used as educational resources.",
+        "evidence": [
+          "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Symmetry",
+          "Geometry transformation",
+          "Mathematical shapes"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics in Geometry Education",
+        "definition": "Using cultural artifacts like traditional mosque architecture as a contextual starting point for teaching geometric concepts in primary education.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural context",
+          "Learning resources",
+          "Primary education"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Indigenous Cultural Interest and Character Values",
+        "definition": "Fostering appreciation for indigenous culture and instilling character values through the philosophical significance of architectural artifacts.",
+        "evidence": [
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation",
+          "Character education",
+          "Artifact significance"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "The study interweaves cultural, philosophical, and mathematical elements, highlighting interdisciplinary applications. Themes center on educational utility of cultural artifacts but lack quantitative validation as noted in quality warnings.",
+    "grounding_notes": "All themes derive from a single article (Zuliana2023). The term 'ethnomathematics' is explicitly stated in the abstract's aim. Frequency ratings reflect prominence within the batch rather than quantity of mentions.",
+    "_hallucination_control": {
+      "total_themes": 4,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Philosophical Values of Javanese Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometrical Patterns and Symmetry",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics in Geometry Education",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Indigenous Cultural Interest and Character Values",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values.",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

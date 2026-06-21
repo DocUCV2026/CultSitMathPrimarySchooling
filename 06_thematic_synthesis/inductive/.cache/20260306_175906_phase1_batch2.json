@@ -1,0 +1,689 @@
+{
+  "session_id": "20260306_175906",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T18:04:59.706744",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+        "definition": "A recurring instructional approach in which mathematical concepts are grounded in real-world or contextual problems to promote student understanding. Multiple studies explicitly design, implement, or evaluate learning materials and environments based on RME principles, examining their effects on student outcomes such as problem-solving, conceptual understanding, and motivation.",
+        "evidence": [
+          "[Nugraheni2021] 'By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students.'",
+          "[Putrawangsa2021] 'The design of the interventions employed the spatial representation of percentage in the form of a bar model and was designed based on the pedagogical concepts of Realistic Mathematics Education (RME).'",
+          "[Zubainur2020] 'The application of Realistic mathematics education (RME) in schools has not satisfied. The efforts of educators to help teachers implement RME are an ongoing process, including by providing examples of learning process through the video lessons.'"
+        ],
+        "articles": [
+          "Nugraheni2021",
+          "Putrawangsa2021",
+          "Syafriafdi2019",
+          "Ndiung2021",
+          "Yilmaz2021",
+          "Permatasari2025",
+          "Putri2018",
+          "Zubainur2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "contextual learning",
+          "problem-solving",
+          "learning materials development",
+          "local instructional theory",
+          "bar model",
+          "spatial representation"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematics and Cultural Integration in Mathematics Learning",
+        "definition": "A thematic cluster in which researchers explore how indigenous, local, or cultural knowledge systems, artifacts, and practices can be embedded into formal mathematics instruction. Studies in this theme argue that connecting mathematics to students' cultural backgrounds enhances engagement, understanding, and cultural identity while also addressing resource limitations.",
+        "evidence": [
+          "[Motseki2026] 'Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews.'",
+          "[Nugraha2020] 'Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life, was chosen as a deep solution to increase the mathematical understanding ability.'",
+          "[Payadnya2025] 'This study expands the scope of ethnomathematics research by shifting focus from geometry to arithmetic, providing an innovative approach to early numeracy education. It underscores the importance of integrating local knowledge systems into curricula to enhance mathematical learning while maintaining cultural heritage.'"
+        ],
+        "articles": [
+          "Motseki2026",
+          "Nugraha2020",
+          "Payadnya2025",
+          "Supriadi2024",
+          "Syahrial2020",
+          "Owusu2023",
+          "Permatasari2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "local wisdom",
+          "cultural artifacts",
+          "indigenous knowledge",
+          "cultural identity",
+          "Sundanese ethnomathematics",
+          "Ndebele art",
+          "Balinese counting system",
+          "cultural games"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally and Linguistically Responsive Teaching for Diverse Learners",
+        "definition": "A theme addressing how teachers adapt mathematics instruction to meet the linguistic, cultural, and social needs of diverse student populations, including English Language Learners, bilingual students, and learners from non-dominant cultural backgrounds. Studies examine teacher beliefs, preparation, and practices that scaffold learning while honoring students' cultural and linguistic identities.",
+        "evidence": [
+          "[Min2023] 'This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.'",
+          "[Yeh2017] 'Findings revealed that the teachers were oriented toward differing views of learning that shaped how they organized students' learning of language and mathematics during classroom instruction.'",
+          "[Wilson2017] 'The authors found evidence that the preservice teachers used the resource to identify important learning and teaching practices, and as a source of language and examples.'"
+        ],
+        "articles": [
+          "Min2023",
+          "Yeh2017",
+          "Wilson2017",
+          "Thinwiangthong2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "English Language Learners",
+          "bilingual teachers",
+          "scaffolding strategies",
+          "cultural competencies",
+          "Maori learners",
+          "linguistic repertoires",
+          "teacher preparation"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Preservice and In-service Teacher Preparation and Professional Development",
+        "definition": "A theme focused on how teachers—both preservice and in-service—develop the knowledge, beliefs, and competencies needed to teach mathematics effectively. Studies examine teacher education courses, professional development processes, teacher understanding of pedagogical frameworks, and the formation of teaching identity and practice.",
+        "evidence": [
+          "[Min2023] 'Suggestions for teacher educators, education scholars, and practitioners are provided to advance the discourse of how to better prepare teachers to teach mathematics and science to ELLs.'",
+          "[Supriadi2024] 'This mixed-method study used design didactical and Rasch Model analysis that involved 78 pre-service elementary school teacher education students from various educational and ethnic backgrounds.'",
+          "[Zhou2025] 'This study investigates the impact of a Family Math Night event on preservice teachers' (PSTs) perceptions of mathematics within a mathematics methodology course at a Hispanic-serving university on the West Coast.'"
+        ],
+        "articles": [
+          "Min2023",
+          "Supriadi2024",
+          "Zhou2025",
+          "Wilson2017",
+          "Yeh2017",
+          "Syahrial2020",
+          "Zubainur2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "teacher beliefs",
+          "pedagogical knowledge",
+          "ethnoconstructivism",
+          "teacher education courses",
+          "community-based learning",
+          "professional development",
+          "cultural competencies"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Contextual and Real-World Problem Contexts in Mathematics Tasks",
+        "definition": "A theme in which researchers design or analyze mathematics tasks that are embedded in real-life, everyday, or culturally familiar contexts to make abstract mathematical concepts accessible and meaningful to students. Studies examine how specific contexts—such as sports events, traditional cakes, financial dilemmas, or cultural games—function as vehicles for mathematical learning.",
+        "evidence": [
+          "[Putri2018] 'This paper shares the results of the design research method, which aims to developing Learning Trajectory for primary school students... this research produces Local Instructional Theory (LIT) on fraction through the contexts of Asian Games 2018 sports namely swimming, shot put, rowing, running, and hurdles.'",
+          "[Sawatzki2017] 'The findings highlight that fit to circumstance, challenge yet accessibility and pedagogical architecture are important task design principles. Further, tasks involving unfamiliar, novel and imaginable problem contexts, while pedagogically demanding for teachers, can be considered useful by students.'",
+          "[Permatasari2025] 'this study, a collaborative effort, aims to develop a student worksheet that supports elementary school students' understanding on comparing fractions using the context of Indonesian traditional cakes.'"
+        ],
+        "articles": [
+          "Putri2018",
+          "Sawatzki2017",
+          "Permatasari2025",
+          "Owusu2023",
+          "Özdemir2021",
+          "Zeljic2021",
+          "Ng2025",
+          "Syamsuddin2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "financial literacy",
+          "task design",
+          "word problems",
+          "real-life situations",
+          "funds of knowledge",
+          "learning trajectory",
+          "local instructional theory"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Creative and Higher-Order Thinking Skills in Mathematics Education",
+        "definition": "A theme in which studies target the development of creative thinking, critical thinking, and higher-order cognitive skills through specific instructional models or learning environments. Researchers measure or analyze students' capacity to generate novel solutions, identify patterns, and engage in non-routine problem-solving as outcomes of mathematics instruction.",
+        "evidence": [
+          "[Ndiung2021] 'the present study aimed to improve the students' creative thinking and mathematics learning outcome through the implementation of the Treffinger learning model with Realistic Mathematics Education (RME) principles.'",
+          "[Supriadi2024] 'Ethnomathematics learning should target students' critical thinking skills and be packaged in an engaging platform... Students also experienced epistemological obstacles or insufficient knowledge in identifying traditional games associated with mathematical concepts and a deficiency in creativity.'",
+          "[Motseki2026] 'The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.'"
+        ],
+        "articles": [
+          "Ndiung2021",
+          "Supriadi2024",
+          "Motseki2026",
+          "VirdinartiPutra2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Treffinger learning model",
+          "21st-century competencies",
+          "epistemological obstacles",
+          "problem-solving",
+          "intellectual growth",
+          "creative thinking obstacles"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Symbolic vs. Situational Mathematical Ability and Representation",
+        "definition": "A theme examining the distinction between students' ability to perform abstract symbolic mathematical operations and their ability to apply or construct meaningful real-life situations for mathematical concepts. Studies investigate developmental trajectories, communication practices, and representational strategies that bridge symbolic and contextual mathematical understanding.",
+        "evidence": [
+          "[Shen2025] 'The results showed that symbolic ability, assessed through fraction division, fraction multiplication and number series completion, increased from primary school to middle school... Their situational ability, as displayed by the construction of appropriate situations according to a prescribed arithmetic formula, decreased from primary school to middle school.'",
+          "[Thinwiangthong2024] 'the country-specific practices of symbolic communication were found to differ significantly among the mathematics teachers from the three countries.'",
+          "[Phukongchana2019] 'The results of this research indicated that student's concepts of subtraction in mathematics classroom using Lesson Study and Open Approach consisted of 1) set of situations... 2) set of operational invariant... and 3) set of symbolic representations.'"
+        ],
+        "articles": [
+          "Shen2025",
+          "Thinwiangthong2024",
+          "Phukongchana2019",
+          "Zeljic2021",
+          "Putrawangsa2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "symbolic mathematical communication",
+          "situational ability",
+          "mathematical representations",
+          "visual-schematic representations",
+          "bar model",
+          "operational invariants",
+          "procedural understanding"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Technology-Enhanced and Digital Mathematics Learning Environments",
+        "definition": "A theme in which researchers develop or evaluate digital tools, mobile applications, and game-based platforms to support mathematics learning. Studies examine how technology mediates mathematical engagement, knowledge management, and student motivation, particularly in contexts involving collaborative or transdisciplinary learning.",
+        "evidence": [
+          "[Ng2025] 'This paper develops and applies a Transdisciplinary Knowledge Management (TKM) framework for technology-enhanced mathematics learning in post-pandemic settings.'",
+          "[Supriadi2024] 'The findings led to the design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through three traditional Sundanese games.'",
+          "[Ng2025] 'The case study shows how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance, and how the TKM framework helps facilitators of transdisciplinary learning to manage knowledge flows across devices and platforms.'"
+        ],
+        "articles": [
+          "Ng2025",
+          "Supriadi2024"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Minecraft",
+          "mobile learning",
+          "game-based learning",
+          "digital collaboration",
+          "STEAM",
+          "knowledge management",
+          "post-pandemic learning"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Decolonisation, Contextualisation, and Curriculum Reform in Mathematics Education",
+        "definition": "A theme in which researchers critically examine the historical and structural factors that have led to underperformance in mathematics, particularly in African and postcolonial contexts, and advocate for curriculum redesign that incorporates local, contextual, and culturally relevant content. Studies call for systemic reform to make mathematics education more equitable and meaningful.",
+        "evidence": [
+          "[Salami2017] 'the quest to contextualise education in Africa has been on-going for a while and many countries have been making efforts towards it... Activity-based and exploratory strategies using contextual experiences and resources to deliver mathematics lessons were recommended for third year in primary/elementary schools and beyond.'",
+          "[Salami2017] 'Therefore, there is the need to review and contextualise mathematics content from third year in primary/elementary school for effective learning.'",
+          "[Naidoo2017] 'The subsequent findings could benefit foundation phase curriculum developers as well as mathematics teachers and researchers in the foundation phase.'"
+        ],
+        "articles": [
+          "Salami2017",
+          "Naidoo2017"
+        ],
+        "frequency": "Low",
+        "confidence": "medium",
+        "related_concepts": [
+          "decolonisation",
+          "curriculum re-design",
+          "contextualisation",
+          "performance decline",
+          "Africa",
+          "Nigeria",
+          "South Africa",
+          "equity"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Community and Family Engagement in Mathematics Education",
+        "definition": "A theme in which researchers explore how involving families, communities, and out-of-school stakeholders enriches mathematics teaching and learning. Studies examine how community-based experiences shape preservice teachers' perceptions and how parental involvement supports student mathematical development.",
+        "evidence": [
+          "[Zhou2025] 'PSTs highlighted the opportunity to teach mathematics at Family Math Night in relevant ways to accommodate individual students' mathematical levels and enhance student engagement. They also recognized the significance of parental involvement in mathematics education.'",
+          "[Zhou2025] 'the findings highlight the potential of community-based learning initiatives like Family Math Night to expand PSTs' perceptions of mathematics education and bridge the gap between methodology courses and fieldwork.'",
+          "[Owusu2023] 'Meaningful learning occurs when individuals connect their existing knowledge with their current understanding. Unfortunately, many teaching practices neglect the learners' subconscious knowledge, also known as their \"funds of knowledge.\"'"
+        ],
+        "articles": [
+          "Zhou2025",
+          "Owusu2023"
+        ],
+        "frequency": "Low",
+        "confidence": "medium",
+        "related_concepts": [
+          "Family Math Night",
+          "parental involvement",
+          "funds of knowledge",
+          "community-based learning",
+          "urban context",
+          "home-school connection"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "This batch of 30 abstracts shows a strong concentration around two intersecting domains: (1) RME and contextual/real-world mathematics pedagogy, and (2) ethnomathematics and cultural integration. These two themes are closely related and sometimes co-occur within the same study (e.g., Permatasari2025, Nugraha2020, Ndiung2021), suggesting they may form a broader super-theme of 'contextually and culturally grounded mathematics instruction.' Several abstracts have significant quality issues (missing methods, results, or conclusions), which limits the depth of evidence that can be extracted. The technology theme is represented by only two articles in this batch (Ng2025, Supriadi2024), suggesting it may be a minor theme in the overall review. The decolonisation theme is geographically specific (Africa/Nigeria/South Africa) and may be a regional sub-theme. A notable cross-cutting pattern is the tension between abstract/symbolic mathematical ability and real-world/situational application, which appears across multiple studies (Shen2025, Thinwiangthong2024, Zeljic2021, Phukongchana2019) using different terminologies.",
+    "grounding_notes": "Several abstracts contained encoding artifacts (e.g., 'Ã¢ÂÂ' for quotation marks, 'ÃÂ©' for copyright symbols) which were ignored in evidence extraction. All verbatim quotes were taken from the actual text of the abstracts as provided. The Payadnya2025 abstract was noted as truncated; the final sentence quoted was taken from the explicitly stated text before truncation. For Motseki2026, the abstract contains encoding issues but the substantive content was clearly extractable. No keys outside the closed set were used. The Wilson2017 abstract is very brief and lacks methodological and results detail, limiting the depth of evidence available from that source.",
+    "_hallucination_control": {
+      "total_themes": 10,
+      "avg_grounding_score": 0.79,
+      "total_hallucination_flags": 9,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraheni2021] 'By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students.'",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Putrawangsa2021] 'The design of the interventions employed the spatial representation of percentage in the form of a bar model and was designed based on the pedagogical concepts of Realistic Mathematics Education (RME).'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zubainur2020] 'The application of Realistic mathematics education (RME) in schools has not satisfied. The efforts of educators to help teachers implement RME are an ongoing process, including by providing examples of learning process through the video lessons.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Nugraheni2021",
+            "Putrawangsa2021",
+            "Syafriafdi2019",
+            "Ndiung2021",
+            "Yilmaz2021",
+            "Permatasari2025",
+            "Putri2018",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematics and Cultural Integration in Mathematics Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraha2020] 'Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life, was chosen as a deep solution to increase the mathematical understanding ability.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Payadnya2025] 'This study expands the scope of ethnomathematics research by shifting focus from geometry to arithmetic, providing an innovative approach to early numeracy education. It underscores the importance of integrating local knowledge systems into curricula to enhance mathematical learning while maintaining cultural heritage.'",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Motseki2026] 'Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews.'",
+              "score": 0.65,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Motseki2026",
+            "Nugraha2020",
+            "Payadnya2025",
+            "Supriadi2024",
+            "Syahrial2020",
+            "Owusu2023",
+            "Permatasari2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] 'Integrating ethnomathematics in cla...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally and Linguistically Responsive Teaching for Diverse Learners",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] 'This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Yeh2017] 'Findings revealed that the teachers were oriented toward differing views of learning that shaped how they organized students' learning of language and mathematics during classroom instruction.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Wilson2017] 'The authors found evidence that the preservice teachers used the resource to identify important learning and teaching practices, and as a source of language and examples.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Min2023",
+            "Yeh2017",
+            "Wilson2017",
+            "Thinwiangthong2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Preservice and In-service Teacher Preparation and Professional Development",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] 'Suggestions for teacher educators, education scholars, and practitioners are provided to advance the discourse of how to better prepare teachers to teach mathematics and science to ELLs.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Supriadi2024] 'This mixed-method study used design didactical and Rasch Model analysis that involved 78 pre-service elementary school teacher education students from various educational and ethnic backgrounds.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Zhou2025] 'This study investigates the impact of a Family Math Night event on preservice teachers' (PSTs) perceptions of mathematics within a mathematics methodology course at a Hispanic-serving university on the West Coast.'",
+              "score": 0.55,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Min2023",
+            "Supriadi2024",
+            "Zhou2025",
+            "Wilson2017",
+            "Yeh2017",
+            "Syahrial2020",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.55): '[Zhou2025] 'This study investigates the impact of ...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Contextual and Real-World Problem Contexts in Mathematics Tasks",
+          "evidence_verified": [
+            {
+              "quote": "[Sawatzki2017] 'The findings highlight that fit to circumstance, challenge yet accessibility and pedagogical architecture are important task design principles. Further, tasks involving unfamiliar, novel and imaginable problem contexts, while pedagogically demanding for teachers, can be considered useful by students.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Permatasari2025] 'this study, a collaborative effort, aims to develop a student worksheet that supports elementary school students' understanding on comparing fractions using the context of Indonesian traditional cakes.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Putri2018] 'This paper shares the results of the design research method, which aims to developing Learning Trajectory for primary school students... this research produces Local Instructional Theory (LIT) on fraction through the contexts of Asian Games 2018 sports namely swimming, shot put, rowing, running, and hurdles.'",
+              "score": 0.54,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Putri2018",
+            "Sawatzki2017",
+            "Permatasari2025",
+            "Owusu2023",
+            "Özdemir2021",
+            "Zeljic2021",
+            "Ng2025",
+            "Syamsuddin2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.54): '[Putri2018] 'This paper shares the results of the ...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Creative and Higher-Order Thinking Skills in Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Ndiung2021] 'the present study aimed to improve the students' creative thinking and mathematics learning outcome through the implementation of the Treffinger learning model with Realistic Mathematics Education (RME) principles.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Motseki2026] 'The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Supriadi2024] 'Ethnomathematics learning should target students' critical thinking skills and be packaged in an engaging platform... Students also experienced epistemological obstacles or insufficient knowledge in identifying traditional games associated with mathematical concepts and a deficiency in creativity.'",
+              "score": 0.57,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Ndiung2021",
+            "Supriadi2024",
+            "Motseki2026",
+            "VirdinartiPutra2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.57): '[Supriadi2024] 'Ethnomathematics learning should t...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Symbolic vs. Situational Mathematical Ability and Representation",
+          "evidence_verified": [
+            {
+              "quote": "[Thinwiangthong2024] 'the country-specific practices of symbolic communication were found to differ significantly among the mathematics teachers from the three countries.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Shen2025] 'The results showed that symbolic ability, assessed through fraction division, fraction multiplication and number series completion, increased from primary school to middle school... Their situational ability, as displayed by the construction of appropriate situations according to a prescribed arithmetic formula, decreased from primary school to middle school.'",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Phukongchana2019] 'The results of this research indicated that student's concepts of subtraction in mathematics classroom using Lesson Study and Open Approach consisted of 1) set of situations... 2) set of operational invariant... and 3) set of symbolic representations.'",
+              "score": 0.69,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Shen2025",
+            "Thinwiangthong2024",
+            "Phukongchana2019",
+            "Zeljic2021",
+            "Putrawangsa2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Shen2025] 'The results showed that symbolic abili...'",
+            "Paraphrase detected (score=0.69), not verbatim: '[Phukongchana2019] 'The results of this research i...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Technology-Enhanced and Digital Mathematics Learning Environments",
+          "evidence_verified": [
+            {
+              "quote": "[Ng2025] 'This paper develops and applies a Transdisciplinary Knowledge Management (TKM) framework for technology-enhanced mathematics learning in post-pandemic settings.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Supriadi2024] 'The findings led to the design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through three traditional Sundanese games.'",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Ng2025] 'The case study shows how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance, and how the TKM framework helps facilitators of transdisciplinary learning to manage knowledge flows across devices and platforms.'",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Ng2025",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Decolonisation, Contextualisation, and Curriculum Reform in Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Salami2017] 'Therefore, there is the need to review and contextualise mathematics content from third year in primary/elementary school for effective learning.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Naidoo2017] 'The subsequent findings could benefit foundation phase curriculum developers as well as mathematics teachers and researchers in the foundation phase.'",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Salami2017] 'the quest to contextualise education in Africa has been on-going for a while and many countries have been making efforts towards it... Activity-based and exploratory strategies using contextual experiences and resources to deliver mathematics lessons were recommended for third year in primary/elementary schools and beyond.'",
+              "score": 0.51,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Salami2017",
+            "Naidoo2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.51): '[Salami2017] 'the quest to contextualise education...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Community and Family Engagement in Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Owusu2023] 'Meaningful learning occurs when individuals connect their existing knowledge with their current understanding. Unfortunately, many teaching practices neglect the learners' subconscious knowledge, also known as their \"funds of knowledge.\"'",
+              "score": 0.87,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Zhou2025] 'PSTs highlighted the opportunity to teach mathematics at Family Math Night in relevant ways to accommodate individual students' mathematical levels and enhance student engagement. They also recognized the significance of parental involvement in mathematics education.'",
+              "score": 0.47,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Zhou2025] 'the findings highlight the potential of community-based learning initiatives like Family Math Night to expand PSTs' perceptions of mathematics education and bridge the gap between methodology courses and fieldwork.'",
+              "score": 0.52,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Zhou2025",
+            "Owusu2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.47): '[Zhou2025] 'PSTs highlighted the opportunity to te...'",
+            "Quote not found in source texts (score=0.52): '[Zhou2025] 'the findings highlight the potential o...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,173 @@
+{
+  "session_id": "20260306_095534",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-03-06T10:18:56.006290",
+  "data": {
+    "frameworks": [
+      {
+        "approach": "Contextual and Cultural Relevance in Mathematics Education",
+        "justification": "This framework reflects the dominant empirical pattern in the data, where themes related to real-world contexts and cultural integration have high coverage (60-70% of studies) and robustness, indicating a strong focus on making mathematics relevant and equitable.",
+        "general_objective": "To synthesize how contextual and cultural approaches enhance mathematics learning, engagement, and equity through real-world scenarios and cultural integration.",
+        "specific_objectives": [
+          {
+            "text": "Describe the implementation and effects of Realistic and Contextual Mathematics Education on student problem-solving and understanding.",
+            "key_themes": [
+              "Realistic and Contextual Mathematics Education"
+            ],
+            "n_studies_support": "15-20",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Analyze the role of Culturally Responsive and Ethnomathematics Education in addressing educational disparities and promoting social justice.",
+            "key_themes": [
+              "Culturally Responsive and Ethnomathematics Education"
+            ],
+            "n_studies_support": "20-25",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Investigate the relationship between teacher professional development and the effective implementation of culturally responsive mathematics education.",
+            "key_themes": [
+              "Teacher Professional Development",
+              "Culturally Responsive and Ethnomathematics Education"
+            ],
+            "n_studies_support": "8-10",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Compare how contextual and cultural approaches complement mathematical skills enhancement, particularly in problem-solving.",
+            "key_themes": [
+              "Realistic and Contextual Mathematics Education",
+              "Culturally Responsive and Ethnomathematics Education",
+              "Mathematical Skills Enhancement"
+            ],
+            "n_studies_support": "10-15",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "60-70%",
+        "strengths": [
+          "Covers the most robust and prevalent themes in the data",
+          "Addresses critical issues of equity and relevance in mathematics education",
+          "Integrates multiple high-coverage themes for comprehensive analysis"
+        ],
+        "limitations": [
+          "May underrepresent themes with lower coverage like innovative tools",
+          "Potential overlap between contextual and cultural aspects could complicate analysis"
+        ]
+      },
+      {
+        "approach": "Pedagogical Innovation and Teacher Empowerment",
+        "justification": "This framework is grounded in the empirical patterns of themes focusing on teaching methods and teacher development, which together cover approximately 30-40% of studies and highlight the importance of innovative practices and educator competencies in effective mathematics education.",
+        "general_objective": "To analyze the evidence on innovative teaching tools, methods, and teacher professional development in enhancing mathematics pedagogy and classroom practices.",
+        "specific_objectives": [
+          {
+            "text": "Examine the use and impact of Innovative Teaching Tools and Methods, such as concept cartoons and games, on student engagement.",
+            "key_themes": [
+              "Innovative Teaching Tools and Methods"
+            ],
+            "n_studies_support": "8-10",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Analyze how Teacher Professional Development programs influence teachers' beliefs, knowledge, and adoption of innovative pedagogies.",
+            "key_themes": [
+              "Teacher Professional Development"
+            ],
+            "n_studies_support": "9-12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Investigate the association between innovative teaching tools and the enhancement of mathematical skills like critical thinking and problem-solving.",
+            "key_themes": [
+              "Innovative Teaching Tools and Methods",
+              "Mathematical Skills Enhancement"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Compare the effectiveness of different professional development models in supporting culturally responsive mathematics teaching.",
+            "key_themes": [
+              "Teacher Professional Development",
+              "Culturally Responsive and Ethnomathematics Education"
+            ],
+            "n_studies_support": "8-10",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "30-40%",
+        "strengths": [
+          "Focuses on practical aspects of teaching implementation",
+          "Highlights the critical role of teacher empowerment in educational innovation",
+          "Allows for analysis of interactions between tools and teacher development"
+        ],
+        "limitations": [
+          "Lower overall coverage compared to contextual and cultural themes",
+          "May not fully integrate student-centered outcomes like skill enhancement in a holistic way"
+        ]
+      },
+      {
+        "approach": "Student Competency and Integrative Learning",
+        "justification": "This framework is based on empirical patterns related to student outcomes and interdisciplinary approaches, covering approximately 20-30% of studies, with themes focusing on skill development and holistic learning experiences, though some have lower robustness.",
+        "general_objective": "To explore how mathematics education fosters student competencies and integrates with other disciplines to provide meaningful and holistic learning experiences.",
+        "specific_objectives": [
+          {
+            "text": "Describe the enhancement of Mathematical Skills, such as problem-solving and logical reasoning, through various educational interventions.",
+            "key_themes": [
+              "Mathematical Skills Enhancement"
+            ],
+            "n_studies_support": "7-9",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Analyze the implementation and effects of Interdisciplinary and Integrative Learning in connecting mathematics to real-life applications and other disciplines.",
+            "key_themes": [
+              "Interdisciplinary and Integrative Learning"
+            ],
+            "n_studies_support": "4-6",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Investigate the relationship between interdisciplinary approaches and the development of creative thinking and problem-solving skills.",
+            "key_themes": [
+              "Interdisciplinary and Integrative Learning",
+              "Mathematical Skills Enhancement"
+            ],
+            "n_studies_support": "3-5",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Compare how contextual and innovative methods differentially impact student competency development in mathematics.",
+            "key_themes": [
+              "Realistic and Contextual Mathematics Education",
+              "Innovative Teaching Tools and Methods",
+              "Mathematical Skills Enhancement"
+            ],
+            "n_studies_support": "10-15",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "20-30%",
+        "strengths": [
+          "Centers on student outcomes and holistic education",
+          "Addresses gaps in interdisciplinary learning research",
+          "Encourages analysis of skill development across different pedagogies"
+        ],
+        "limitations": [
+          "Lower coverage and robustness for interdisciplinary themes",
+          "May exclude significant cultural and teacher-focused aspects",
+          "Limited empirical support for some relationships"
+        ]
+      }
+    ],
+    "recommendation": "I recommend the first framework, 'Contextual and Cultural Relevance in Mathematics Education', because it covers the highest percentage of studies (60-70%), incorporates themes with high robustness, and addresses critical issues of equity and relevance that are prominent in the data. It allows for a comprehensive and integrative analysis of the most supported findings, facilitating meaningful comparisons and relational insights that can inform practical educational improvements.",
+    "_theme_reference_check": {
+      "valid_references": 20,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

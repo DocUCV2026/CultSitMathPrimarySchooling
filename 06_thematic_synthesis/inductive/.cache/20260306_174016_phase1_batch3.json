@@ -1,0 +1,179 @@
+{
+  "session_id": "20260306_174016",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T17:46:28.902087",
+  "data": {
+    "themes": [
+      {
+        "name": "Philosophical Values in Javanese Mosque Architecture",
+        "definition": "Spiritual and moral principles embedded in traditional mosque designs, including human-divine relationships and virtues like faith and humility.",
+        "evidence": [
+          "[Zuliana2023] the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Spiritual principles",
+          "Moral values"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometric Patterns in Traditional Architecture",
+        "definition": "Mathematical elements like cuboid/cylinder shapes, symmetry, and rotational transformations observed in mosque structures.",
+        "evidence": [
+          "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation)"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Symmetry",
+          "Spatial reasoning"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culture as Context for Mathematical Learning",
+        "definition": "Using indigenous architectural elements as teaching tools to ground geometry instruction in local cultural contexts.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematics",
+          "Contextual learning"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural and Character Education Through Ethnomathematics",
+        "definition": "Leveraging cultural artifacts to foster appreciation for indigenous traditions while reinforcing ethical values.",
+        "evidence": [
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation",
+          "Character development"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "All themes originate from a single study, indicating potential novelty but limited corroboration in this batch. The tight integration between cultural elements and educational applications emerges as a central pattern.",
+    "grounding_notes": "No direct quotes available for frequency comparisons across studies due to single-article batch. Abstract quality notes (e.g., missing conclusion) did not obstruct theme extraction from explicitly stated results.",
+    "_hallucination_control": {
+      "total_themes": 4,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Philosophical Values in Javanese Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometric Patterns in Traditional Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation)",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culture as Context for Mathematical Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural and Character Education Through Ethnomathematics",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

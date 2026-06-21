@@ -1,0 +1,1071 @@
+{
+  "session_id": "20260306_173313",
+  "phase": "1",
+  "batch": null,
+  "timestamp": "2026-03-06T17:38:47.846392",
+  "data": {
+    "n_batches": 3,
+    "n_articles": 61,
+    "batch_results": [
+      {
+        "themes": [
+          {
+            "name": "Realistic Mathematics Education (RME) Integration",
+            "definition": "Application of Realistic Mathematics Education principles to contextualize abstract mathematical concepts through real-world scenarios or cultural contexts.",
+            "evidence": [
+              "[Adha2024] using IRME in the context of Bukit Sulap tourism",
+              "[Altiner2024] concept cartoons... intricately weave mathematical concepts into the fabric of real-world scenarios",
+              "[Arwadi2018] applying the principle of Realistic Mathematics Education"
+            ],
+            "articles": [
+              "Adha2024",
+              "Altiner2024",
+              "Arwadi2018",
+              "Cahyo2023",
+              "Irdawati2019"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Contextual learning",
+              "Cultural relevance"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Ethnomathematics and Cultural Integration",
+            "definition": "Incorporation of indigenous knowledge, cultural artifacts, or local practices into mathematics instruction to enhance relevance and engagement.",
+            "evidence": [
+              "[Basri2025] Madurese ethnomathematics-based digital teaching materials",
+              "[Hadebe-Ndlovu2025] using indigenous Amagende game... to enhance mathematics performance",
+              "[Lestari2025] geometric patterns of the Papua crown... culturally inclusive mathematics learning"
+            ],
+            "articles": [
+              "Basri2025",
+              "Hadebe-Ndlovu2025",
+              "Gyamerah2025",
+              "Labuem2025",
+              "Lestari2025",
+              "Mei2025"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Traditional artifacts",
+              "Indigenous games"
+            ],
+            "_verification": {
+              "grounding_score": 0.53,
+              "n_hallucination_flags": 2,
+              "verified": true
+            }
+          },
+          {
+            "name": "Critical/Creative Thinking Development",
+            "definition": "Pedagogical focus on enhancing problem-solving, reasoning, or creative thinking skills through specialized teaching models or materials.",
+            "evidence": [
+              "[Basri2025] enhance students’ critical thinking skills in solving problems",
+              "[Lazic2025] promote logical-combinatorial thinking... through contextual examples",
+              "[Mei2025] improve student's creative thinking via ethnomathematics-based problem-solving"
+            ],
+            "articles": [
+              "Basri2025",
+              "Cahyo2023",
+              "Lazic2025",
+              "Mei2025"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "HOTS questions",
+              "Abstraction ability"
+            ],
+            "_verification": {
+              "grounding_score": 0.3,
+              "n_hallucination_flags": 3,
+              "verified": false
+            }
+          },
+          {
+            "name": "Collaborative Learning Environments",
+            "definition": "Use of communal, small-group, or peer-supported instructional contexts to enhance mathematical understanding.",
+            "evidence": [
+              "[Coleman2017] communal learning context... outperformed individualistic context",
+              "[Hebe2025] maths clubs... enabled by participant collaboration",
+              "[Chaves2023] established a community of practice with teachers"
+            ],
+            "articles": [
+              "Coleman2017",
+              "Hebe2025",
+              "Chaves2023"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Communal problem-solving",
+              "Peer interaction"
+            ],
+            "_verification": {
+              "grounding_score": 0.53,
+              "n_hallucination_flags": 2,
+              "verified": true
+            }
+          },
+          {
+            "name": "Culturally Responsive Teacher Development",
+            "definition": "Professional development frameworks addressing culturally relevant pedagogy and anti-colonial approaches to mathematics instruction.",
+            "evidence": [
+              "[Anderson2017] culturally relevant mathematics pedagogy for Indigenous/low-SES students",
+              "[Gyamerah2025] reimagining curricula to embrace Indigenous Ghanaian knowledges",
+              "[Suh2024] culturally responsive mathematical modeling (CRMM)... to promote racial justice"
+            ],
+            "articles": [
+              "Anderson2017",
+              "Turner2023",
+              "Gyamerah2025",
+              "Suh2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Funds of knowledge",
+              "Anti-colonial pedagogy"
+            ],
+            "_verification": {
+              "grounding_score": 0.3,
+              "n_hallucination_flags": 3,
+              "verified": false
+            }
+          },
+          {
+            "name": "Innovative Pedagogical Tools",
+            "definition": "Development/use of non-traditional instructional resources like comics, digital materials, or visual artifacts to teach abstract concepts.",
+            "evidence": [
+              "[Canbulut2022] educational comics... increase teaching efficiency",
+              "[Basri2025] web-based teaching materials guided by visualization aspects",
+              "[Furner2021] integrating Mayan culture through visual arts/technology"
+            ],
+            "articles": [
+              "Canbulut2022",
+              "Basri2025",
+              "Furner2021",
+              "Gxekwa2017"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Multimedia resources",
+              "Hands-on activities"
+            ],
+            "_verification": {
+              "grounding_score": 0.3,
+              "n_hallucination_flags": 3,
+              "verified": false
+            }
+          }
+        ],
+        "meta_observations": "Dominant focus on cultural integration (11/30 articles) and RME (5/30). Teacher development themes are frequently tied to equity agendas. Most studies use qualitative/design-based methods with limited quantitative validation.",
+        "grounding_notes": "Some themes (e.g., 'Innovative Pedagogical Tools') aggregate multiple tool types due to insufficient evidence for sub-themes. 'Culturally Responsive Teacher Development' combines explicit mentions of teacher training with implicit curriculum redesign efforts.",
+        "_hallucination_control": {
+          "total_themes": 6,
+          "avg_grounding_score": 0.49,
+          "total_hallucination_flags": 13,
+          "verification_details": [
+            {
+              "theme_name": "Realistic Mathematics Education (RME) Integration",
+              "evidence_verified": [
+                {
+                  "quote": "[Adha2024] using IRME in the context of Bukit Sulap tourism",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Altiner2024] concept cartoons... intricately weave mathematical concepts into the fabric of real-world scenarios",
+                  "score": 0.79,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Arwadi2018] applying the principle of Realistic Mathematics Education",
+                  "score": 0.88,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Adha2024",
+                "Altiner2024",
+                "Arwadi2018",
+                "Cahyo2023",
+                "Irdawati2019"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Ethnomathematics and Cultural Integration",
+              "evidence_verified": [
+                {
+                  "quote": "[Basri2025] Madurese ethnomathematics-based digital teaching materials",
+                  "score": 0.86,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Hadebe-Ndlovu2025] using indigenous Amagende game... to enhance mathematics performance",
+                  "score": 0.4,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Lestari2025] geometric patterns of the Papua crown... culturally inclusive mathematics learning",
+                  "score": 0.55,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Basri2025",
+                "Hadebe-Ndlovu2025",
+                "Gyamerah2025",
+                "Labuem2025",
+                "Lestari2025",
+                "Mei2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.53,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.40): '[Hadebe-Ndlovu2025] using indigenous Amagende game...'",
+                "Quote not found in source texts (score=0.55): '[Lestari2025] geometric patterns of the Papua crow...'"
+              ],
+              "quote_grounding": 0.33,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Critical/Creative Thinking Development",
+              "evidence_verified": [],
+              "evidence_unverified": [
+                {
+                  "quote": "[Basri2025] enhance students’ critical thinking skills in solving problems",
+                  "score": 0.67,
+                  "confidence": "warning_paraphrase"
+                },
+                {
+                  "quote": "[Lazic2025] promote logical-combinatorial thinking... through contextual examples",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Mei2025] improve student's creative thinking via ethnomathematics-based problem-solving",
+                  "score": 0.45,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Basri2025",
+                "Cahyo2023",
+                "Lazic2025",
+                "Mei2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.3,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.67), not verbatim: '[Basri2025] enhance students’ critical thinking sk...'",
+                "Quote not found in source texts (score=0.50): '[Lazic2025] promote logical-combinatorial thinking...'",
+                "Quote not found in source texts (score=0.45): '[Mei2025] improve student's creative thinking via ...'"
+              ],
+              "quote_grounding": 0.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Collaborative Learning Environments",
+              "evidence_verified": [
+                {
+                  "quote": "[Chaves2023] established a community of practice with teachers",
+                  "score": 0.75,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Coleman2017] communal learning context... outperformed individualistic context",
+                  "score": 0.43,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Hebe2025] maths clubs... enabled by participant collaboration",
+                  "score": 0.29,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Coleman2017",
+                "Hebe2025",
+                "Chaves2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.53,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.43): '[Coleman2017] communal learning context... outperf...'",
+                "Quote not found in source texts (score=0.29): '[Hebe2025] maths clubs... enabled by participant c...'"
+              ],
+              "quote_grounding": 0.33,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Culturally Responsive Teacher Development",
+              "evidence_verified": [],
+              "evidence_unverified": [
+                {
+                  "quote": "[Anderson2017] culturally relevant mathematics pedagogy for Indigenous/low-SES students",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Gyamerah2025] reimagining curricula to embrace Indigenous Ghanaian knowledges",
+                  "score": 0.38,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Suh2024] culturally responsive mathematical modeling (CRMM)... to promote racial justice",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Anderson2017",
+                "Turner2023",
+                "Gyamerah2025",
+                "Suh2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.3,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.50): '[Anderson2017] culturally relevant mathematics ped...'",
+                "Quote not found in source texts (score=0.38): '[Gyamerah2025] reimagining curricula to embrace In...'",
+                "Quote not found in source texts (score=0.50): '[Suh2024] culturally responsive mathematical model...'"
+              ],
+              "quote_grounding": 0.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Innovative Pedagogical Tools",
+              "evidence_verified": [],
+              "evidence_unverified": [
+                {
+                  "quote": "[Canbulut2022] educational comics... increase teaching efficiency",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Basri2025] web-based teaching materials guided by visualization aspects",
+                  "score": 0.33,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Furner2021] integrating Mayan culture through visual arts/technology",
+                  "score": 0.25,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Canbulut2022",
+                "Basri2025",
+                "Furner2021",
+                "Gxekwa2017"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.3,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.50): '[Canbulut2022] educational comics... increase teac...'",
+                "Quote not found in source texts (score=0.33): '[Basri2025] web-based teaching materials guided by...'",
+                "Quote not found in source texts (score=0.25): '[Furner2021] integrating Mayan culture through vis...'"
+              ],
+              "quote_grounding": 0.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Culturally Responsive Mathematics Education",
+            "definition": "Instructional approaches integrating students' cultural backgrounds, funds of knowledge, or local contexts to enhance mathematical understanding and engagement.",
+            "evidence": [
+              "[Min2023] teachers' scaffolding strategies, ELLs' learning experiences, and environments",
+              "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+              "[Owusu2023] mathematical concepts found in cultural games can teach children mathematics in Ghana"
+            ],
+            "articles": [
+              "Min2023",
+              "Motseki2026",
+              "Owusu2023",
+              "Wilson2017",
+              "Zhou2025"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Ethnomathematics",
+              "Cultural games",
+              "Scaffolding strategies"
+            ],
+            "_verification": {
+              "grounding_score": 0.53,
+              "n_hallucination_flags": 2,
+              "verified": true
+            }
+          },
+          {
+            "name": "Realistic Mathematics Education (RME)",
+            "definition": "Teaching methods using real-world contexts or tangible scenarios to develop mathematical understanding, often emphasizing problem-solving and conceptual connections.",
+            "evidence": [
+              "[Nugraheni2021] students learn mathematical concept based on reality or scope around students",
+              "[Putrawangsa2021] spatial representation of percentage in the form of a bar model",
+              "[Yilmaz2021] designed a learning environment based on Realistic Mathematics Education"
+            ],
+            "articles": [
+              "Nugraheni2021",
+              "Putrawangsa2021",
+              "Yilmaz2021",
+              "Ng2025",
+              "Zubainur2020"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Contextual Learning",
+              "Problem-solving"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Ethnomathematics Integration",
+            "definition": "Incorporation of cultural artifacts, traditional practices, or local mathematical systems into formal mathematics instruction.",
+            "evidence": [
+              "[Payadnya2025] potential of a Balinese traditional mod 2 counting system in culturally based mathematics learning",
+              "[Nugraha2020] Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics",
+              "[Permatasari2025] Indonesian traditional cakes as contexts for learning the concept of comparing fractions"
+            ],
+            "articles": [
+              "Motseki2026",
+              "Nugraha2020",
+              "Payadnya2025",
+              "Permatasari2025",
+              "Supriadi2024"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Cultural games",
+              "Traditional counting systems"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Teacher Preparation Challenges",
+            "definition": "Issues related to preservice or in-service teachers' readiness to implement innovative pedagogies or contextual approaches.",
+            "evidence": [
+              "[Min2023] many in-service teachers feel ill-prepared to teach ELLs in a culturally and linguistically responsive way",
+              "[Zubainur2020] teachers did not understand three of the five characteristics of RME",
+              "[Wilson2017] preservice teachers used the resource to identify important learning and teaching practices"
+            ],
+            "articles": [
+              "Min2023",
+              "Zubainur2020",
+              "Wilson2017",
+              "Syahrial2020"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Pedagogical gaps",
+              "Professional development"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Technology-Mediated Learning",
+            "definition": "Use of digital platforms, games, or tools to facilitate mathematical understanding and collaboration.",
+            "evidence": [
+              "[Ng2025] integrates Minecraft: Education Edition with Padlet, Telegram, and YouTube",
+              "[Supriadi2024] design of a Sundanese ethnomathematics mobile learning application"
+            ],
+            "articles": [
+              "Ng2025",
+              "Supriadi2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Game-based learning",
+              "Digital infrastructure"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Contextual Problem Solving",
+            "definition": "Application of mathematical concepts to authentic scenarios or real-world tasks to develop critical thinking.",
+            "evidence": [
+              "[Sawatzki2017] tasks involving unfamiliar, novel and imaginable problem contexts",
+              "[Zeljic2021] problems with realistic context... linking mathematical knowledge and everyday situations"
+            ],
+            "articles": [
+              "Sawatzki2017",
+              "Zeljic2021",
+              "Syamsuddin2025"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Financial literacy",
+              "Word problems"
+            ],
+            "_verification": {
+              "grounding_score": 0.65,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "Strong prevalence of cultural integration themes (Ethnomathematics, RME) across multiple studies. Limited evidence of quantitative outcomes due to frequent 'no_quantitative_data' quality flags.",
+        "grounding_notes": "Abstracts with quality issues (e.g., missing methods/results) were included only for explicitly stated claims. Technology integration theme has fewer papers but strong contextual relevance in cited examples.",
+        "_hallucination_control": {
+          "total_themes": 6,
+          "avg_grounding_score": 0.86,
+          "total_hallucination_flags": 3,
+          "verification_details": [
+            {
+              "theme_name": "Culturally Responsive Mathematics Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Min2023] teachers' scaffolding strategies, ELLs' learning experiences, and environments",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+                  "score": 0.65,
+                  "confidence": "warning_paraphrase"
+                },
+                {
+                  "quote": "[Owusu2023] mathematical concepts found in cultural games can teach children mathematics in Ghana",
+                  "score": 0.69,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Min2023",
+                "Motseki2026",
+                "Owusu2023",
+                "Wilson2017",
+                "Zhou2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.53,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] Integrating ethnomathematics in clas...'",
+                "Paraphrase detected (score=0.69), not verbatim: '[Owusu2023] mathematical concepts found in cultura...'"
+              ],
+              "quote_grounding": 0.33,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Realistic Mathematics Education (RME)",
+              "evidence_verified": [
+                {
+                  "quote": "[Nugraheni2021] students learn mathematical concept based on reality or scope around students",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Putrawangsa2021] spatial representation of percentage in the form of a bar model",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Yilmaz2021] designed a learning environment based on Realistic Mathematics Education",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Nugraheni2021",
+                "Putrawangsa2021",
+                "Yilmaz2021",
+                "Ng2025",
+                "Zubainur2020"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Ethnomathematics Integration",
+              "evidence_verified": [
+                {
+                  "quote": "[Payadnya2025] potential of a Balinese traditional mod 2 counting system in culturally based mathematics learning",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Nugraha2020] Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Permatasari2025] Indonesian traditional cakes as contexts for learning the concept of comparing fractions",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Motseki2026",
+                "Nugraha2020",
+                "Payadnya2025",
+                "Permatasari2025",
+                "Supriadi2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Teacher Preparation Challenges",
+              "evidence_verified": [
+                {
+                  "quote": "[Min2023] many in-service teachers feel ill-prepared to teach ELLs in a culturally and linguistically responsive way",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zubainur2020] teachers did not understand three of the five characteristics of RME",
+                  "score": 0.83,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Wilson2017] preservice teachers used the resource to identify important learning and teaching practices",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Min2023",
+                "Zubainur2020",
+                "Wilson2017",
+                "Syahrial2020"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Technology-Mediated Learning",
+              "evidence_verified": [
+                {
+                  "quote": "[Ng2025] integrates Minecraft: Education Edition with Padlet, Telegram, and YouTube",
+                  "score": 0.9,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Supriadi2024] design of a Sundanese ethnomathematics mobile learning application",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Ng2025",
+                "Supriadi2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Contextual Problem Solving",
+              "evidence_verified": [
+                {
+                  "quote": "[Sawatzki2017] tasks involving unfamiliar, novel and imaginable problem contexts",
+                  "score": 0.89,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Zeljic2021] problems with realistic context... linking mathematical knowledge and everyday situations",
+                  "score": 0.55,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Sawatzki2017",
+                "Zeljic2021",
+                "Syamsuddin2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.65,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.55): '[Zeljic2021] problems with realistic context... li...'"
+              ],
+              "quote_grounding": 0.5,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Philosophical Values in Javanese Mosque Architecture",
+            "definition": "Conceptual principles embedded in traditional mosque design, emphasizing spiritual relationships (human-God, human-human) and virtues like faith, kindness, honesty, and humility.",
+            "evidence": [
+              "[Zuliana2023] philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility."
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Moral education",
+              "Spiritual symbolism"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Geometrical Patterns and Transformations",
+            "definition": "Mathematical elements (cuboid, cylinder, symmetry, rotation) identified in mosque architecture, serving as foundational resources for teaching geometry.",
+            "evidence": [
+              "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning."
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "Symmetry",
+              "Spatial reasoning"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Cultural Context in Mathematics Education",
+            "definition": "Using indigenous artifacts as contextual anchors to teach geometric concepts, bridging cultural heritage and formal learning.",
+            "evidence": [
+              "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Ethnomathematics",
+              "Contextual pedagogy"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Cultural and Character Development",
+            "definition": "The dual role of cultural artifacts in promoting interest in indigenous traditions and reinforcing ethical values like humility and obedience.",
+            "evidence": [
+              "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values."
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Ethical education",
+              "Cultural preservation"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "All themes derive from a single article, limiting thematic diversity. The abstract explicitly separates 'philosophical values' and 'geometrical patterns' as distinct findings, but their educational applications (cultural context, character development) are framed as interconnected outcomes.",
+        "grounding_notes": "No direct quotes for 'ethnomathematics' as a standalone theme; emphasis is on its applied outcomes. Quality notes (e.g., missing quantitative data) did not impact theme extraction, as analysis relied solely on explicit statements.",
+        "_hallucination_control": {
+          "total_themes": 4,
+          "avg_grounding_score": 1.0,
+          "total_hallucination_flags": 0,
+          "verification_details": [
+            {
+              "theme_name": "Philosophical Values in Javanese Mosque Architecture",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility.",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Geometrical Patterns and Transformations",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning.",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Cultural Context in Mathematics Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Cultural and Character Development",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values.",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "synthesis": {
+      "taxonomy": [
+        {
+          "theme": "Realistic Mathematics Education (RME)",
+          "n_studies_approx": 10,
+          "robustness": "High",
+          "subthemes": [
+            "Contextual Learning",
+            "Problem-Solving"
+          ],
+          "definition": "Teaching methods using real-world scenarios, cultural contexts, and tangible examples to develop mathematical understanding, emphasizing problem-solving and conceptual connections."
+        },
+        {
+          "theme": "Ethnomathematics Integration",
+          "n_studies_approx": 11,
+          "robustness": "High",
+          "subthemes": [
+            "Cultural Artifacts",
+            "Traditional Practices"
+          ],
+          "definition": "Incorporation of indigenous knowledge, cultural artifacts, traditional counting systems, or local practices into formal mathematics instruction to enhance relevance and engagement."
+        },
+        {
+          "theme": "Culturally Responsive Mathematics Education",
+          "n_studies_approx": 9,
+          "robustness": "High",
+          "subthemes": [
+            "Cultural Games",
+            "Scaffolding Strategies"
+          ],
+          "definition": "Instructional approaches integrating students' cultural backgrounds, funds of knowledge, or local contexts, including ethnomathematical practices, to enhance mathematical understanding and engagement."
+        },
+        {
+          "theme": "Critical/Creative Thinking Development",
+          "n_studies_approx": 7,
+          "robustness": "High",
+          "subthemes": [
+            "Contextual Problem Solving",
+            "Logical-Combinatorial Reasoning"
+          ],
+          "definition": "Pedagogical focus on enhancing problem-solving, creative thinking, and abstraction skills through real-world tasks, ethnomathematics-based activities, or specialized teaching models."
+        },
+        {
+          "theme": "Collaborative Learning Environments",
+          "n_studies_approx": 5,
+          "robustness": "High",
+          "subthemes": [
+            "Communal Problem-Solving",
+            "Peer Interaction"
+          ],
+          "definition": "Use of group-based instructional contexts, including maths clubs and communities of practice, to enhance mathematical understanding through collaboration."
+        },
+        {
+          "theme": "Teacher Professional Development",
+          "n_studies_approx": 8,
+          "robustness": "High",
+          "subthemes": [
+            "Culturally Responsive Pedagogy",
+            "Preparation Challenges"
+          ],
+          "definition": "Frameworks addressing teachers' readiness to implement culturally relevant instruction, including anti-colonial approaches and strategies for working with diverse learners."
+        },
+        {
+          "theme": "Innovative Pedagogical Tools",
+          "n_studies_approx": 8,
+          "robustness": "High",
+          "subthemes": [
+            "Digital Resources",
+            "Visual/Hands-On Artifacts"
+          ],
+          "definition": "Development/use of non-traditional resources like comics, mobile apps, Minecraft, or cultural artifacts to teach abstract mathematical concepts."
+        },
+        {
+          "theme": "Architectural Mathematics",
+          "n_studies_approx": 2,
+          "robustness": "Medium",
+          "subthemes": [
+            "Philosophical Values",
+            "Geometric Patterns"
+          ],
+          "definition": "Mathematical and spiritual principles embedded in cultural architecture, including geometric transformations (symmetry, rotation) and symbolic relationships (human-God, human-human)."
+        }
+      ],
+      "statistics": {
+        "total_main_themes": 8,
+        "total_subthemes": 14,
+        "robust_themes": 6
+      },
+      "dominant_pattern": "Integration of cultural contexts and real-world relevance into mathematics education through ethnomathematics, RME, and responsive pedagogies.",
+      "notable_gaps": "Limited focus on assessment strategies, longitudinal effectiveness studies, and non-Indigenous marginalized groups (e.g., refugee/immigrant contexts). Contradictions in teacher preparation efficacy.",
+      "_synthesis_verification": {
+        "themes_verified": 7,
+        "total_themes": 8,
+        "n_studies_all_valid": true,
+        "details": [
+          {
+            "theme": "Realistic Mathematics Education (RME)",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Ethnomathematics Integration",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Culturally Responsive Mathematics Education",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Critical/Creative Thinking Development",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Collaborative Learning Environments",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Teacher Professional Development",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Innovative Pedagogical Tools",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Architectural Mathematics",
+            "name_grounded": false,
+            "n_studies_valid": true
+          }
+        ]
+      }
+    },
+    "hallucination_control": {
+      "avg_grounding_score": 0.78,
+      "total_hallucination_flags": 16,
+      "batches_verified": 3,
+      "verification_status": "review_needed"
+    }
+  }
+}

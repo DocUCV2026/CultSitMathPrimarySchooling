@@ -1,0 +1,79 @@
+{
+  "session_id": "20260306_175905",
+  "started_at": "2026-03-06T17:59:05.168803",
+  "config": {
+    "total_articles": 62,
+    "valid_articles": 61,
+    "min_abstract_length": 50,
+    "batch_size": 30,
+    "provider": "OpenRouter",
+    "model_extraction": "deepseek/deepseek-chat",
+    "model_reasoning": "deepseek/deepseek-chat",
+    "use_cache": true
+  },
+  "operations": [
+    {
+      "timestamp": "2026-03-06T17:59:53.635871",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 1,
+        "n_articles": 30,
+        "n_themes": 10,
+        "grounding_score": 0.97,
+        "hallucination_flags": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:00:55.032686",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 2,
+        "n_articles": 30,
+        "n_themes": 10,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:01:21.547407",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 3,
+        "n_articles": 1,
+        "n_themes": 5,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:01:40.581636",
+      "operation": "phase1_complete",
+      "details": {
+        "n_batches": 3,
+        "n_themes_final": 9,
+        "avg_grounding_score": 0.99,
+        "total_hallucination_flags": 1
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:01:59.395056",
+      "operation": "phase2_complete",
+      "details": {
+        "n_relationships": 4,
+        "n_axes": 2,
+        "grounded": true,
+        "invalid_refs": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:02:35.370171",
+      "operation": "phase3_complete",
+      "details": {
+        "n_frameworks": 3,
+        "grounded": true,
+        "invalid_refs": 0
+      }
+    }
+  ],
+  "completed_at": "2026-03-06T18:02:35.380613"
+}

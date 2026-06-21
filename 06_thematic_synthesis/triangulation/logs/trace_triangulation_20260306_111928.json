@@ -1,0 +1,35 @@
+{
+  "session_id": "20260306_111928",
+  "started_at": "2026-03-06T11:19:28.326218",
+  "config": {
+    "model_a": "openrouter/qwen/qwen3-235b-a22b",
+    "model_b": "openrouter/anthropic/claude-sonnet-4-20250514",
+    "n_articles": 62,
+    "article_key": null,
+    "max_citations": 30,
+    "model_equivalence": {
+      "model_a": "qwen/qwen3-235b-a22b",
+      "model_b": "anthropic/claude-sonnet-4-20250514",
+      "tier_a": 1,
+      "tier_b": 1,
+      "equivalent": true,
+      "warning": null
+    }
+  },
+  "operations": [
+    {
+      "timestamp": "2026-03-06T11:19:28.327219",
+      "operation": "phase2e_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-03-06T11:19:29.489350",
+      "operation": "phase2e_analyzers_initialized",
+      "details": {
+        "session_a": "20260306_111928",
+        "session_b": "20260306_111929"
+      }
+    }
+  ],
+  "completed_at": "2026-03-06T11:25:56.678519"
+}

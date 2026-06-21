@@ -1,0 +1,314 @@
+{
+  "session_id": "20260306_174803",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T17:51:01.293075",
+  "data": {
+    "themes": [
+      {
+        "name": "Ethnomathematics and Cultural Context Integration",
+        "definition": "Integration of cultural artifacts, traditional practices, and local knowledge systems into mathematics instruction to enhance relevance and engagement",
+        "evidence": [
+          "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to studentsÃ¢ÂÂ cultural backgrounds and worldviews",
+          "[Payadnya2025] 'Wa Pat Nem Tus Dasa' supports arithmetic learning by reinforcing modular reasoning, pattern recognition and logical grouping",
+          "[Owusu2023] mathematical concepts found in cultural games can teach children mathematics in Ghana"
+        ],
+        "articles": [
+          "Motseki2026",
+          "Payadnya2025",
+          "Owusu2023",
+          "Nugraha2020",
+          "Wilson2017"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Traditional counting systems",
+          "Cultural games",
+          "Local wisdom"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education (RME) Implementation",
+        "definition": "Use of real-world contexts and tangible scenarios to teach mathematical concepts, emphasizing problem-solving through relatable situations",
+        "evidence": [
+          "[Nugraheni2021] students learn mathematical concept based on reality or scope around students",
+          "[Yilmaz2021] designed a learning environment based on Realistic Mathematics Education",
+          "[Putrawangsa2021] interventions employed spatial representation of percentage through bar models designed with RME principles"
+        ],
+        "articles": [
+          "Nugraheni2021",
+          "Yilmaz2021",
+          "Putrawangsa2021",
+          "Syafriafdi2019",
+          "Zubainur2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual problem-solving",
+          "Bar models",
+          "Real-world applications"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Technology-Enhanced Mathematical Modeling",
+        "definition": "Integration of digital tools and game-based platforms to make abstract concepts tangible while maintaining cultural relevance",
+        "evidence": [
+          "[Ng2025] integrates Minecraft: Education Edition with geometry, measurement, and algebraic thinking through modeling local cultural events",
+          "[Supriadi2024] designed Sundanese ethnomathematics mobile learning application"
+        ],
+        "articles": [
+          "Ng2025",
+          "Supriadi2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Game-based learning",
+          "Digital collaboration",
+          "STEAM projects"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 2,
+          "verified": false
+        }
+      },
+      {
+        "name": "Teacher Competence Development",
+        "definition": "Focus on improving educators' pedagogical skills and cultural responsiveness in mathematics instruction",
+        "evidence": [
+          "[Min2023] explores how pre-service teachers perceive culturally responsive STEM teaching practices",
+          "[Zubainur2020] investigates teacher understanding of RME characteristics through video lessons"
+        ],
+        "articles": [
+          "Min2023",
+          "Zubainur2020",
+          "Syahrial2020",
+          "Wilson2017",
+          "Zhou2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Pedagogical strategies",
+          "Cultural competencies",
+          "Preservice training"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 2,
+          "verified": false
+        }
+      },
+      {
+        "name": "Contextual Teaching and Learning (CTL) Effectiveness",
+        "definition": "Use of locally relevant contexts and real-life situations to bridge abstract concepts with practical understanding",
+        "evidence": [
+          "[Selvianiresa2017] CTL learning connects mathematics with real life to develop mathematical connection ability",
+          "[Syamsuddin2025] examines numeracy literacy using CTL-based methods across Indonesia and Malaysia"
+        ],
+        "articles": [
+          "Selvianiresa2017",
+          "Syamsuddin2025",
+          "Putri2018",
+          "Özdemir2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Localized curricula",
+          "Everyday problem-solving",
+          "Cultural relevance"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 2,
+          "verified": false
+        }
+      }
+    ],
+    "meta_observations": "Strong regional emphasis on Indonesian and African educational contexts. Multiple studies combine cultural integration with specific pedagogical frameworks (RME/CTL). Technology implementations frequently pair digital tools with cultural preservation goals.",
+    "grounding_notes": "Some abstracts lacked methodological details (e.g., Owusu2023, Özdemir2021) requiring cautious interpretation. 'Cultural Competence' and 'RME' terminology appears explicitly across multiple studies, while 'Technology' themes required synthesis of implicit patterns.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.44,
+      "total_hallucination_flags": 9,
+      "verification_details": [
+        {
+          "theme_name": "Ethnomathematics and Cultural Context Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to studentsÃ¢ÂÂ cultural backgrounds and worldviews",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Payadnya2025] 'Wa Pat Nem Tus Dasa' supports arithmetic learning by reinforcing modular reasoning, pattern recognition and logical grouping",
+              "score": 0.67,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Owusu2023] mathematical concepts found in cultural games can teach children mathematics in Ghana",
+              "score": 0.69,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Motseki2026",
+            "Payadnya2025",
+            "Owusu2023",
+            "Nugraha2020",
+            "Wilson2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.67), not verbatim: '[Payadnya2025] 'Wa Pat Nem Tus Dasa' supports arit...'",
+            "Paraphrase detected (score=0.69), not verbatim: '[Owusu2023] mathematical concepts found in cultura...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education (RME) Implementation",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraheni2021] students learn mathematical concept based on reality or scope around students",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Yilmaz2021] designed a learning environment based on Realistic Mathematics Education",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Putrawangsa2021] interventions employed spatial representation of percentage through bar models designed with RME principles",
+              "score": 0.29,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Nugraheni2021",
+            "Yilmaz2021",
+            "Putrawangsa2021",
+            "Syafriafdi2019",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.29): '[Putrawangsa2021] interventions employed spatial r...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Technology-Enhanced Mathematical Modeling",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Ng2025] integrates Minecraft: Education Edition with geometry, measurement, and algebraic thinking through modeling local cultural events",
+              "score": 0.38,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Supriadi2024] designed Sundanese ethnomathematics mobile learning application",
+              "score": 0.71,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Ng2025",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.38): '[Ng2025] integrates Minecraft: Education Edition w...'",
+            "Paraphrase detected (score=0.71), not verbatim: '[Supriadi2024] designed Sundanese ethnomathematics...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Competence Development",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Min2023] explores how pre-service teachers perceive culturally responsive STEM teaching practices",
+              "score": 0.33,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Zubainur2020] investigates teacher understanding of RME characteristics through video lessons",
+              "score": 0.4,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Min2023",
+            "Zubainur2020",
+            "Syahrial2020",
+            "Wilson2017",
+            "Zhou2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.33): '[Min2023] explores how pre-service teachers percei...'",
+            "Quote not found in source texts (score=0.40): '[Zubainur2020] investigates teacher understanding ...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Contextual Teaching and Learning (CTL) Effectiveness",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Selvianiresa2017] CTL learning connects mathematics with real life to develop mathematical connection ability",
+              "score": 0.31,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Syamsuddin2025] examines numeracy literacy using CTL-based methods across Indonesia and Malaysia",
+              "score": 0.42,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Selvianiresa2017",
+            "Syamsuddin2025",
+            "Putri2018",
+            "Özdemir2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.31): '[Selvianiresa2017] CTL learning connects mathemati...'",
+            "Quote not found in source texts (score=0.42): '[Syamsuddin2025] examines numeracy literacy using ...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

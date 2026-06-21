@@ -1,0 +1,335 @@
+{
+  "session_id": "20260306_111928",
+  "phase": "1",
+  "batch": 1,
+  "timestamp": "2026-03-06T11:20:12.253065",
+  "data": {
+    "themes": [
+      {
+        "name": "Realistic Mathematics Education (RME)",
+        "definition": "An approach contextualizing mathematics within real-world and cultural frameworks to enhance conceptual understanding. Utilizes interactive, context-based learning activities to bridge abstract concepts and practical applications.",
+        "evidence": [
+          "[Adha2024] 'The Indonesian Realistic Mathematics Education (IRME) approach [...] significantly enhanced students' understanding of surface area problems'",
+          "[Altiner2024] 'Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving [...] real-world scenarios'",
+          "[Irdawati2019] 'There is a significant difference in students' mathematics cognition after learning with the Realistic Mathematics approach'"
+        ],
+        "articles": [
+          "Adha2024",
+          "Altiner2024",
+          "Irdawati2019",
+          "Chasanah2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual learning",
+          "Cultural capital",
+          "Problem-solving"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematical Integration",
+        "definition": "Incorporating local cultural practices, artifacts, and indigenous knowledge systems into mathematics teaching to strengthen relevance and engagement. Focuses on geometric patterns, traditional tools, or culturally significant practices as pedagogical resources.",
+        "evidence": [
+          "[Basri2025] 'Development of Madurese ethnomathematics-based teaching materials for the topic of flat geometry'",
+          "[Hortelano2024] 'Recontextualize Kalinga tribe's 'batek' and 'laga' into an Ethnomathematical Teaching Resource'",
+          "[Labuem2025] 'Integrating the Tordauk jerpara tel tradition [...] into formal mathematics learning'"
+        ],
+        "articles": [
+          "Basri2025",
+          "Hortelano2024",
+          "Labuem2025",
+          "Lestari2025",
+          "Gyamerah2025",
+          "Mei2025"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation",
+          "Local traditions",
+          "Geometric abstraction"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Culturally Responsive Mathematical Modeling",
+        "definition": "Designing mathematical tasks that address social justice issues or community-relevant contexts. Employs critical reflection and cultural narratives to connect mathematics with students' lived experiences and identities.",
+        "evidence": [
+          "[Suh2024] 'Culturally responsive mathematical modeling (CRMM) [...] enable students to use mathematics to analyze [...] inequities'",
+          "[Turner2023] 'Culturally responsive math modeling in grades K-2 [...] align with equity-focused pedagogy'",
+          "[Cunningham2021] 'Black parents' racial-conscious strategies [...] apply mathematical concepts to lessons in Black history'"
+        ],
+        "articles": [
+          "Suh2024",
+          "Turner2023",
+          "Cunningham2021",
+          "Furner2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Social justice",
+          "Critical consciousness",
+          "Identity affirmation"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      },
+      {
+        "name": "Pedagogical Technology and Visual Tools",
+        "definition": "Use of comics, digital resources, visual media, or interactive materials to enhance mathematical comprehension. Emphasizes multimodal representation of concepts to support diverse learning styles.",
+        "evidence": [
+          "[Canbulut2022] 'Educational comics strengthen the communication between student and teacher, attract attention of the students'",
+          "[Furner2021] 'Integration of visual arts and technology through an authentic multi-leveled curriculum'",
+          "[Bunlang2024] 'Students demonstrated [...] using numbers and symbols to communicate their mathematical ideas'"
+        ],
+        "articles": [
+          "Canbulut2022",
+          "Furner2021",
+          "Bunlang2024",
+          "Padilla-Escorcia2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Visual learning",
+          "Digital literacy",
+          "Engagement strategies"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Collaborative and Play-Based Learning",
+        "definition": "Instructional strategies emphasizing peer interaction, physical exploration, and experiential activities. Includes games, communal problem-solving, and hands-on tasks to foster mathematical reasoning.",
+        "evidence": [
+          "[Hebe2025] 'Mathematics clubs [...] success factors include play-based pedagogy, use of real-life scenarios'",
+          "[Coleman2017] 'Communal learning context [...] students significantly outperformed individualistic contexts'",
+          "[Hadebe-Ndlovu2025] 'Indulging in indigenous games like Amagende encourages numeracy and social development'"
+        ],
+        "articles": [
+          "Hebe2025",
+          "Coleman2017",
+          "Hadebe-Ndlovu2025",
+          "Arwadi2018"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Mathematical discourse",
+          "Active learning",
+          "Gamification"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      }
+    ],
+    "meta_observations": "Themes strongly emphasize cultural contextualization of mathematics, with frequent mentions of indigenous knowledge systems. Several studies focus on underrepresented populations. Many abstracts lack quantitative outcomes, limiting analysis of efficacy. Multiple entries reference teacher professional development as a mediator for cultural integration.",
+    "grounding_notes": "Some themes (e.g., 'Ethnomathematical Integration') were explicitly stated in methodologies, while others (e.g., 'Pedagogical Technology') required synthesis across varied tools. Padilla-Escorcia2025 provided only a truncated title but still appears contextually relevant to technology-focused themes.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.58,
+      "total_hallucination_flags": 9,
+      "verification_details": [
+        {
+          "theme_name": "Realistic Mathematics Education (RME)",
+          "evidence_verified": [
+            {
+              "quote": "[Altiner2024] 'Concept cartoons, in relationship with Realistic Mathematics Education (RME), not only serve as a dynamic platform for problem-solving [...] real-world scenarios'",
+              "score": 0.83,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Irdawati2019] 'There is a significant difference in students' mathematics cognition after learning with the Realistic Mathematics approach'",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Adha2024] 'The Indonesian Realistic Mathematics Education (IRME) approach [...] significantly enhanced students' understanding of surface area problems'",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Adha2024",
+            "Altiner2024",
+            "Irdawati2019",
+            "Chasanah2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Adha2024] 'The Indonesian Realistic Mathematics E...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematical Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Basri2025] 'Development of Madurese ethnomathematics-based teaching materials for the topic of flat geometry'",
+              "score": 0.79,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Hortelano2024] 'Recontextualize Kalinga tribe's 'batek' and 'laga' into an Ethnomathematical Teaching Resource'",
+              "score": 0.85,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Labuem2025] 'Integrating the Tordauk jerpara tel tradition [...] into formal mathematics learning'",
+              "score": 0.55,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Basri2025",
+            "Hortelano2024",
+            "Labuem2025",
+            "Lestari2025",
+            "Gyamerah2025",
+            "Mei2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.55): '[Labuem2025] 'Integrating the Tordauk jerpara tel ...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Culturally Responsive Mathematical Modeling",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Suh2024] 'Culturally responsive mathematical modeling (CRMM) [...] enable students to use mathematics to analyze [...] inequities'",
+              "score": 0.43,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Turner2023] 'Culturally responsive math modeling in grades K-2 [...] align with equity-focused pedagogy'",
+              "score": 0.57,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Cunningham2021] 'Black parents' racial-conscious strategies [...] apply mathematical concepts to lessons in Black history'",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Suh2024",
+            "Turner2023",
+            "Cunningham2021",
+            "Furner2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.43): '[Suh2024] 'Culturally responsive mathematical mode...'",
+            "Quote not found in source texts (score=0.57): '[Turner2023] 'Culturally responsive math modeling ...'",
+            "Quote not found in source texts (score=0.50): '[Cunningham2021] 'Black parents' racial-conscious ...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Pedagogical Technology and Visual Tools",
+          "evidence_verified": [
+            {
+              "quote": "[Canbulut2022] 'Educational comics strengthen the communication between student and teacher, attract attention of the students'",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Furner2021] 'Integration of visual arts and technology through an authentic multi-leveled curriculum'",
+              "score": 0.77,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Bunlang2024] 'Students demonstrated [...] using numbers and symbols to communicate their mathematical ideas'",
+              "score": 0.58,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Canbulut2022",
+            "Furner2021",
+            "Bunlang2024",
+            "Padilla-Escorcia2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.58): '[Bunlang2024] 'Students demonstrated [...] using n...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Collaborative and Play-Based Learning",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Hebe2025] 'Mathematics clubs [...] success factors include play-based pedagogy, use of real-life scenarios'",
+              "score": 0.43,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Coleman2017] 'Communal learning context [...] students significantly outperformed individualistic contexts'",
+              "score": 0.33,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Hadebe-Ndlovu2025] 'Indulging in indigenous games like Amagende encourages numeracy and social development'",
+              "score": 0.46,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Hebe2025",
+            "Coleman2017",
+            "Hadebe-Ndlovu2025",
+            "Arwadi2018"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.43): '[Hebe2025] 'Mathematics clubs [...] success factor...'",
+            "Quote not found in source texts (score=0.33): '[Coleman2017] 'Communal learning context [...] stu...'",
+            "Quote not found in source texts (score=0.46): '[Hadebe-Ndlovu2025] 'Indulging in indigenous games...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

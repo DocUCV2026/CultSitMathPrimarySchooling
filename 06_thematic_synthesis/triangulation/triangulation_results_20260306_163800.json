@@ -1,0 +1,188 @@
+{
+  "model_a": "openrouter/deepseek/deepseek-chat",
+  "model_b": "openrouter/qwen/qwen3-235b-a22b",
+  "triangulation_session_id": "20260306_163800",
+  "phase_2e": {
+    "model_a": "openrouter/deepseek/deepseek-chat",
+    "model_b": "openrouter/qwen/qwen3-235b-a22b",
+    "model_equivalence": {
+      "model_a": "deepseek/deepseek-chat",
+      "model_b": "qwen/qwen3-235b-a22b",
+      "tier_a": 2,
+      "tier_b": 1,
+      "equivalent": false,
+      "warning": "Model tier mismatch: deepseek/deepseek-chat (tier 2) vs qwen/qwen3-235b-a22b (tier 1). For publishable inter-coder reliability, use models of equivalent capability (same tier). Proceeding anyway."
+    },
+    "session_a": "20260306_163800",
+    "session_b": "20260306_163801",
+    "taxonomy_a": [
+      {
+        "theme": "Realistic Mathematics Education (RME)",
+        "n_studies_approx": 8,
+        "robustness": "High",
+        "subthemes": [],
+        "definition": "An educational approach that contextualizes mathematical concepts within real-world scenarios to enhance student understanding and engagement."
+      },
+      {
+        "theme": "Ethnomathematics",
+        "n_studies_approx": 12,
+        "robustness": "High",
+        "subthemes": [
+          "Indigenous Knowledge Integration"
+        ],
+        "definition": "The integration of cultural practices and indigenous knowledge into mathematics education to make learning more relevant and engaging for students."
+      },
+      {
+        "theme": "Culturally Responsive Teaching",
+        "n_studies_approx": 11,
+        "robustness": "High",
+        "subthemes": [],
+        "definition": "Teaching practices that acknowledge and incorporate students' cultural backgrounds and experiences to enhance learning and engagement."
+      },
+      {
+        "theme": "Problem-Based Learning",
+        "n_studies_approx": 5,
+        "robustness": "Medium",
+        "subthemes": [],
+        "definition": "An instructional approach where students learn by solving real-world problems, often in collaborative settings."
+      },
+      {
+        "theme": "Teacher Professional Development",
+        "n_studies_approx": 4,
+        "robustness": "Medium",
+        "subthemes": [],
+        "definition": "Programs and initiatives aimed at enhancing teachers' skills and knowledge to improve classroom instruction and student outcomes."
+      },
+      {
+        "theme": "Mathematical Literacy",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "The ability to understand, apply, and communicate mathematical concepts in various contexts."
+      },
+      {
+        "theme": "Creative Thinking in Mathematics",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "Encouraging students to approach mathematical problems with innovative and flexible thinking strategies."
+      },
+      {
+        "theme": "Communal Learning Contexts",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "Learning environments that emphasize collaboration and shared knowledge construction among students."
+      },
+      {
+        "theme": "Technology in Mathematics Education",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "The use of digital tools and resources to enhance the teaching and learning of mathematics."
+      }
+    ],
+    "taxonomy_b": [
+      {
+        "theme": "Realistic Mathematics Education (RME)",
+        "n_studies_approx": "10",
+        "robustness": "High",
+        "subthemes": [
+          "Contextual Problem-Solving",
+          "Student-Centered Discovery with Models"
+        ],
+        "definition": "An approach linking abstract mathematics to real-world scenarios through principles like collaborative problem-solving, progressive formalization, and visual-schematic models. Emphasizes student engagement via contextualized tasks and gradual transition from concrete to formal mathematical understanding."
+      },
+      {
+        "theme": "Cultural and Ethnomathematical Integration",
+        "n_studies_approx": "12",
+        "robustness": "High",
+        "subthemes": [
+          "Ethnomathematical Teaching Materials",
+          "Culturally Responsive Pedagogy",
+          "Local Contextualization"
+        ],
+        "definition": "Integration of cultural artifacts, local traditions, and student backgrounds into mathematics instruction to enhance relevance. Uses ethnomathematical practices (e.g., traditional games, architecture), funds of knowledge, and community-specific problems to bridge formal mathematics with learners' lived experiences."
+      },
+      {
+        "theme": "Problem-Solving and Mathematical Reasoning",
+        "n_studies_approx": "8",
+        "robustness": "Medium",
+        "subthemes": [
+          "Collaborative-Exploratory Strategies",
+          "Visual-Spatial Representations"
+        ],
+        "definition": "Pedagogical strategies prioritizing open-ended tasks, hands-on activities, and visual-schematic models (e.g., bar diagrams, symbolic representations) to develop mathematical reasoning. Encourages conceptual exploration through progressive abstraction and application in diverse contexts."
+      },
+      {
+        "theme": "Technological and Innovative Pedagogical Tools",
+        "n_studies_approx": "5",
+        "robustness": "Medium",
+        "subthemes": [
+          "Digital Collaboration Platforms",
+          "Cultural Game-Based Applications"
+        ],
+        "definition": "Use of digital tools (e.g., mobile apps, educational games) and transdisciplinary frameworks to enhance engagement. Leverages technology for culturally responsive learning, bridging traditional practices with modern pedagogical methods."
+      },
+      {
+        "theme": "Teacher Competency in Contextual Mathematics",
+        "n_studies_approx": "5",
+        "robustness": "Medium",
+        "subthemes": [
+          "Cultural Pedagogical Challenges",
+          "Creative Thinking Development"
+        ],
+        "definition": "Focus on educator preparation to implement culturally responsive and contextually relevant pedagogy. Highlights gaps in understanding RME principles, cultural integration barriers, and strategies to address creative and epistemological obstacles in teaching."
+      }
+    ],
+    "comparison": {
+      "n_themes_a": 9,
+      "n_themes_b": 5,
+      "jaccard_names": 0.2353,
+      "jaccard_definitions": 0.227,
+      "subtopic_overlap": 0.0,
+      "greedy_matches": [
+        {
+          "theme_a": "Realistic Mathematics Education (RME)",
+          "theme_b": "Realistic Mathematics Education (RME)",
+          "similarity_name": 1.0,
+          "similarity_definition": 0.275,
+          "similarity_combined": 0.71
+        },
+        {
+          "theme_a": "Creative Thinking in Mathematics",
+          "theme_b": "Teacher Competency in Contextual Mathematics",
+          "similarity_name": 0.2857,
+          "similarity_definition": 0.0833,
+          "similarity_combined": 0.2048
+        },
+        {
+          "theme_a": "Mathematical Literacy",
+          "theme_b": "Problem-Solving and Mathematical Reasoning",
+          "similarity_name": 0.1667,
+          "similarity_definition": 0.125,
+          "similarity_combined": 0.15
+        },
+        {
+          "theme_a": "Technology in Mathematics Education",
+          "theme_b": "Technological and Innovative Pedagogical Tools",
+          "similarity_name": 0.0,
+          "similarity_definition": 0.2424,
+          "similarity_combined": 0.097
+        },
+        {
+          "theme_a": "Ethnomathematics",
+          "theme_b": "Cultural and Ethnomathematical Integration",
+          "similarity_name": 0.0,
+          "similarity_definition": 0.2045,
+          "similarity_combined": 0.0818
+        }
+      ],
+      "n_matched": 5
+    },
+    "grounding": {
+      "model_a": 1.0,
+      "model_b": 0.7
+    }
+  }
+}

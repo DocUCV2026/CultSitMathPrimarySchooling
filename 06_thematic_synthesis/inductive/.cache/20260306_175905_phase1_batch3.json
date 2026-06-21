@@ -1,0 +1,226 @@
+{
+  "session_id": "20260306_175905",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T18:01:21.543386",
+  "data": {
+    "themes": [
+      {
+        "name": "Geometrical Patterns in Javanese Mosque Architecture",
+        "definition": "The study identifies specific geometrical patterns such as cuboid, cylinder, symmetrical patterns, and geometry transformation (rotation) present in Javanese traditional mosque architecture.",
+        "evidence": [
+          "[Zuliana2023] The second indicates the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Symmetrical Patterns",
+          "Geometry Transformation"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Philosophical Values in Mosque Architecture",
+        "definition": "The study describes philosophical values embedded in the architecture and ornaments of Javanese traditional mosques, emphasizing relationships between humans and God, and among humans, along with virtues like faith, kindness, openness, honesty, obedience, and humility.",
+        "evidence": [
+          "[Zuliana2023] First, from the data analysis, it was found that there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Faith",
+          "Kindness",
+          "Humility"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Ethnomathematical Approach",
+        "definition": "The study employs an ethnomathematical approach to explore the cultural and mathematical aspects of Javanese traditional mosque architecture, using ethnographic methods including observation, documentation, and focus group discussions.",
+        "evidence": [
+          "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque.",
+          "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Dis-cussion (FGD)."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnographic Method",
+          "Cultural Context"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Educational Application of Mosque Architecture",
+        "definition": "The study highlights the use of Javanese traditional mosque architecture as a resource for teaching geometry in primary schools, integrating cultural context into mathematical learning.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Geometry Learning",
+          "Primary School Education"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural Significance of Mosque Ornaments",
+        "definition": "The study emphasizes the cultural significance of the ornaments in Javanese traditional mosques, fostering an interest in indigenous culture and good character values.",
+        "evidence": [
+          "[Zuliana2023] In addition, the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values."
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "Low",
+        "confidence": "high",
+        "related_concepts": [
+          "Indigenous Culture",
+          "Character Values"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "The abstract focuses heavily on the integration of cultural and mathematical aspects of Javanese traditional mosque architecture, with a strong emphasis on educational applications and philosophical values.",
+    "grounding_notes": "The abstract lacks explicit quantitative data and conclusions, which limits the depth of analysis. However, the themes identified are well-supported by the available qualitative data.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Geometrical Patterns in Javanese Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] The second indicates the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Philosophical Values in Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] First, from the data analysis, it was found that there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility.",
+              "score": 0.98,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Ethnomathematical Approach",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque.",
+              "score": 0.97,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Dis-cussion (FGD).",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Educational Application of Mosque Architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural Significance of Mosque Ornaments",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] In addition, the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values.",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

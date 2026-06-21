@@ -1,0 +1,52 @@
+{
+  "session_id": "20260306_163800",
+  "started_at": "2026-03-06T16:38:00.206303",
+  "config": {
+    "model_a": "openrouter/deepseek/deepseek-chat",
+    "model_b": "openrouter/qwen/qwen3-235b-a22b",
+    "n_articles": 62,
+    "article_key": null,
+    "max_citations": 30,
+    "model_equivalence": {
+      "model_a": "deepseek/deepseek-chat",
+      "model_b": "qwen/qwen3-235b-a22b",
+      "tier_a": 2,
+      "tier_b": 1,
+      "equivalent": false,
+      "warning": "Model tier mismatch: deepseek/deepseek-chat (tier 2) vs qwen/qwen3-235b-a22b (tier 1). For publishable inter-coder reliability, use models of equivalent capability (same tier). Proceeding anyway."
+    }
+  },
+  "operations": [
+    {
+      "timestamp": "2026-03-06T16:38:00.207308",
+      "operation": "phase2e_start",
+      "details": {}
+    },
+    {
+      "timestamp": "2026-03-06T16:38:01.342954",
+      "operation": "phase2e_analyzers_initialized",
+      "details": {
+        "session_a": "20260306_163800",
+        "session_b": "20260306_163801"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T16:45:08.620810",
+      "operation": "phase2e_analysis_done",
+      "details": {
+        "session_a": "20260306_163800",
+        "session_b": "20260306_163801"
+      }
+    },
+    {
+      "timestamp": "2026-03-06T16:45:08.626801",
+      "operation": "phase2e_complete",
+      "details": {
+        "n_themes_a": 9,
+        "n_themes_b": 5,
+        "jaccard_names": 0.2353
+      }
+    }
+  ],
+  "completed_at": "2026-03-06T16:45:08.626801"
+}

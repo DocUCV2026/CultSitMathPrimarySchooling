@@ -1,0 +1,168 @@
+{
+  "session_id": "20260306_111928",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-03-06T11:25:56.167360",
+  "data": {
+    "frameworks": [
+      {
+        "approach": "Multicultural Mathematics Pedagogy Integration Framework",
+        "justification": "Based on the cultural context integration axis with 54% coverage, this framework consolidates multiple approaches linking mathematics to cultural relevance and social equity.",
+        "general_objective": "To investigate how Realistic Mathematics Education, Ethnomathematical Approaches, and Culturally Responsive Pedagogy integrate cultural contexts to improve mathematics learning",
+        "specific_objectives": [
+          {
+            "text": "Evaluate RME's contextualized problem-solving and its cultural contextual learning subthemes",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)"
+            ],
+            "n_studies_support": "12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Analyze Ethnomathematical Approaches' integration of cultural preservation and local wisdom",
+            "key_themes": [
+              "Ethnomathematical and Cultural Approaches"
+            ],
+            "n_studies_support": "14",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Compare how RME and Ethnomathematical Approaches complement each other in cultural integration",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)",
+              "Ethnomathematical and Cultural Approaches"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "Examine the application of Culturally Responsive Pedagogy in social justice and teacher training",
+            "key_themes": [
+              "Culturally Responsive Pedagogy"
+            ],
+            "n_studies_support": "7",
+            "analysis_type": "descriptive"
+          }
+        ],
+        "estimated_coverage": "40-60%",
+        "strengths": [
+          "Covers major themes of cultural relevance",
+          "Addresses social equity dimensions",
+          "High robustness from multiple high-study themes"
+        ],
+        "limitations": [
+          "Neglects technological integration",
+          "Limited focus on problem-solving dynamics"
+        ]
+      },
+      {
+        "approach": "Cognitive and Collaborative Interplay Framework",
+        "justification": "Grounded in the problem-solving and social dynamics axis (39% coverage), this framework explores synergies between metacognitive development and communal learning strategies.",
+        "general_objective": "To analyze how metacognitive skills, real-world contexts, and collaborative strategies interact to enhance mathematical problem-solving",
+        "specific_objectives": [
+          {
+            "text": "Investigate RME's role in fostering critical thinking through contextualized problems",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)"
+            ],
+            "n_studies_support": "12",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Evaluate Collaborative and Play-Based Strategies' impact on communal problem-solving",
+            "key_themes": [
+              "Collaborative and Play-Based Strategies"
+            ],
+            "n_studies_support": "6",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Analyze how Metacognitive and Problem-Solving Skills develop 21st-century competencies",
+            "key_themes": [
+              "Metacognitive and Problem-Solving Skills"
+            ],
+            "n_studies_support": "5",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Explore causal links between RME's contextual tasks and metacognitive development",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)",
+              "Metacognitive and Problem-Solving Skills"
+            ],
+            "n_studies_support": "4-6",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "30-50%",
+        "strengths": [
+          "Highlights synergy between individual and social learning",
+          "Focuses on high-impact problem-solving skills",
+          "Strong relational insights"
+        ],
+        "limitations": [
+          "Moderate coverage",
+          "Limited cultural contextualization"
+        ]
+      },
+      {
+        "approach": "Technology-Culture Pedagogical Tension Framework",
+        "justification": "Reflects the technology vs. traditional axis covering 37% of studies, contrasting digital modernization with cultural preservation approaches.",
+        "general_objective": "To compare how technological tools and indigenous cultural methods address mathematical relevance and engagement",
+        "specific_objectives": [
+          {
+            "text": "Assess Visual and Technological Tools' use of digital media and gamified interfaces",
+            "key_themes": [
+              "Visual and Technological Tools"
+            ],
+            "n_studies_support": "9",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Investigate Ethnomathematical Approaches' integration of cultural artifacts and counting systems",
+            "key_themes": [
+              "Ethnomathematical and Cultural Approaches"
+            ],
+            "n_studies_support": "14",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Compare the effectiveness of technological and traditional methods for cultural adaptation",
+            "key_themes": [
+              "Visual and Technological Tools",
+              "Ethnomathematical and Cultural Approaches"
+            ],
+            "n_studies_support": "3-5",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "Analyze relationships between digital engagement and collaborative play-based learning",
+            "key_themes": [
+              "Visual and Technological Tools",
+              "Collaborative and Play-Based Strategies"
+            ],
+            "n_studies_support": "6-8",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "30-50%",
+        "strengths": [
+          "Examines modernization vs. preservation tensions",
+          "Highlights multimodal learning patterns",
+          "Robust technological insights"
+        ],
+        "limitations": [
+          "Lower cultural relevance coverage",
+          "Minimal focus on equity aspects"
+        ]
+      }
+    ],
+    "recommendation": "Recommend the Multicultural Mathematics Pedagogy Integration Framework for its comprehensive coverage of major themes (54% of studies), strong robustness across three high-study count themes (RME, Ethnomathematical, Culturally Responsive), and direct alignment with analytical axis 1. This framework best reflects the data's emphasis on cultural contextualization while allowing comparative analysis of pedagogical mechanisms.",
+    "_theme_reference_check": {
+      "valid_references": 16,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

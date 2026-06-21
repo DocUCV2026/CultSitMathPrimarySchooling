@@ -1,0 +1,163 @@
+{
+  "model_a": "openrouter/deepseek/deepseek-chat",
+  "model_b": "openrouter/anthropic/claude-sonnet-4.6",
+  "triangulation_session_id": "20260306_175904",
+  "phase_2e": {
+    "model_a": "openrouter/deepseek/deepseek-chat",
+    "model_b": "openrouter/anthropic/claude-sonnet-4.6",
+    "model_equivalence": {
+      "model_a": "deepseek/deepseek-chat",
+      "model_b": "anthropic/claude-sonnet-4.6",
+      "tier_a": 2,
+      "tier_b": null,
+      "equivalent": false,
+      "warning": "Model(s) not in equivalence table: ['anthropic/claude-sonnet-4.6']. Cannot verify tier equivalence. Proceeding anyway — verify manually that models are comparable."
+    },
+    "session_a": "20260306_175905",
+    "session_b": "20260306_175906",
+    "taxonomy_a": [
+      {
+        "theme": "Realistic Mathematics Education (RME)",
+        "n_studies_approx": 7,
+        "robustness": "High",
+        "subthemes": [],
+        "definition": "An educational approach that contextualizes mathematical concepts within real-world scenarios to enhance student understanding and engagement."
+      },
+      {
+        "theme": "Ethnomathematics",
+        "n_studies_approx": 13,
+        "robustness": "High",
+        "subthemes": [
+          "Indigenous Knowledge Integration"
+        ],
+        "definition": "The integration of cultural practices and indigenous knowledge into mathematics education to make learning more relevant and engaging for students."
+      },
+      {
+        "theme": "Culturally Responsive Teaching",
+        "n_studies_approx": 11,
+        "robustness": "High",
+        "subthemes": [],
+        "definition": "Teaching practices that acknowledge and incorporate students' cultural backgrounds and experiences to enhance learning outcomes, particularly in mathematics and science."
+      },
+      {
+        "theme": "Problem-Based Learning",
+        "n_studies_approx": 3,
+        "robustness": "Medium",
+        "subthemes": [],
+        "definition": "An instructional approach where students learn by solving real-world problems, often involving critical thinking and collaboration."
+      },
+      {
+        "theme": "Teacher Professional Development",
+        "n_studies_approx": 3,
+        "robustness": "Medium",
+        "subthemes": [],
+        "definition": "Programs and initiatives aimed at enhancing teachers' skills and knowledge to improve classroom instruction and student outcomes."
+      },
+      {
+        "theme": "Mathematical Literacy",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "The ability to apply mathematical concepts and reasoning to solve problems in various contexts."
+      },
+      {
+        "theme": "Interdisciplinary Learning",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "An educational approach that combines multiple disciplines to provide a more holistic learning experience."
+      },
+      {
+        "theme": "Student Engagement",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "Strategies and practices designed to increase students' active participation and interest in learning."
+      },
+      {
+        "theme": "Critical Thinking",
+        "n_studies_approx": 2,
+        "robustness": "Low",
+        "subthemes": [],
+        "definition": "The ability to analyze, evaluate, and synthesize information to solve problems and make decisions."
+      }
+    ],
+    "taxonomy_b": [
+      {
+        "theme": "Contextually Grounded Mathematics Instruction",
+        "n_studies_approx": "15-18",
+        "robustness": "High",
+        "subthemes": [
+          "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+          "Contextual and Real-World Problem Contexts in Mathematics Tasks"
+        ],
+        "definition": "A broad instructional paradigm in which mathematical concepts are embedded in real-world, everyday, or culturally familiar contexts to make abstract ideas accessible and meaningful. This encompasses both the formal RME pedagogical framework—grounded in contextual problem design, local instructional theory, and bar/spatial models—and the broader practice of designing tasks using specific real-life scenarios (sports events, traditional foods, financial dilemmas, cultural games) as vehicles for mathematical learning. Studies in this theme design, implement, or evaluate learning materials and trajectories, examining effects on student outcomes including problem-solving, conceptual understanding, and motivation."
+      },
+      {
+        "theme": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "n_studies_approx": "10-12",
+        "robustness": "High",
+        "subthemes": [
+          "Ethnomathematics and Cultural Integration in Mathematics Learning",
+          "Culturally and Linguistically Responsive Teaching for Diverse Learners"
+        ],
+        "definition": "A thematic cluster addressing how indigenous, local, and cultural knowledge systems are embedded into formal mathematics instruction, and how teachers adapt instruction to meet the linguistic and cultural needs of diverse learners. One strand focuses on connecting mathematics to students' cultural backgrounds through artifacts, traditional practices, and local wisdom (e.g., Sundanese ethnomathematics, Ndebele art, Balinese counting systems) to enhance engagement, cultural identity, and mathematical understanding. A complementary strand examines how teachers scaffold learning for English Language Learners, bilingual students, and non-dominant cultural groups, honoring students' linguistic repertoires and cultural competencies while building mathematical proficiency."
+      },
+      {
+        "theme": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "n_studies_approx": "7-9",
+        "robustness": "High",
+        "subthemes": [
+          "Preservice Teacher Education and Beliefs Formation",
+          "In-service Professional Development and Pedagogical Knowledge"
+        ],
+        "definition": "A theme focused on how preservice and in-service teachers develop the knowledge, beliefs, and competencies needed to teach mathematics effectively across diverse contexts. Studies examine teacher education courses, professional development processes, teacher understanding of pedagogical frameworks (such as RME and ethnomathematics), formation of teaching identity, and community-based learning experiences. Outcomes of interest include shifts in teacher beliefs, growth in cultural and pedagogical competencies, and readiness to implement contextually and culturally responsive mathematics instruction."
+      },
+      {
+        "theme": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "n_studies_approx": "4-6",
+        "robustness": "Medium",
+        "subthemes": [
+          "Creative and Critical Thinking Through Instructional Models",
+          "Symbolic vs. Situational Mathematical Ability and Representation"
+        ],
+        "definition": "A theme examining the development of higher-order cognitive capacities in mathematics learners, including creative thinking, critical thinking, and the ability to move between symbolic and situational mathematical representations. One strand investigates how specific instructional models (e.g., Treffinger model combined with RME, ethnomathematics-based tasks) foster non-routine problem-solving, pattern identification, and intellectual growth. A second strand explores the developmental and communicational gap between students' abstract symbolic competence (e.g., fraction operations, number series) and their situational ability to construct or interpret real-life mathematical meanings, including cross-national differences in symbolic communication practices."
+      }
+    ],
+    "comparison": {
+      "n_themes_a": 9,
+      "n_themes_b": 4,
+      "jaccard_names": 0.2,
+      "jaccard_definitions": 0.16,
+      "subtopic_overlap": 0.0,
+      "greedy_matches": [
+        {
+          "theme_a": "Teacher Professional Development",
+          "theme_b": "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "similarity_name": 0.375,
+          "similarity_definition": 0.0896,
+          "similarity_combined": 0.2608
+        },
+        {
+          "theme_a": "Realistic Mathematics Education (RME)",
+          "theme_b": "Cultural and Ethnomathematical Integration in Mathematics Education",
+          "similarity_name": 0.2222,
+          "similarity_definition": 0.075,
+          "similarity_combined": 0.1633
+        },
+        {
+          "theme_a": "Critical Thinking",
+          "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+          "similarity_name": 0.1,
+          "similarity_definition": 0.0476,
+          "similarity_combined": 0.079
+        }
+      ],
+      "n_matched": 3
+    },
+    "grounding": {
+      "model_a": 0.99,
+      "model_b": 0.9
+    }
+  }
+}

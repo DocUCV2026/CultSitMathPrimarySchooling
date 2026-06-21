@@ -1,0 +1,204 @@
+{
+  "session_id": "20260306_111928",
+  "phase": "1",
+  "batch": 3,
+  "timestamp": "2026-03-06T11:22:05.638179",
+  "data": {
+    "themes": [
+      {
+        "name": "Philosophical values in Javanese mosque architecture and ornaments",
+        "definition": "The abstract identifies spiritual and ethical principles embodied in architectural elements, focusing on relationships between humans and divine entities, interpersonal values, and moral conduct.",
+        "evidence": [
+          "[Zuliana2023] the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Spiritual awareness",
+          "Ethical education",
+          "Cultural symbolism"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Geometrical patterns in Javanese traditional mosque architecture",
+        "definition": "Presence of identifiable geometric forms (cuboid, cylinder, symmetrical patterns, rotational transformations) in architectural design and their utility as educational resources.",
+        "evidence": [
+          "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation)",
+          "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural mathematics",
+          "Geometry education"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Cultural context as a pedagogical approach for mathematical learning",
+        "definition": "Utilization of local cultural artifacts and practices as foundational frameworks for introducing and enhancing geometry education.",
+        "evidence": [
+          "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning",
+          "[Zuliana2023] the geometrical patterns... used as the source of learning and starting point to the mathematical learning process"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematics",
+          "Contextual education"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Indigenous cultural interest and character education",
+        "definition": "Integration of cultural heritage into educational settings to cultivate appreciation of indigenous traditions and moral values.",
+        "evidence": [
+          "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+          "[Zuliana2023] fostered interest in the indigenous culture and good character values"
+        ],
+        "articles": [
+          "Zuliana2023"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural preservation",
+          "Moral development"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Abstract focuses on the convergence of cultural heritage, geometry, and ethics in primary education. Quality issues (missing objective, conclusion) limit interpretive depth. Single article analyzed, limiting cross-case thematic validation.",
+    "grounding_notes": "All themes explicitly supported by verbatim quotes from Zuliana2023. No fabricated evidence. Frequency assessment constrained by analyzing only one article in the batch.",
+    "_hallucination_control": {
+      "total_themes": 4,
+      "avg_grounding_score": 1.0,
+      "total_hallucination_flags": 0,
+      "verification_details": [
+        {
+          "theme_name": "Philosophical values in Javanese mosque architecture and ornaments",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+              "score": 0.96,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Geometrical patterns in Javanese traditional mosque architecture",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation)",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Cultural context as a pedagogical approach for mathematical learning",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] the geometrical patterns... used as the source of learning and starting point to the mathematical learning process",
+              "score": 0.78,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Indigenous cultural interest and character education",
+          "evidence_verified": [
+            {
+              "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Zuliana2023] fostered interest in the indigenous culture and good character values",
+              "score": 0.82,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Zuliana2023"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

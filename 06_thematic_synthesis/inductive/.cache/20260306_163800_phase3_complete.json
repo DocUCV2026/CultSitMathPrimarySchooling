@@ -1,0 +1,138 @@
+{
+  "session_id": "20260306_163800",
+  "phase": "3",
+  "batch": null,
+  "timestamp": "2026-03-06T16:40:38.384952",
+  "data": {
+    "frameworks": [
+      {
+        "approach": "Cultural and Contextual Relevance Framework",
+        "justification": "This framework organizes findings around the central themes of cultural relevance and real-world contextualization, which are robustly supported by the data.",
+        "general_objective": "To explore how cultural relevance and real-world contextualization enhance mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Investigate the impact of Ethnomathematics and Culturally Responsive Teaching on student engagement.",
+            "key_themes": [
+              "Ethnomathematics",
+              "Culturally Responsive Teaching"
+            ],
+            "n_studies_support": "Approximately 23",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "Examine the effectiveness of Realistic Mathematics Education (RME) and Problem-Based Learning in improving mathematical literacy.",
+            "key_themes": [
+              "Realistic Mathematics Education (RME)",
+              "Problem-Based Learning"
+            ],
+            "n_studies_support": "Approximately 13",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "Assess the role of Indigenous Knowledge Integration within Ethnomathematics.",
+            "key_themes": [
+              "Ethnomathematics"
+            ],
+            "n_studies_support": "Approximately 12",
+            "analysis_type": "descriptive"
+          }
+        ],
+        "estimated_coverage": "Approximately 60% of studies",
+        "strengths": [
+          "Focuses on robust themes",
+          "Allows for comparative and relational analysis"
+        ],
+        "limitations": [
+          "Limited coverage of themes with lower robustness"
+        ]
+      },
+      {
+        "approach": "Pedagogical Strategies Framework",
+        "justification": "This framework organizes findings around pedagogical strategies that are supported by the data, focusing on teaching methods and professional development.",
+        "general_objective": "To evaluate the effectiveness of various pedagogical strategies in mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Analyze the role of Teacher Professional Development in enhancing classroom instruction.",
+            "key_themes": [
+              "Teacher Professional Development"
+            ],
+            "n_studies_support": "Approximately 4",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Explore the impact of Problem-Based Learning on student problem-solving skills.",
+            "key_themes": [
+              "Problem-Based Learning"
+            ],
+            "n_studies_support": "Approximately 5",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "Investigate the use of Technology in Mathematics Education to enhance learning outcomes.",
+            "key_themes": [
+              "Technology in Mathematics Education"
+            ],
+            "n_studies_support": "Approximately 2",
+            "analysis_type": "descriptive"
+          }
+        ],
+        "estimated_coverage": "Approximately 18% of studies",
+        "strengths": [
+          "Focuses on specific pedagogical strategies",
+          "Provides clear investigative dimensions"
+        ],
+        "limitations": [
+          "Limited coverage of themes",
+          "Lower robustness of some themes"
+        ]
+      },
+      {
+        "approach": "Cognitive and Collaborative Learning Framework",
+        "justification": "This framework organizes findings around cognitive and collaborative learning themes, focusing on how students engage with mathematical concepts.",
+        "general_objective": "To understand how cognitive and collaborative learning approaches impact mathematics education.",
+        "specific_objectives": [
+          {
+            "text": "Examine the role of Creative Thinking in Mathematics in fostering innovative problem-solving.",
+            "key_themes": [
+              "Creative Thinking in Mathematics"
+            ],
+            "n_studies_support": "Approximately 2",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "Assess the effectiveness of Communal Learning Contexts in enhancing collaborative learning.",
+            "key_themes": [
+              "Communal Learning Contexts"
+            ],
+            "n_studies_support": "Approximately 2",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "Investigate the impact of Mathematical Literacy on students' ability to apply mathematical concepts.",
+            "key_themes": [
+              "Mathematical Literacy"
+            ],
+            "n_studies_support": "Approximately 2",
+            "analysis_type": "descriptive"
+          }
+        ],
+        "estimated_coverage": "Approximately 10% of studies",
+        "strengths": [
+          "Focuses on cognitive and collaborative aspects",
+          "Provides clear investigative dimensions"
+        ],
+        "limitations": [
+          "Limited coverage of themes",
+          "Lower robustness of themes"
+        ]
+      }
+    ],
+    "recommendation": "The Cultural and Contextual Relevance Framework is recommended due to its robust coverage of major themes, allowing for comprehensive comparative and relational analysis, and its focus on culturally relevant and real-world contextualized approaches which are well-supported by the data.",
+    "_theme_reference_check": {
+      "valid_references": 11,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  }
+}

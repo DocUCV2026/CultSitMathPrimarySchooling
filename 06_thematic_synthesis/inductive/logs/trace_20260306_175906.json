@@ -1,0 +1,79 @@
+{
+  "session_id": "20260306_175906",
+  "started_at": "2026-03-06T17:59:06.305866",
+  "config": {
+    "total_articles": 62,
+    "valid_articles": 61,
+    "min_abstract_length": 50,
+    "batch_size": 30,
+    "provider": "OpenRouter",
+    "model_extraction": "anthropic/claude-sonnet-4.6",
+    "model_reasoning": "anthropic/claude-sonnet-4.6",
+    "use_cache": true
+  },
+  "operations": [
+    {
+      "timestamp": "2026-03-06T18:03:45.533732",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 1,
+        "n_articles": 30,
+        "n_themes": 0,
+        "grounding_score": 0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:04:59.707783",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 2,
+        "n_articles": 30,
+        "n_themes": 10,
+        "grounding_score": 0.79,
+        "hallucination_flags": 9
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:05:21.852897",
+      "operation": "phase1_batch",
+      "details": {
+        "batch": 3,
+        "n_articles": 1,
+        "n_themes": 6,
+        "grounding_score": 1.0,
+        "hallucination_flags": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:05:42.428639",
+      "operation": "phase1_complete",
+      "details": {
+        "n_batches": 3,
+        "n_themes_final": 4,
+        "avg_grounding_score": 0.9,
+        "total_hallucination_flags": 9
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:06:23.568032",
+      "operation": "phase2_complete",
+      "details": {
+        "n_relationships": 6,
+        "n_axes": 4,
+        "grounded": true,
+        "invalid_refs": 0
+      }
+    },
+    {
+      "timestamp": "2026-03-06T18:07:08.709106",
+      "operation": "phase3_complete",
+      "details": {
+        "n_frameworks": 3,
+        "grounded": true,
+        "invalid_refs": 0
+      }
+    }
+  ],
+  "completed_at": "2026-03-06T18:07:08.719607"
+}

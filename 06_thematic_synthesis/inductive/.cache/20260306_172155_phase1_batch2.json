@@ -1,0 +1,308 @@
+{
+  "session_id": "20260306_172155",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T17:24:31.441562",
+  "data": {
+    "themes": [
+      {
+        "name": "Ethnomathematics and Cultural Integration",
+        "definition": "Integration of cultural artifacts, traditional practices, or local knowledge systems into mathematics instruction to enhance relevance and preserve heritage",
+        "evidence": [
+          "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+          "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom",
+          "[Payadnya2025] Exploring the Balinese traditional counting system [...] as a culturally embedded tool to enhance numeracy skills"
+        ],
+        "articles": [
+          "Motseki2026",
+          "Nugraha2020",
+          "Owusu2023",
+          "Payadnya2025",
+          "Permatasari2025",
+          "Supriadi2024",
+          "Syahrial2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural games",
+          "Local counting systems",
+          "Traditional artifacts"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education (RME)",
+        "definition": "Pedagogical approach connecting mathematical concepts to real-world contexts and problem-solving scenarios",
+        "evidence": [
+          "[Nugraheni2021] By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students",
+          "[Yilmaz2021] Learning environment based on Realistic Mathematics Education [...] students construct the concept"
+        ],
+        "articles": [
+          "Ndiung2021",
+          "Nugraheni2021",
+          "Permatasari2025",
+          "Putri2018",
+          "Syafriafdi2019",
+          "Yilmaz2021",
+          "Zubainur2020"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Contextual problems",
+          "Proportional reasoning",
+          "Spatial representations"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Teacher Preparedness and Competence",
+        "definition": "Preservice or in-service teachers' understanding of pedagogical strategies and cultural responsiveness in mathematics instruction",
+        "evidence": [
+          "[Min2023] Pre-service teachers' lively voices that unpack their beliefs on the characteristics of culturally and linguistically responsive math teaching",
+          "[Wilson2017] Preservice teachers used the resource to identify important learning and teaching practices"
+        ],
+        "articles": [
+          "Min2023",
+          "Wilson2017",
+          "Zubainur2020",
+          "Zhou2025"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Cultural competencies",
+          "Curriculum design",
+          "Professional development"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Technology-Enhanced Learning Environments",
+        "definition": "Integration of digital tools and game-based platforms to facilitate mathematical modeling and conceptual understanding",
+        "evidence": [
+          "[Ng2025] Demonstrates how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance",
+          "[Supriadi2024] Design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts"
+        ],
+        "articles": [
+          "Ng2025",
+          "Supriadi2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Digital collaboration",
+          "STEAM projects",
+          "Mobile learning"
+        ],
+        "_verification": {
+          "grounding_score": 1.0,
+          "n_hallucination_flags": 0,
+          "verified": true
+        }
+      },
+      {
+        "name": "Contextual Teaching and Learning (CTL)",
+        "definition": "Instructional approach linking mathematical concepts to students' immediate environments or real-life situations",
+        "evidence": [
+          "[Selvianiresa2017] Contextual Teaching and Learning (CTL) approach [...] connecting mathematics with real life",
+          "[Syamsuddin2025] Contextual Teaching and Learning (CTL) has emerged as a promising approach to strengthen students’ understanding"
+        ],
+        "articles": [
+          "Selvianiresa2017",
+          "Syamsuddin2025",
+          "Putri2018",
+          "Salami2017"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Real-world problems",
+          "Cultural relevance",
+          "Numeracy literacy"
+        ],
+        "_verification": {
+          "grounding_score": 0.65,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      }
+    ],
+    "meta_observations": "Strong regional focus on Indonesia (15/30 articles) with repeated emphasis on ethnomathematics. Multiple studies reference RME but operationalize it differently (cultural integration vs. real-world contexts). Teacher competence emerges as cross-cutting concern across pedagogical approaches.",
+    "grounding_notes": "No direct quotes found for Zhou2025's community-based learning theme. Technology theme limited to 2 articles but uses explicit verbatim evidence. Some abstracts (e.g., Sawatzki2017) discuss problem-solving but lack explicit terminology for standalone theme.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.77,
+      "total_hallucination_flags": 4,
+      "verification_details": [
+        {
+          "theme_name": "Ethnomathematics and Cultural Integration",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraha2020] Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students’ cultural backgrounds and worldviews",
+              "score": 0.65,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Payadnya2025] Exploring the Balinese traditional counting system [...] as a culturally embedded tool to enhance numeracy skills",
+              "score": 0.56,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Motseki2026",
+            "Nugraha2020",
+            "Owusu2023",
+            "Payadnya2025",
+            "Permatasari2025",
+            "Supriadi2024",
+            "Syahrial2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] Integrating ethnomathematics in clas...'",
+            "Quote not found in source texts (score=0.56): '[Payadnya2025] Exploring the Balinese traditional ...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education (RME)",
+          "evidence_verified": [
+            {
+              "quote": "[Nugraheni2021] By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Yilmaz2021] Learning environment based on Realistic Mathematics Education [...] students construct the concept",
+              "score": 0.58,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Ndiung2021",
+            "Nugraheni2021",
+            "Permatasari2025",
+            "Putri2018",
+            "Syafriafdi2019",
+            "Yilmaz2021",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.58): '[Yilmaz2021] Learning environment based on Realist...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Teacher Preparedness and Competence",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] Pre-service teachers' lively voices that unpack their beliefs on the characteristics of culturally and linguistically responsive math teaching",
+              "score": 0.9,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Wilson2017] Preservice teachers used the resource to identify important learning and teaching practices",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Min2023",
+            "Wilson2017",
+            "Zubainur2020",
+            "Zhou2025"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Technology-Enhanced Learning Environments",
+          "evidence_verified": [
+            {
+              "quote": "[Ng2025] Demonstrates how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance",
+              "score": 0.88,
+              "confidence": "verified_approximate"
+            },
+            {
+              "quote": "[Supriadi2024] Design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [],
+          "articles_verified": [
+            "Ng2025",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 1.0,
+          "hallucination_flags": [],
+          "quote_grounding": 1.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Contextual Teaching and Learning (CTL)",
+          "evidence_verified": [
+            {
+              "quote": "[Syamsuddin2025] Contextual Teaching and Learning (CTL) has emerged as a promising approach to strengthen students’ understanding",
+              "score": 0.81,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Selvianiresa2017] Contextual Teaching and Learning (CTL) approach [...] connecting mathematics with real life",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Selvianiresa2017",
+            "Syamsuddin2025",
+            "Putri2018",
+            "Salami2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.65,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Selvianiresa2017] Contextual Teaching and Learnin...'"
+          ],
+          "quote_grounding": 0.5,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}

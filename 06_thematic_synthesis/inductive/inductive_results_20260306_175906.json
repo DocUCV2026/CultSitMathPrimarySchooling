@@ -1,0 +1,1478 @@
+{
+  "session_id": "20260306_175906",
+  "config": {
+    "total_articles": 62,
+    "valid_articles": 61,
+    "min_abstract_length": 50,
+    "batch_size": 30,
+    "provider": "OpenRouter",
+    "model_extraction": "anthropic/claude-sonnet-4.6",
+    "model_reasoning": "anthropic/claude-sonnet-4.6",
+    "use_cache": true
+  },
+  "phase1_thematic_mapping": {
+    "n_batches": 3,
+    "n_articles": 61,
+    "batch_results": [
+      {
+        "raw_response": "```json\n{\n  \"themes\": [\n    {\n      \"name\": \"Realistic Mathematics Education (RME) as Contextual Pedagogy\",\n      \"definition\": \"A recurring pedagogical approach in which real-world or locally meaningful contexts are used as starting points for teaching abstract mathematical concepts. Studies employing RME emphasize connecting formal mathematics to students' lived experiences and tangible situations, often through designed learning trajectories or instructional sequences.\",\n      \"evidence\": [\n        \"[Adha2024] 'The Indonesian Realistic Mathematics Education (IRME) approach, when contextualized within the Bukit Sulap tourism area, offers a promising solution to this challenge.'\",\n        \"[Irdawati2019] 'The research showed that there is a significant difference in students' mathematics cognition after learning with the Realistic Mathematics approach.'\",\n        \"[Cahyo2023] 'This qualitative descriptive research tries to describe the mathematical literacy ability that is analyzed based on the results of the students' work on some HOTS questions after the application of Realistic Mathematics Education (RME).'\"\n      ],\n      \"articles\": [\"Adha2024\", \"Altiner2024\", \"Arwadi2018\", \"Cahyo2023\", \"Chasanah2020\", \"Irdawati2019\"],\n      \"frequency\": \"High\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"Hypothetical Learning Trajectory (HLT)\", \"contextual problem-solving\", \"mathematization\", \"IRME\", \"real-world scenarios\"]\n    },\n    {\n      \"name\": \"Ethnomathematics and Indigenous Cultural Integration in Mathematics Teaching\",\n      \"definition\": \"A cluster of studies that embed local cultural practices, indigenous knowledge systems, traditional artifacts, or community traditions into formal mathematics instruction. These studies argue that culturally grounded mathematics materials make learning more relevant, preserve cultural heritage, and improve student engagement and understanding.\",\n      \"evidence\": [\n        \"[Labuem2025] 'This research aimed to present a unique approach by integrating the Tordauk jerpara tel tradition of the Aru community into formal mathematics learning, describing the relationship between local cultural practices and mathematics concepts.'\",\n        \"[Lestari2025] 'We analyzed the connection between the geometric patterns in the Papua Crown and the geometric concept that the teacher can potentially utilize in their practice.'\",\n        \"[Mei2025] 'Integrating ethnomathematics into the problem-based model makes it more practical and capable of supporting the design of innovative learning processes for higher-order creative thinking skills.'\"\n      ],\n      \"articles\": [\"Basri2025\", \"Hortelano2024\", \"Labuem2025\", \"Lestari2025\", \"Mei2025\", \"Gyamerah2025\", \"Furner2021\"],\n      \"frequency\": \"High\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"local wisdom\", \"cultural artifacts\", \"indigenous knowledge\", \"culturally inclusive mathematics\", \"ethnomathematical teaching resources\"]\n    },\n    {\n      \"name\": \"Culturally Responsive Mathematics Pedagogy for Marginalized or Minority Students\",\n      \"definition\": \"A set of studies focused on designing or evaluating pedagogical approaches that affirm the cultural identities, community knowledge, and lived experiences of students from marginalized, minority, or low-SES backgrounds. These studies address equity, identity, and the use of students' cultural capital as a resource in mathematics learning.\",\n      \"evidence\": [\n        \"[Anderson2017] 'The major outcome of the research is a revised theoretical framework to inform the design and implementation of culturally relevant mathematics pedagogy for F-2 Indigenous and low-SES students.'\",\n        \"[Cunningham2021] 'the author argues that Black parents' experiential knowledge of race and racism in mathematical spaces positions them to teach their children about the everyday importance and usefulness of mathematics.'\",\n        \"[Suh2024] 'CRMM leverages students' cultural knowledge, identities, and experiences to critically examine and address social justice issues, such as racial representation in classroom libraries.'\"\n      ],\n      \"articles\": [\"Anderson2017\", \"Coleman2017\", \"Cunningham2021\", \"Diaz2017\", \"I2020\", \"Suh2024\", \"Turner2023\", \"Chaves2023\"],\n      \"frequency\": \"High\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"funds of knowledge\", \"cultural capital\", \"racial justice\", \"equity-focused mathematics\", \"asset-based views\", \"anti-colonial pedagogy\"]\n    },\n    {\n      \"name\": \"Mathematical Modeling and Problem-Solving in Real-World Contexts\",\n      \"definition\": \"Studies in this theme investigate how students engage with mathematical modeling, problem-solving, or higher-order thinking tasks situated in real or authentic contexts. The focus is on students' processes of translating real-world situations into mathematical representations and back, often using open-ended or HOTS-type problems.\",\n      \"evidence\": [\n        \"[Bunlang2024] 'The results revealed that the students' mathematical ideas were developed from the real world to the mathematical world through a flow of lessons based on the four phases of the Open Approach (OA).'\",\n        \"[Turner2023] 'There is growing recognition that mathematical modeling can be a lever for equity in elementary mathematics classrooms.'\",\n        \"[Cahyo2023] 'The ability of 42 fifth-grade elementary school students through RME in solving HOTS questions is in the medium category.'\"\n      ],\n      \"articles\": [\"Bunlang2024\", \"Cahyo2023\", \"Suh2024\", \"Turner2023\", \"Lazic2025\", \"Altiner2024\"],\n      \"frequency\": \"High\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"mathematization\", \"open-ended problems\", \"HOTS questions\", \"mathematical literacy\", \"logical-combinatorial thinking\", \"problem-based learning\"]\n    },\n    {\n      \"name\": \"Design and Development of Culturally or Contextually Grounded Teaching Materials\",\n      \"definition\": \"A group of studies that describe the systematic design, development, and validation of instructional materials or learning trajectories that integrate cultural, local, or real-world contexts. These studies typically follow structured design research or development methodologies and evaluate the appropriateness and effectiveness of the resulting materials.\",\n      \"evidence\": [\n        \"[Basri2025] 'This study aims to develop Madurese ethnomathematics-based teaching materials for the topic of flat geometry.'\",\n        \"[Hortelano2024] 'this study aims to recontextualize the Kalinga tribe's \\\"batek\\\" and \\\"laga\\\" into an Ethnomathematical Teaching Resource (ETR) through the Second Generation of Didactical Engineering (SGDE).'\",\n        \"[Adha2024] 'This study aims to design a learning trajectory for teaching the surface area of polyhedron using IRME in the context of Bukit Sulap tourism.'\"\n      ],\n      \"articles\": [\"Adha2024\", \"Arwadi2018\", \"Basri2025\", \"Hortelano2024\", \"Labuem2025\", \"Mei2025\"],\n      \"frequency\": \"High\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"learning trajectory\", \"hypothetical learning trajectory\", \"design research\", \"didactical engineering\", \"instructional materials development\", \"expert validation\"]\n    },\n    {\n      \"name\": \"Indigenous Games and Cultural Practices as Mathematics Learning Tools\",\n      \"definition\": \"Studies that specifically explore the use of indigenous games, traditional practices, or community-based activities as pedagogical tools for teaching numeracy and mathematics in early or primary education. These studies highlight the social, cognitive, and cultural developmental benefits of such approaches.\",\n      \"evidence\": [\n        \"[Hadebe-Ndlovu2025] 'The findings revealed that indulging in indigenous games like \\\"Amagende\\\" as a teaching strategy encourages literacy, numeracy, and personal development in early learning.'\",\n        \"[Hadebe-Ndlovu2025] 'It was recommended that teachers should consider indigenous games as tools to enhance mathematics performance in Grade 1 classrooms.'\",\n        \"[Gyamerah2025] 'Through the co-creation sessions, teachers developed exemplar lesson plans that meaningfully embed their distinct indigenous knowledges in core scientific and mathematical topics.'\"\n      ],\n      \"articles\": [\"Hadebe-Ndlovu2025\", \"Gyamerah2025\", \"Hebe2025\"],\n      \"frequency\": \"Medium\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"gamification\", \"play-based pedagogy\", \"indigenous epistemologies\", \"social and cognitive development\", \"numeracy skills\"]\n    },\n    {\n      \"name\": \"Teacher Professional Development and Beliefs for Culturally Responsive Mathematics Teaching\",\n      \"definition\": \"Studies examining how teacher preparation, professional development programs, or shifts in teacher beliefs support the implementation of culturally responsive or context-rich mathematics instruction. These studies often focus on changing deficit views, building pedagogical knowledge, and supporting teachers in integrating cultural or real-world contexts.\",\n      \"evidence\": [\n        \"[I2020] 'The results showed both preservice and inservice teachers began to shift their beliefs from deficit to asset-based views.'\",\n        \"[Turner2023] 'This study focuses on the impact of a professional development program focused on culturally responsive mathematical modeling on 8 kindergarten through 2nd grade teachers' practices in modeling lessons.'\",\n        \"[Gyamerah2025] 'significant barriers hinder the integration of these knowledges into formal education. These include a colonially rooted curriculum that marginalizes Indigenous Ghanaian knowledges, limited pedagogical training, and societal misconceptions that frame Indigenous knowledge as unscientific.'\"\n      ],\n      \"articles\": [\"Anderson2017\", \"I2020\", \"Turner2023\", \"Gyamerah2025\", \"Hortelano2024\", \"Chaves2023\"],\n      \"frequency\": \"Medium\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"teacher beliefs\", \"culturally responsive teaching\", \"professional development\", \"pedagogical training\", \"preservice teachers\", \"inservice teachers\"]\n    },\n    {\n      \"name\": \"Connecting Mathematics to Real-Life Contexts through Textbooks and Curriculum Materials\",\n      \"definition\": \"Studies that analyze or critique the extent to which existing curriculum materials, textbooks, or classroom activities connect mathematics to real-life situations. These studies often use document analysis or classification frameworks to evaluate the nature and quality of real-world connections in formal educational resources.\",\n      \"evidence\": [\n        \"[Bekiroglu2024] 'the relationship of the activities in the Greek Primary School 3rd-grade textbook with real life was analyzed based on Gainsburg's (2008) classification.'\",\n        \"[Bekiroglu2024] 'As a result of analyzing a total of 147 activities, it was determined that the activities were collected in the type of classical word problems and partially included activity types associated with real life.'\",\n        \"[Canbulut2022] 'This is also in line with the latest math education trend to engage students with math problems in a real-world context.'\"\n      ],\n      \"articles\": [\"Bekiroglu2024\", \"Canbulut2022\", \"Cherif2017\"],\n      \"frequency\": \"Medium\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"word problems\", \"real-world connections\", \"curriculum analysis\", \"document analysis\", \"contextualized mathematics\"]\n    },\n    {\n      \"name\": \"Student Mathematical Identity, Engagement, and Cognitive Development\",\n      \"definition\": \"Studies that focus on how students develop mathematical identities, cognitive skills, or engagement through culturally affirming, community-based, or innovative pedagogical approaches. These studies examine the affective and cognitive dimensions of mathematics learning, including identity formation, critical consciousness, and higher-order thinking.\",\n      \"evidence\": [\n        \"[Cunningham2021] 'the author's findings suggest the parents supported their children's mathematics identities using four approaches: (1) pragmatic (emphasizing financial literacy and basic life skills), (2) aspirational (promoting math-intensive careers), (3) affirmational (sharing words of encouragement), and (4) race-conscious'\",\n        \"[Suh2024] 'Key findings indicate that CRMM tasks can cultivate critical awareness and empathy among students, enabling them to take action to address inequities.'\",\n        \"[Hebe2025] 'The findings of this study indicate the following as efficacy-enablers in maths clubs: play-based pedagogy, code-switching, the use of real-life scenarios in pedagogy, learner independence in problem-solving, participant collaboration and small classroom sizes.'\"\n      ],\n      \"articles\": [\"Cunningham2021\", \"Suh2024\", \"Hebe2025\", \"Coleman2017\", \"Basri2025\", \"Mei2025\"],\n      \"frequency\": \"Medium\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"mathematical identity\", \"critical consciousness\", \"creative thinking\", \"critical thinking\", \"learner independence\", \"engagement\"]\n    },\n    {\n      \"name\": \"Interdisciplinary and Cross-Subject Integration of Mathematics with Culture, Arts, and Language\",\n      \"definition\": \"Studies that describe or evaluate approaches that integrate mathematics with other disciplines such as visual arts, literacy, language, science, or cultural studies. These approaches use cross-curricular connections to make mathematics more meaningful and accessible, often drawing on students' cultural or linguistic backgrounds.\",\n      \"evidence\": [\n        \"[Furner2021] 'the authors designed and implemented a curriculum that supported students who need multi-leveled and authentic instruction promoting collaboration and social interaction... connected to mathematics concepts.'\",\n        \"[Gxekwa2017] 'this article aims to highlight how some elements of isiXhosa children's poetry can be used to help pre-service teachers to teach and integrate mathematics and life skills with literacy in Foundation Phase (FP).'\",\n        \"[Cherif2017] 'This interdisciplinary activity uses the Developmental Awareness Approach of Teaching and Learning (DAATL) to help students discover principles, acquire knowledge, and learn mathematical concepts including surface area, volume, dimensions, regular and irregular plane figures'\"]\",\n      \"articles\": [\"Furner2021\", \"Gxekwa2017\", \"Cherif2017\", \"Diaz2017\"],\n      \"frequency\": \"Medium\",\n      \"confidence\": \"high\",\n      \"related_concepts\": [\"interdisciplinary learning\", \"integrative teaching\", \"visual arts\", \"literacy integration\", \"cross-curricular connections\", \"STEM\"]\n    }\n  ],\n  \"meta_observations\": \"The batch shows a strong concentration of studies from Indonesian and African contexts, with a notable cluster around ethnomathematics and RME-based approaches. Many abstracts have quality notes indicating missing elements (results, conclusions, quantitative data), which limits the depth of evidence that can be extracted for some themes. The theme of culturally responsive mathematics pedagogy spans both Western (US, Australia) and non-Western contexts but uses different terminology: 'funds of knowledge' and 'cultural capital' appear in Western studies, while 'local wisdom,' 'ethnomathematics,' and 'indigenous knowledge' dominate non-Western studies. The [Padilla-Escorcia2025] abstract is essentially a title only and could not be meaningfully coded. Several studies blend multiple themes simultaneously (e.g., RME + ethnomathematics + design research), making clean theme separation challenging.\",\n  \"grounding_notes\": \"One evidence quote for the 'Interdisciplinary' theme contains a formatting artifact (extra closing bracket and quote mark) due to the original abstract text. The [Padilla-Escorcia2025] key was retained in the closed set but assigned to no theme due to insufficient abstract content. All article keys used are strictly from the provided closed set. Some themes have lower article counts due to the quality limitations noted in the abstracts. The [Lazic2025] article was assigned to the problem-solving theme based on its explicit focus on 'logical-combinatorial thinking' and 'contextual examples,' though it does not explicitly use RME terminology.\"\n}\n```"
+      },
+      {
+        "themes": [
+          {
+            "name": "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+            "definition": "A recurring instructional approach in which mathematical concepts are grounded in real-world or contextual problems to promote student understanding. Multiple studies explicitly design, implement, or evaluate learning materials and environments based on RME principles, examining their effects on student outcomes such as problem-solving, conceptual understanding, and motivation.",
+            "evidence": [
+              "[Nugraheni2021] 'By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students.'",
+              "[Putrawangsa2021] 'The design of the interventions employed the spatial representation of percentage in the form of a bar model and was designed based on the pedagogical concepts of Realistic Mathematics Education (RME).'",
+              "[Zubainur2020] 'The application of Realistic mathematics education (RME) in schools has not satisfied. The efforts of educators to help teachers implement RME are an ongoing process, including by providing examples of learning process through the video lessons.'"
+            ],
+            "articles": [
+              "Nugraheni2021",
+              "Putrawangsa2021",
+              "Syafriafdi2019",
+              "Ndiung2021",
+              "Yilmaz2021",
+              "Permatasari2025",
+              "Putri2018",
+              "Zubainur2020"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "contextual learning",
+              "problem-solving",
+              "learning materials development",
+              "local instructional theory",
+              "bar model",
+              "spatial representation"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Ethnomathematics and Cultural Integration in Mathematics Learning",
+            "definition": "A thematic cluster in which researchers explore how indigenous, local, or cultural knowledge systems, artifacts, and practices can be embedded into formal mathematics instruction. Studies in this theme argue that connecting mathematics to students' cultural backgrounds enhances engagement, understanding, and cultural identity while also addressing resource limitations.",
+            "evidence": [
+              "[Motseki2026] 'Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews.'",
+              "[Nugraha2020] 'Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life, was chosen as a deep solution to increase the mathematical understanding ability.'",
+              "[Payadnya2025] 'This study expands the scope of ethnomathematics research by shifting focus from geometry to arithmetic, providing an innovative approach to early numeracy education. It underscores the importance of integrating local knowledge systems into curricula to enhance mathematical learning while maintaining cultural heritage.'"
+            ],
+            "articles": [
+              "Motseki2026",
+              "Nugraha2020",
+              "Payadnya2025",
+              "Supriadi2024",
+              "Syahrial2020",
+              "Owusu2023",
+              "Permatasari2025"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "local wisdom",
+              "cultural artifacts",
+              "indigenous knowledge",
+              "cultural identity",
+              "Sundanese ethnomathematics",
+              "Ndebele art",
+              "Balinese counting system",
+              "cultural games"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Culturally and Linguistically Responsive Teaching for Diverse Learners",
+            "definition": "A theme addressing how teachers adapt mathematics instruction to meet the linguistic, cultural, and social needs of diverse student populations, including English Language Learners, bilingual students, and learners from non-dominant cultural backgrounds. Studies examine teacher beliefs, preparation, and practices that scaffold learning while honoring students' cultural and linguistic identities.",
+            "evidence": [
+              "[Min2023] 'This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.'",
+              "[Yeh2017] 'Findings revealed that the teachers were oriented toward differing views of learning that shaped how they organized students' learning of language and mathematics during classroom instruction.'",
+              "[Wilson2017] 'The authors found evidence that the preservice teachers used the resource to identify important learning and teaching practices, and as a source of language and examples.'"
+            ],
+            "articles": [
+              "Min2023",
+              "Yeh2017",
+              "Wilson2017",
+              "Thinwiangthong2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "English Language Learners",
+              "bilingual teachers",
+              "scaffolding strategies",
+              "cultural competencies",
+              "Maori learners",
+              "linguistic repertoires",
+              "teacher preparation"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Preservice and In-service Teacher Preparation and Professional Development",
+            "definition": "A theme focused on how teachers—both preservice and in-service—develop the knowledge, beliefs, and competencies needed to teach mathematics effectively. Studies examine teacher education courses, professional development processes, teacher understanding of pedagogical frameworks, and the formation of teaching identity and practice.",
+            "evidence": [
+              "[Min2023] 'Suggestions for teacher educators, education scholars, and practitioners are provided to advance the discourse of how to better prepare teachers to teach mathematics and science to ELLs.'",
+              "[Supriadi2024] 'This mixed-method study used design didactical and Rasch Model analysis that involved 78 pre-service elementary school teacher education students from various educational and ethnic backgrounds.'",
+              "[Zhou2025] 'This study investigates the impact of a Family Math Night event on preservice teachers' (PSTs) perceptions of mathematics within a mathematics methodology course at a Hispanic-serving university on the West Coast.'"
+            ],
+            "articles": [
+              "Min2023",
+              "Supriadi2024",
+              "Zhou2025",
+              "Wilson2017",
+              "Yeh2017",
+              "Syahrial2020",
+              "Zubainur2020"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "teacher beliefs",
+              "pedagogical knowledge",
+              "ethnoconstructivism",
+              "teacher education courses",
+              "community-based learning",
+              "professional development",
+              "cultural competencies"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Contextual and Real-World Problem Contexts in Mathematics Tasks",
+            "definition": "A theme in which researchers design or analyze mathematics tasks that are embedded in real-life, everyday, or culturally familiar contexts to make abstract mathematical concepts accessible and meaningful to students. Studies examine how specific contexts—such as sports events, traditional cakes, financial dilemmas, or cultural games—function as vehicles for mathematical learning.",
+            "evidence": [
+              "[Putri2018] 'This paper shares the results of the design research method, which aims to developing Learning Trajectory for primary school students... this research produces Local Instructional Theory (LIT) on fraction through the contexts of Asian Games 2018 sports namely swimming, shot put, rowing, running, and hurdles.'",
+              "[Sawatzki2017] 'The findings highlight that fit to circumstance, challenge yet accessibility and pedagogical architecture are important task design principles. Further, tasks involving unfamiliar, novel and imaginable problem contexts, while pedagogically demanding for teachers, can be considered useful by students.'",
+              "[Permatasari2025] 'this study, a collaborative effort, aims to develop a student worksheet that supports elementary school students' understanding on comparing fractions using the context of Indonesian traditional cakes.'"
+            ],
+            "articles": [
+              "Putri2018",
+              "Sawatzki2017",
+              "Permatasari2025",
+              "Owusu2023",
+              "Özdemir2021",
+              "Zeljic2021",
+              "Ng2025",
+              "Syamsuddin2025"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "financial literacy",
+              "task design",
+              "word problems",
+              "real-life situations",
+              "funds of knowledge",
+              "learning trajectory",
+              "local instructional theory"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Creative and Higher-Order Thinking Skills in Mathematics Education",
+            "definition": "A theme in which studies target the development of creative thinking, critical thinking, and higher-order cognitive skills through specific instructional models or learning environments. Researchers measure or analyze students' capacity to generate novel solutions, identify patterns, and engage in non-routine problem-solving as outcomes of mathematics instruction.",
+            "evidence": [
+              "[Ndiung2021] 'the present study aimed to improve the students' creative thinking and mathematics learning outcome through the implementation of the Treffinger learning model with Realistic Mathematics Education (RME) principles.'",
+              "[Supriadi2024] 'Ethnomathematics learning should target students' critical thinking skills and be packaged in an engaging platform... Students also experienced epistemological obstacles or insufficient knowledge in identifying traditional games associated with mathematical concepts and a deficiency in creativity.'",
+              "[Motseki2026] 'The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.'"
+            ],
+            "articles": [
+              "Ndiung2021",
+              "Supriadi2024",
+              "Motseki2026",
+              "VirdinartiPutra2024"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Treffinger learning model",
+              "21st-century competencies",
+              "epistemological obstacles",
+              "problem-solving",
+              "intellectual growth",
+              "creative thinking obstacles"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Symbolic vs. Situational Mathematical Ability and Representation",
+            "definition": "A theme examining the distinction between students' ability to perform abstract symbolic mathematical operations and their ability to apply or construct meaningful real-life situations for mathematical concepts. Studies investigate developmental trajectories, communication practices, and representational strategies that bridge symbolic and contextual mathematical understanding.",
+            "evidence": [
+              "[Shen2025] 'The results showed that symbolic ability, assessed through fraction division, fraction multiplication and number series completion, increased from primary school to middle school... Their situational ability, as displayed by the construction of appropriate situations according to a prescribed arithmetic formula, decreased from primary school to middle school.'",
+              "[Thinwiangthong2024] 'the country-specific practices of symbolic communication were found to differ significantly among the mathematics teachers from the three countries.'",
+              "[Phukongchana2019] 'The results of this research indicated that student's concepts of subtraction in mathematics classroom using Lesson Study and Open Approach consisted of 1) set of situations... 2) set of operational invariant... and 3) set of symbolic representations.'"
+            ],
+            "articles": [
+              "Shen2025",
+              "Thinwiangthong2024",
+              "Phukongchana2019",
+              "Zeljic2021",
+              "Putrawangsa2021"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "symbolic mathematical communication",
+              "situational ability",
+              "mathematical representations",
+              "visual-schematic representations",
+              "bar model",
+              "operational invariants",
+              "procedural understanding"
+            ],
+            "_verification": {
+              "grounding_score": 0.53,
+              "n_hallucination_flags": 2,
+              "verified": true
+            }
+          },
+          {
+            "name": "Technology-Enhanced and Digital Mathematics Learning Environments",
+            "definition": "A theme in which researchers develop or evaluate digital tools, mobile applications, and game-based platforms to support mathematics learning. Studies examine how technology mediates mathematical engagement, knowledge management, and student motivation, particularly in contexts involving collaborative or transdisciplinary learning.",
+            "evidence": [
+              "[Ng2025] 'This paper develops and applies a Transdisciplinary Knowledge Management (TKM) framework for technology-enhanced mathematics learning in post-pandemic settings.'",
+              "[Supriadi2024] 'The findings led to the design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through three traditional Sundanese games.'",
+              "[Ng2025] 'The case study shows how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance, and how the TKM framework helps facilitators of transdisciplinary learning to manage knowledge flows across devices and platforms.'"
+            ],
+            "articles": [
+              "Ng2025",
+              "Supriadi2024"
+            ],
+            "frequency": "Low",
+            "confidence": "high",
+            "related_concepts": [
+              "Minecraft",
+              "mobile learning",
+              "game-based learning",
+              "digital collaboration",
+              "STEAM",
+              "knowledge management",
+              "post-pandemic learning"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Decolonisation, Contextualisation, and Curriculum Reform in Mathematics Education",
+            "definition": "A theme in which researchers critically examine the historical and structural factors that have led to underperformance in mathematics, particularly in African and postcolonial contexts, and advocate for curriculum redesign that incorporates local, contextual, and culturally relevant content. Studies call for systemic reform to make mathematics education more equitable and meaningful.",
+            "evidence": [
+              "[Salami2017] 'the quest to contextualise education in Africa has been on-going for a while and many countries have been making efforts towards it... Activity-based and exploratory strategies using contextual experiences and resources to deliver mathematics lessons were recommended for third year in primary/elementary schools and beyond.'",
+              "[Salami2017] 'Therefore, there is the need to review and contextualise mathematics content from third year in primary/elementary school for effective learning.'",
+              "[Naidoo2017] 'The subsequent findings could benefit foundation phase curriculum developers as well as mathematics teachers and researchers in the foundation phase.'"
+            ],
+            "articles": [
+              "Salami2017",
+              "Naidoo2017"
+            ],
+            "frequency": "Low",
+            "confidence": "medium",
+            "related_concepts": [
+              "decolonisation",
+              "curriculum re-design",
+              "contextualisation",
+              "performance decline",
+              "Africa",
+              "Nigeria",
+              "South Africa",
+              "equity"
+            ],
+            "_verification": {
+              "grounding_score": 0.77,
+              "n_hallucination_flags": 1,
+              "verified": true
+            }
+          },
+          {
+            "name": "Community and Family Engagement in Mathematics Education",
+            "definition": "A theme in which researchers explore how involving families, communities, and out-of-school stakeholders enriches mathematics teaching and learning. Studies examine how community-based experiences shape preservice teachers' perceptions and how parental involvement supports student mathematical development.",
+            "evidence": [
+              "[Zhou2025] 'PSTs highlighted the opportunity to teach mathematics at Family Math Night in relevant ways to accommodate individual students' mathematical levels and enhance student engagement. They also recognized the significance of parental involvement in mathematics education.'",
+              "[Zhou2025] 'the findings highlight the potential of community-based learning initiatives like Family Math Night to expand PSTs' perceptions of mathematics education and bridge the gap between methodology courses and fieldwork.'",
+              "[Owusu2023] 'Meaningful learning occurs when individuals connect their existing knowledge with their current understanding. Unfortunately, many teaching practices neglect the learners' subconscious knowledge, also known as their \"funds of knowledge.\"'"
+            ],
+            "articles": [
+              "Zhou2025",
+              "Owusu2023"
+            ],
+            "frequency": "Low",
+            "confidence": "medium",
+            "related_concepts": [
+              "Family Math Night",
+              "parental involvement",
+              "funds of knowledge",
+              "community-based learning",
+              "urban context",
+              "home-school connection"
+            ],
+            "_verification": {
+              "grounding_score": 0.53,
+              "n_hallucination_flags": 2,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "This batch of 30 abstracts shows a strong concentration around two intersecting domains: (1) RME and contextual/real-world mathematics pedagogy, and (2) ethnomathematics and cultural integration. These two themes are closely related and sometimes co-occur within the same study (e.g., Permatasari2025, Nugraha2020, Ndiung2021), suggesting they may form a broader super-theme of 'contextually and culturally grounded mathematics instruction.' Several abstracts have significant quality issues (missing methods, results, or conclusions), which limits the depth of evidence that can be extracted. The technology theme is represented by only two articles in this batch (Ng2025, Supriadi2024), suggesting it may be a minor theme in the overall review. The decolonisation theme is geographically specific (Africa/Nigeria/South Africa) and may be a regional sub-theme. A notable cross-cutting pattern is the tension between abstract/symbolic mathematical ability and real-world/situational application, which appears across multiple studies (Shen2025, Thinwiangthong2024, Zeljic2021, Phukongchana2019) using different terminologies.",
+        "grounding_notes": "Several abstracts contained encoding artifacts (e.g., 'Ã¢ÂÂ' for quotation marks, 'ÃÂ©' for copyright symbols) which were ignored in evidence extraction. All verbatim quotes were taken from the actual text of the abstracts as provided. The Payadnya2025 abstract was noted as truncated; the final sentence quoted was taken from the explicitly stated text before truncation. For Motseki2026, the abstract contains encoding issues but the substantive content was clearly extractable. No keys outside the closed set were used. The Wilson2017 abstract is very brief and lacks methodological and results detail, limiting the depth of evidence available from that source.",
+        "_hallucination_control": {
+          "total_themes": 10,
+          "avg_grounding_score": 0.79,
+          "total_hallucination_flags": 9,
+          "verification_details": [
+            {
+              "theme_name": "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+              "evidence_verified": [
+                {
+                  "quote": "[Nugraheni2021] 'By using the realistic mathematics approach, students learn mathematical concept based on reality or scope around students.'",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Putrawangsa2021] 'The design of the interventions employed the spatial representation of percentage in the form of a bar model and was designed based on the pedagogical concepts of Realistic Mathematics Education (RME).'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zubainur2020] 'The application of Realistic mathematics education (RME) in schools has not satisfied. The efforts of educators to help teachers implement RME are an ongoing process, including by providing examples of learning process through the video lessons.'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Nugraheni2021",
+                "Putrawangsa2021",
+                "Syafriafdi2019",
+                "Ndiung2021",
+                "Yilmaz2021",
+                "Permatasari2025",
+                "Putri2018",
+                "Zubainur2020"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Ethnomathematics and Cultural Integration in Mathematics Learning",
+              "evidence_verified": [
+                {
+                  "quote": "[Nugraha2020] 'Innovative mathematics learning through Contextual Learning (CTL) model based on Sundanese Culture Ethnomathematics as a local wisdom at which humans use mathematics in their real life, was chosen as a deep solution to increase the mathematical understanding ability.'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Payadnya2025] 'This study expands the scope of ethnomathematics research by shifting focus from geometry to arithmetic, providing an innovative approach to early numeracy education. It underscores the importance of integrating local knowledge systems into curricula to enhance mathematical learning while maintaining cultural heritage.'",
+                  "score": 0.98,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Motseki2026] 'Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews.'",
+                  "score": 0.65,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Motseki2026",
+                "Nugraha2020",
+                "Payadnya2025",
+                "Supriadi2024",
+                "Syahrial2020",
+                "Owusu2023",
+                "Permatasari2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] 'Integrating ethnomathematics in cla...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Culturally and Linguistically Responsive Teaching for Diverse Learners",
+              "evidence_verified": [
+                {
+                  "quote": "[Min2023] 'This study explores how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Yeh2017] 'Findings revealed that the teachers were oriented toward differing views of learning that shaped how they organized students' learning of language and mathematics during classroom instruction.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Wilson2017] 'The authors found evidence that the preservice teachers used the resource to identify important learning and teaching practices, and as a source of language and examples.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Min2023",
+                "Yeh2017",
+                "Wilson2017",
+                "Thinwiangthong2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Preservice and In-service Teacher Preparation and Professional Development",
+              "evidence_verified": [
+                {
+                  "quote": "[Min2023] 'Suggestions for teacher educators, education scholars, and practitioners are provided to advance the discourse of how to better prepare teachers to teach mathematics and science to ELLs.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Supriadi2024] 'This mixed-method study used design didactical and Rasch Model analysis that involved 78 pre-service elementary school teacher education students from various educational and ethnic backgrounds.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Zhou2025] 'This study investigates the impact of a Family Math Night event on preservice teachers' (PSTs) perceptions of mathematics within a mathematics methodology course at a Hispanic-serving university on the West Coast.'",
+                  "score": 0.55,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Min2023",
+                "Supriadi2024",
+                "Zhou2025",
+                "Wilson2017",
+                "Yeh2017",
+                "Syahrial2020",
+                "Zubainur2020"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.55): '[Zhou2025] 'This study investigates the impact of ...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Contextual and Real-World Problem Contexts in Mathematics Tasks",
+              "evidence_verified": [
+                {
+                  "quote": "[Sawatzki2017] 'The findings highlight that fit to circumstance, challenge yet accessibility and pedagogical architecture are important task design principles. Further, tasks involving unfamiliar, novel and imaginable problem contexts, while pedagogically demanding for teachers, can be considered useful by students.'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Permatasari2025] 'this study, a collaborative effort, aims to develop a student worksheet that supports elementary school students' understanding on comparing fractions using the context of Indonesian traditional cakes.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Putri2018] 'This paper shares the results of the design research method, which aims to developing Learning Trajectory for primary school students... this research produces Local Instructional Theory (LIT) on fraction through the contexts of Asian Games 2018 sports namely swimming, shot put, rowing, running, and hurdles.'",
+                  "score": 0.54,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Putri2018",
+                "Sawatzki2017",
+                "Permatasari2025",
+                "Owusu2023",
+                "Özdemir2021",
+                "Zeljic2021",
+                "Ng2025",
+                "Syamsuddin2025"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.54): '[Putri2018] 'This paper shares the results of the ...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Creative and Higher-Order Thinking Skills in Mathematics Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Ndiung2021] 'the present study aimed to improve the students' creative thinking and mathematics learning outcome through the implementation of the Treffinger learning model with Realistic Mathematics Education (RME) principles.'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Motseki2026] 'The Ndebele artifacts present an opportunity for teachers to teach geometry purposely to students to develop critical thinking and intellectual growth.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Supriadi2024] 'Ethnomathematics learning should target students' critical thinking skills and be packaged in an engaging platform... Students also experienced epistemological obstacles or insufficient knowledge in identifying traditional games associated with mathematical concepts and a deficiency in creativity.'",
+                  "score": 0.57,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Ndiung2021",
+                "Supriadi2024",
+                "Motseki2026",
+                "VirdinartiPutra2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.57): '[Supriadi2024] 'Ethnomathematics learning should t...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Symbolic vs. Situational Mathematical Ability and Representation",
+              "evidence_verified": [
+                {
+                  "quote": "[Thinwiangthong2024] 'the country-specific practices of symbolic communication were found to differ significantly among the mathematics teachers from the three countries.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Shen2025] 'The results showed that symbolic ability, assessed through fraction division, fraction multiplication and number series completion, increased from primary school to middle school... Their situational ability, as displayed by the construction of appropriate situations according to a prescribed arithmetic formula, decreased from primary school to middle school.'",
+                  "score": 0.5,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Phukongchana2019] 'The results of this research indicated that student's concepts of subtraction in mathematics classroom using Lesson Study and Open Approach consisted of 1) set of situations... 2) set of operational invariant... and 3) set of symbolic representations.'",
+                  "score": 0.69,
+                  "confidence": "warning_paraphrase"
+                }
+              ],
+              "articles_verified": [
+                "Shen2025",
+                "Thinwiangthong2024",
+                "Phukongchana2019",
+                "Zeljic2021",
+                "Putrawangsa2021"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.53,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.50): '[Shen2025] 'The results showed that symbolic abili...'",
+                "Paraphrase detected (score=0.69), not verbatim: '[Phukongchana2019] 'The results of this research i...'"
+              ],
+              "quote_grounding": 0.33,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Technology-Enhanced and Digital Mathematics Learning Environments",
+              "evidence_verified": [
+                {
+                  "quote": "[Ng2025] 'This paper develops and applies a Transdisciplinary Knowledge Management (TKM) framework for technology-enhanced mathematics learning in post-pandemic settings.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Supriadi2024] 'The findings led to the design of a Sundanese ethnomathematics mobile learning application to assist students in teaching mathematics concepts through three traditional Sundanese games.'",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Ng2025] 'The case study shows how game-based environments can make abstract ideas tangible while sustaining motivation and cultural relevance, and how the TKM framework helps facilitators of transdisciplinary learning to manage knowledge flows across devices and platforms.'",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Ng2025",
+                "Supriadi2024"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Decolonisation, Contextualisation, and Curriculum Reform in Mathematics Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Salami2017] 'Therefore, there is the need to review and contextualise mathematics content from third year in primary/elementary school for effective learning.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Naidoo2017] 'The subsequent findings could benefit foundation phase curriculum developers as well as mathematics teachers and researchers in the foundation phase.'",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Salami2017] 'the quest to contextualise education in Africa has been on-going for a while and many countries have been making efforts towards it... Activity-based and exploratory strategies using contextual experiences and resources to deliver mathematics lessons were recommended for third year in primary/elementary schools and beyond.'",
+                  "score": 0.51,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Salami2017",
+                "Naidoo2017"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.77,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.51): '[Salami2017] 'the quest to contextualise education...'"
+              ],
+              "quote_grounding": 0.67,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Community and Family Engagement in Mathematics Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Owusu2023] 'Meaningful learning occurs when individuals connect their existing knowledge with their current understanding. Unfortunately, many teaching practices neglect the learners' subconscious knowledge, also known as their \"funds of knowledge.\"'",
+                  "score": 0.87,
+                  "confidence": "verified_approximate"
+                }
+              ],
+              "evidence_unverified": [
+                {
+                  "quote": "[Zhou2025] 'PSTs highlighted the opportunity to teach mathematics at Family Math Night in relevant ways to accommodate individual students' mathematical levels and enhance student engagement. They also recognized the significance of parental involvement in mathematics education.'",
+                  "score": 0.47,
+                  "confidence": "hallucination_flag"
+                },
+                {
+                  "quote": "[Zhou2025] 'the findings highlight the potential of community-based learning initiatives like Family Math Night to expand PSTs' perceptions of mathematics education and bridge the gap between methodology courses and fieldwork.'",
+                  "score": 0.52,
+                  "confidence": "hallucination_flag"
+                }
+              ],
+              "articles_verified": [
+                "Zhou2025",
+                "Owusu2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 0.53,
+              "hallucination_flags": [
+                "Quote not found in source texts (score=0.47): '[Zhou2025] 'PSTs highlighted the opportunity to te...'",
+                "Quote not found in source texts (score=0.52): '[Zhou2025] 'the findings highlight the potential o...'"
+              ],
+              "quote_grounding": 0.33,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      },
+      {
+        "themes": [
+          {
+            "name": "Ethnomathematics as a Bridge Between Cultural Artifacts and Mathematical Concepts",
+            "definition": "The study uses ethnomathematical approaches to identify and interpret mathematical concepts embedded within cultural artifacts, specifically traditional mosque architecture. Cultural objects serve as entry points for formal mathematical learning, connecting indigenous heritage to academic content.",
+            "evidence": [
+              "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process",
+              "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "ethnographic method",
+              "cultural context",
+              "mathematical learning resource",
+              "starting point"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Geometrical Patterns in Traditional Architecture as Learning Content",
+            "definition": "Specific geometric forms and transformations found in traditional mosque architecture are identified as concrete mathematical content for primary school learners. The architectural elements provide tangible, real-world examples of abstract geometric concepts.",
+            "evidence": [
+              "[Zuliana2023] there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque",
+              "[Zuliana2023] the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "cuboid",
+              "cylinder",
+              "symmetrical patterns",
+              "rotation",
+              "geometry transformation",
+              "ornament"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Philosophical and Moral Values Embedded in Cultural Architecture",
+            "definition": "Traditional mosque architecture is interpreted as carrying philosophical and ethical meanings beyond its physical form. These values include spiritual, relational, and character-based dimensions that are considered integral to understanding the cultural artifact.",
+            "evidence": [
+              "[Zuliana2023] there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+              "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "iman (faith)",
+              "Ihsan (kindness)",
+              "humility",
+              "good character values",
+              "spiritual relationship",
+              "indigenous culture"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Primary School Mathematics Teaching Through Cultural Context",
+            "definition": "The research is explicitly oriented toward improving or informing mathematics instruction at the primary school level by providing culturally grounded resources. Teachers are positioned as key stakeholders in translating ethnomathematical findings into classroom practice.",
+            "evidence": [
+              "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry",
+              "[Zuliana2023] the study subjects were a cultural practitioner and a group of educators, containing five primary school teachers in Central Java, Indonesia"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "High",
+            "confidence": "high",
+            "related_concepts": [
+              "primary school teachers",
+              "geometry teaching",
+              "mathematics learning",
+              "educators"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Ethnographic Qualitative Methodology for Cultural-Mathematical Investigation",
+            "definition": "The study employs ethnographic methods combining observation, documentation, interviews, and focus group discussion to gather and analyse data. This methodological approach is used to interpret both cultural meaning and mathematical content from traditional artifacts.",
+            "evidence": [
+              "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Discussion (FGD)",
+              "[Zuliana2023] Interviews, observation, and documentation were conducted during the research. The data was analysed qualitatively"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "FGD",
+              "observation",
+              "documentation",
+              "qualitative analysis",
+              "cultural practitioner"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          },
+          {
+            "name": "Indigenous Cultural Heritage as a Resource for Education",
+            "definition": "The study positions indigenous cultural heritage, specifically Javanese mosque architecture, as a legitimate and valuable educational resource. Engagement with cultural artifacts is seen as fostering both mathematical learning and appreciation of indigenous identity.",
+            "evidence": [
+              "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+              "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque"
+            ],
+            "articles": [
+              "Zuliana2023"
+            ],
+            "frequency": "Medium",
+            "confidence": "high",
+            "related_concepts": [
+              "Javanese tradition",
+              "Indonesian culture",
+              "Central Java",
+              "cultural practitioner",
+              "indigenous identity"
+            ],
+            "_verification": {
+              "grounding_score": 1.0,
+              "n_hallucination_flags": 0,
+              "verified": true
+            }
+          }
+        ],
+        "meta_observations": "This batch contains only a single abstract, which limits the ability to identify cross-article patterns or assess frequency in a meaningful comparative sense. All frequency ratings are relative to the content density within this single abstract. The quality note flags missing objective and conclusion elements, as well as absence of quantitative data, which is consistent with the qualitative ethnographic nature of the study. The abstract is rich in descriptive content covering methodology, findings, and implications, despite the flagged issues.",
+        "grounding_notes": "All evidence quotes are drawn verbatim from the single abstract [Zuliana2023]. No cross-article comparisons are possible in this batch. Frequency ratings (High/Medium/Low) reflect the prominence and recurrence of themes within the single abstract rather than across multiple sources. The closed set contains only one key [Zuliana2023], so all article attributions are necessarily limited to this key. No information was inferred beyond what is explicitly stated in the abstract.",
+        "_hallucination_control": {
+          "total_themes": 6,
+          "avg_grounding_score": 1.0,
+          "total_hallucination_flags": 0,
+          "verification_details": [
+            {
+              "theme_name": "Ethnomathematics as a Bridge Between Cultural Artifacts and Mathematical Concepts",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] the relationship between the Javanese architecture and ornament of the Indonesian traditional Mosque and the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process",
+                  "score": 0.98,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zuliana2023] Through culture as a context or starting point, the new mathematical learning resource was also used for geometric learning",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Geometrical Patterns in Traditional Architecture as Learning Content",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zuliana2023] the geometrical patterns (the cuboid, and cylinder), symmetrical patterns, and geometry transformation (rotation) used as the source of learning and starting point to the mathematical learning process",
+                  "score": 0.96,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Philosophical and Moral Values Embedded in Cultural Architecture",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] there are several philosophical values contained in the architecture and ornaments of a Javanese traditional mosque such as the relationship that must always exist between humans and God and fellow human beings, Islam, iman (faith), Ihsan (kindness), openness, honesty, obedience, and humility",
+                  "score": 0.98,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Primary School Mathematics Teaching Through Cultural Context",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] These results were specifically useful to primary school teachers when teaching geometry",
+                  "score": 0.92,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zuliana2023] the study subjects were a cultural practitioner and a group of educators, containing five primary school teachers in Central Java, Indonesia",
+                  "score": 0.95,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Ethnographic Qualitative Methodology for Cultural-Mathematical Investigation",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] This report subsequently used an ethnographic method, with data being obtained through observation, documentation, and Focus Group Discussion (FGD)",
+                  "score": 0.85,
+                  "confidence": "verified_approximate"
+                },
+                {
+                  "quote": "[Zuliana2023] Interviews, observation, and documentation were conducted during the research. The data was analysed qualitatively",
+                  "score": 0.93,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            },
+            {
+              "theme_name": "Indigenous Cultural Heritage as a Resource for Education",
+              "evidence_verified": [
+                {
+                  "quote": "[Zuliana2023] the philosophical significance of these artifacts fostered an interest in the indigenous culture and good character values",
+                  "score": 0.94,
+                  "confidence": "verified_exact"
+                },
+                {
+                  "quote": "[Zuliana2023] This study is an ethnomathematical study that aims to describe and interpret the philosophical value and geometrical patterns of the famous architecture and ornament of the Indonesian traditional Mosque",
+                  "score": 0.97,
+                  "confidence": "verified_exact"
+                }
+              ],
+              "evidence_unverified": [],
+              "articles_verified": [
+                "Zuliana2023"
+              ],
+              "articles_unverified": [],
+              "grounding_score": 1.0,
+              "hallucination_flags": [],
+              "quote_grounding": 1.0,
+              "article_grounding": 1.0
+            }
+          ]
+        }
+      }
+    ],
+    "synthesis": {
+      "taxonomy": [
+        {
+          "theme": "Contextually Grounded Mathematics Instruction",
+          "n_studies_approx": "15-18",
+          "robustness": "High",
+          "subthemes": [
+            "Realistic Mathematics Education (RME) as a Pedagogical Framework",
+            "Contextual and Real-World Problem Contexts in Mathematics Tasks"
+          ],
+          "definition": "A broad instructional paradigm in which mathematical concepts are embedded in real-world, everyday, or culturally familiar contexts to make abstract ideas accessible and meaningful. This encompasses both the formal RME pedagogical framework—grounded in contextual problem design, local instructional theory, and bar/spatial models—and the broader practice of designing tasks using specific real-life scenarios (sports events, traditional foods, financial dilemmas, cultural games) as vehicles for mathematical learning. Studies in this theme design, implement, or evaluate learning materials and trajectories, examining effects on student outcomes including problem-solving, conceptual understanding, and motivation."
+        },
+        {
+          "theme": "Cultural and Ethnomathematical Integration in Mathematics Education",
+          "n_studies_approx": "10-12",
+          "robustness": "High",
+          "subthemes": [
+            "Ethnomathematics and Cultural Integration in Mathematics Learning",
+            "Culturally and Linguistically Responsive Teaching for Diverse Learners"
+          ],
+          "definition": "A thematic cluster addressing how indigenous, local, and cultural knowledge systems are embedded into formal mathematics instruction, and how teachers adapt instruction to meet the linguistic and cultural needs of diverse learners. One strand focuses on connecting mathematics to students' cultural backgrounds through artifacts, traditional practices, and local wisdom (e.g., Sundanese ethnomathematics, Ndebele art, Balinese counting systems) to enhance engagement, cultural identity, and mathematical understanding. A complementary strand examines how teachers scaffold learning for English Language Learners, bilingual students, and non-dominant cultural groups, honoring students' linguistic repertoires and cultural competencies while building mathematical proficiency."
+        },
+        {
+          "theme": "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "n_studies_approx": "7-9",
+          "robustness": "High",
+          "subthemes": [
+            "Preservice Teacher Education and Beliefs Formation",
+            "In-service Professional Development and Pedagogical Knowledge"
+          ],
+          "definition": "A theme focused on how preservice and in-service teachers develop the knowledge, beliefs, and competencies needed to teach mathematics effectively across diverse contexts. Studies examine teacher education courses, professional development processes, teacher understanding of pedagogical frameworks (such as RME and ethnomathematics), formation of teaching identity, and community-based learning experiences. Outcomes of interest include shifts in teacher beliefs, growth in cultural and pedagogical competencies, and readiness to implement contextually and culturally responsive mathematics instruction."
+        },
+        {
+          "theme": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+          "n_studies_approx": "4-6",
+          "robustness": "Medium",
+          "subthemes": [
+            "Creative and Critical Thinking Through Instructional Models",
+            "Symbolic vs. Situational Mathematical Ability and Representation"
+          ],
+          "definition": "A theme examining the development of higher-order cognitive capacities in mathematics learners, including creative thinking, critical thinking, and the ability to move between symbolic and situational mathematical representations. One strand investigates how specific instructional models (e.g., Treffinger model combined with RME, ethnomathematics-based tasks) foster non-routine problem-solving, pattern identification, and intellectual growth. A second strand explores the developmental and communicational gap between students' abstract symbolic competence (e.g., fraction operations, number series) and their situational ability to construct or interpret real-life mathematical meanings, including cross-national differences in symbolic communication practices."
+        }
+      ],
+      "statistics": {
+        "total_main_themes": 4,
+        "total_subthemes": 8,
+        "robust_themes": 3
+      },
+      "dominant_pattern": "The most recurrent pattern across all batches is the integration of real-world, cultural, and contextual grounding into mathematics instruction and task design—whether through formal RME frameworks, ethnomathematical approaches, or culturally responsive pedagogy—reflecting a field-wide orientation toward making mathematics meaningful and accessible through students' lived experiences and cultural identities.",
+      "notable_gaps": "Limited coverage of: (1) technology-mediated or digital mathematics learning environments; (2) assessment and measurement frameworks beyond learning outcomes; (3) student affect, motivation, and identity as primary foci rather than secondary outcomes; (4) secondary and post-secondary mathematics contexts (most studies appear concentrated at primary/elementary levels); (5) longitudinal studies tracking sustained impact of contextual or cultural interventions over time. Additionally, the symbolic vs. situational representation theme appears in fewer studies and may warrant further investigation as a distinct research strand.",
+      "_synthesis_verification": {
+        "themes_verified": 3,
+        "total_themes": 4,
+        "n_studies_all_valid": true,
+        "details": [
+          {
+            "theme": "Contextually Grounded Mathematics Instruction",
+            "name_grounded": false,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Cultural and Ethnomathematical Integration in Mathematics Education",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Teacher Preparation and Professional Development for Mathematics Teaching",
+            "name_grounded": true,
+            "n_studies_valid": true
+          },
+          {
+            "theme": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+            "name_grounded": true,
+            "n_studies_valid": true
+          }
+        ]
+      }
+    },
+    "hallucination_control": {
+      "avg_grounding_score": 0.9,
+      "total_hallucination_flags": 9,
+      "batches_verified": 2,
+      "verification_status": "warnings"
+    }
+  },
+  "phase2_cross_analysis": {
+    "key_relationships": [
+      {
+        "theme_a": "Contextually Grounded Mathematics Instruction",
+        "theme_b": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "relationship_type": "complementary",
+        "description": "Both themes share a foundational commitment to embedding mathematics in meaningful, non-abstract contexts. RME and real-world problem contexts frequently draw upon cultural artifacts, local practices, and indigenous knowledge systems as the contextual vehicle. Ethnomathematical tasks are often operationalized through the same contextual problem design logic as RME, making these themes mutually reinforcing in instructional design. Studies implementing one framework frequently incorporate elements of the other.",
+        "n_studies_support": "12-15",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Contextually Grounded Mathematics Instruction",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "causation",
+        "description": "Contextually grounded instructional approaches, particularly RME-based frameworks, are frequently cited as enabling conditions for higher-order thinking. The use of real-world and situational problem contexts creates the cognitive demand necessary for creative and critical thinking, and exposes the gap between symbolic and situational mathematical ability. Studies combining RME with models like Treffinger explicitly position contextual grounding as the mechanism through which higher-order cognition is activated.",
+        "n_studies_support": "6-9",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "association",
+        "description": "Ethnomathematics-based tasks and culturally responsive instructional designs are associated with fostering non-routine problem-solving and creative thinking, as students engage with unfamiliar or culturally embedded mathematical structures. The situational nature of ethnomathematical problems also surfaces the symbolic-situational gap in mathematical representation, linking cultural integration to cognitive development outcomes.",
+        "n_studies_support": "4-6",
+        "robustness": "Medium"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Contextually Grounded Mathematics Instruction",
+        "relationship_type": "complementary",
+        "description": "Teacher preparation studies frequently focus on equipping preservice and in-service teachers with the pedagogical knowledge to design and implement contextually grounded instruction, including RME frameworks and real-world task design. Teacher beliefs about the value of contextual learning are shaped through professional development, and readiness to implement RME is a key outcome in teacher education studies.",
+        "n_studies_support": "7-9",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Cultural and Ethnomathematical Integration in Mathematics Education",
+        "relationship_type": "complementary",
+        "description": "Professional development programs and preservice teacher education courses increasingly incorporate ethnomathematics and culturally responsive pedagogy as core competencies. Teachers must develop both cultural awareness and instructional strategies to integrate local knowledge systems into mathematics teaching. Studies in teacher preparation often address how teachers form beliefs and skills around culturally and linguistically responsive mathematics instruction.",
+        "n_studies_support": "5-7",
+        "robustness": "High"
+      },
+      {
+        "theme_a": "Teacher Preparation and Professional Development for Mathematics Teaching",
+        "theme_b": "Higher-Order Thinking and Cognitive Skill Development in Mathematics",
+        "relationship_type": "association",
+        "description": "Teacher preparation studies occasionally address how teachers develop the capacity to design tasks that promote higher-order thinking, including creative and critical thinking. However, this relationship is less directly foregrounded in the taxonomy, suggesting it is an emergent rather than central connection. Teachers' pedagogical knowledge growth may indirectly support higher-order cognitive outcomes in students.",
+        "n_studies_support": "3-5",
+        "robustness": "Low"
+      }
+    ],
+    "recurring_configurations": [
+      {
+        "description": "Contextual-Cultural Instructional Design: Studies that simultaneously implement RME or real-world problem contexts using culturally specific materials (e.g., traditional games, local artifacts, indigenous practices), effectively merging contextually grounded instruction with ethnomathematical integration into a unified pedagogical approach.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education"
+        ],
+        "frequency": "High"
+      },
+      {
+        "description": "Context-Driven Cognitive Development: Studies that use contextual or ethnomathematical problem designs as the instructional mechanism to develop higher-order thinking skills, particularly creative thinking and the ability to bridge symbolic and situational mathematical representations.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Teacher Preparation for Contextually and Culturally Responsive Mathematics: Studies that prepare preservice or in-service teachers to implement both contextually grounded and culturally responsive mathematics instruction, treating these as interrelated professional competencies.",
+        "components": [
+          "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education"
+        ],
+        "frequency": "Medium"
+      },
+      {
+        "description": "Full Integration Configuration: A smaller subset of studies that address all four themes simultaneously — designing culturally grounded, contextual instructional materials, preparing teachers to implement them, and measuring higher-order cognitive outcomes in students.",
+        "components": [
+          "Contextually Grounded Mathematics Instruction",
+          "Cultural and Ethnomathematical Integration in Mathematics Education",
+          "Teacher Preparation and Professional Development for Mathematics Teaching",
+          "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+        ],
+        "frequency": "Low"
+      }
+    ],
+    "analytical_axes": [
+      {
+        "axis": "Instructional Context Axis: Abstract-to-Situated Continuum",
+        "justification": "A central tension across the literature is the degree to which mathematics instruction is grounded in real-world, cultural, or everyday contexts versus abstract symbolic systems. This axis captures the core pedagogical orientation of the majority of studies and underpins the relationship between Contextually Grounded Mathematics Instruction, Cultural and Ethnomathematical Integration, and Higher-Order Thinking themes.",
+        "coverage": "~75-80%",
+        "research_potential": "This axis can frame comparative research questions about the relative effectiveness of situated versus abstract instructional approaches on student learning outcomes, motivation, and cognitive development across different cultural and national contexts."
+      },
+      {
+        "axis": "Learner-Teacher Focus Axis: Student Outcomes vs. Teacher Development",
+        "justification": "Studies in this review divide meaningfully between those focused on student learning outcomes (problem-solving, thinking skills, cultural identity) and those focused on teacher knowledge, beliefs, and professional growth. This axis distinguishes the demand side (what students need) from the supply side (what teachers can provide), and highlights the gap between teacher preparation research and student outcome research.",
+        "coverage": "~60-65%",
+        "research_potential": "This axis supports research questions about the alignment between teacher preparation programs and the instructional demands of contextually and culturally responsive mathematics teaching, and whether teacher development translates into measurable student cognitive gains."
+      },
+      {
+        "axis": "Cultural Specificity Axis: Universal Pedagogy vs. Locally Embedded Practice",
+        "justification": "A recurring tension exists between pedagogical frameworks presented as universally applicable (e.g., RME, Treffinger model) and approaches that are deeply embedded in specific cultural, linguistic, or indigenous contexts (e.g., Sundanese ethnomathematics, Ndebele art). This axis captures the degree to which instructional approaches are transferable versus context-dependent.",
+        "coverage": "~50-55%",
+        "research_potential": "This axis can inform research on the scalability and transferability of culturally grounded instructional models, and whether universal frameworks like RME can authentically accommodate local cultural content without diluting either the pedagogical framework or the cultural integrity."
+      },
+      {
+        "axis": "Cognitive Depth Axis: Procedural Competence vs. Higher-Order Thinking",
+        "justification": "Studies vary in the cognitive outcomes they target, ranging from procedural fluency and conceptual understanding to creative thinking, critical reasoning, and symbolic-situational translation. This axis is particularly relevant to the Higher-Order Thinking theme and its intersections with contextual and cultural instruction.",
+        "coverage": "~35-40%",
+        "research_potential": "This axis supports investigation into whether contextual and cultural instructional approaches differentially impact surface-level versus deep cognitive outcomes, and whether higher-order thinking is systematically cultivated or incidentally achieved in these instructional designs."
+      }
+    ],
+    "gaps_and_contradictions": "Several notable gaps and tensions emerge from this taxonomy. First, the relationship between Teacher Preparation and Higher-Order Thinking is underdeveloped: while teacher education studies address contextual and cultural pedagogy, few explicitly examine how teacher development translates into student higher-order cognitive outcomes, leaving a critical causal chain unverified. Second, there is a potential contradiction between the universalist aspirations of RME as a pedagogical framework and the particularist demands of ethnomathematics — studies rarely interrogate whether RME's structural logic can fully accommodate indigenous knowledge systems without subordinating cultural meaning to mathematical utility. Third, the symbolic-situational gap identified in the Higher-Order Thinking theme is not systematically addressed in teacher preparation studies, suggesting that teachers may not be adequately equipped to diagnose or bridge this gap in their students. Fourth, the review appears to underrepresent longitudinal studies: most studies appear to examine short-term instructional interventions, leaving questions about the sustained impact of contextually and culturally grounded instruction on long-term mathematical development unanswered. Fifth, the medium robustness of the Higher-Order Thinking theme (4-6 studies) relative to the other themes suggests this area is emergent and potentially undertheorized within the inductive framework, warranting further primary research. Finally, there is limited evidence of studies that examine negative or null effects of cultural integration or contextual grounding, creating a potential confirmation bias in the literature toward positive outcomes.",
+    "_theme_reference_check": {
+      "valid_references": 12,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  },
+  "phase3_analytical_framework": {
+    "frameworks": [
+      {
+        "approach": "Instructional Context Continuum Framework",
+        "justification": "This framework is grounded in the most pervasive analytical axis identified across the literature (~75-80% coverage): the degree to which mathematics instruction is situated in real-world, cultural, or everyday contexts versus abstract symbolic systems. The empirical pattern shows that the majority of studies cluster around contextual and cultural instructional design, with a smaller but meaningful cluster examining the cognitive consequences of that situatedness. Organizing the review along this continuum allows direct comparative analysis of instructional approaches and their differential effects on student outcomes.",
+        "general_objective": "To examine how the degree of contextual and cultural situatedness in mathematics instruction shapes student learning outcomes, cognitive development, and mathematical meaning-making across diverse educational settings.",
+        "specific_objectives": [
+          {
+            "text": "To describe and compare the range of contextual and real-world problem designs employed in mathematics instruction, including RME-based frameworks and everyday scenario tasks, and evaluate their reported effects on student conceptual understanding, problem-solving, and motivation.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "15-18",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze how cultural artifacts, indigenous knowledge systems, and linguistically responsive practices are operationalized as instructional contexts in mathematics classrooms, and assess their contribution to student engagement, cultural identity, and mathematical proficiency.",
+            "key_themes": [
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "10-12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To investigate the relationship between contextually and culturally situated instructional approaches and the development of higher-order cognitive skills, including creative thinking, critical reasoning, and symbolic-situational translation in mathematics learners.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "6-9",
+            "analysis_type": "relational"
+          },
+          {
+            "text": "To compare the cognitive outcomes targeted by abstract-symbolic versus situated instructional designs, examining whether contextual grounding differentially supports procedural fluency, conceptual understanding, or higher-order thinking across student populations.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Cultural and Ethnomathematical Integration in Mathematics Education",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "20-25",
+            "analysis_type": "comparative"
+          }
+        ],
+        "estimated_coverage": "75-80%",
+        "strengths": [
+          "Directly reflects the dominant analytical axis identified inductively across the literature, ensuring high empirical grounding.",
+          "Enables systematic comparative analysis between instructional approaches along a meaningful pedagogical continuum.",
+          "Integrates three of four major themes in a coherent explanatory structure, with clear logical progression from design to outcome.",
+          "Supports both descriptive synthesis and relational analysis, maximizing the analytical utility of available studies."
+        ],
+        "limitations": [
+          "The Teacher Preparation and Professional Development theme is structurally peripheral in this framework, receiving limited direct coverage despite representing 7-9 studies, which may underrepresent the supply-side of instructional quality."
+        ]
+      },
+      {
+        "approach": "Demand-Supply Alignment Framework",
+        "justification": "The Learner-Teacher Focus Axis (~60-65% coverage) reveals a meaningful structural division in the literature between studies focused on student learning outcomes (demand side) and studies focused on teacher knowledge, beliefs, and professional development (supply side). Empirically, the complementary relationships between Teacher Preparation and both Contextually Grounded and Cultural themes are robust (5-9 studies each), suggesting that the field implicitly recognizes a preparation-to-practice pipeline. This framework makes that pipeline explicit and investigable, allowing the review to assess whether teacher development research is aligned with the instructional demands documented in student outcome research.",
+        "general_objective": "To examine the alignment between teacher preparation and professional development for contextually and culturally responsive mathematics instruction and the documented instructional demands and student learning outcomes identified in classroom-based studies.",
+        "specific_objectives": [
+          {
+            "text": "To characterize the knowledge, beliefs, and competencies that preservice and in-service teachers develop through mathematics-focused professional development programs, with particular attention to contextual problem design, RME frameworks, and culturally responsive pedagogy.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching"
+            ],
+            "n_studies_support": "7-9",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze the instructional demands placed on teachers by contextually grounded mathematics approaches, including RME implementation and real-world task design, and assess the extent to which teacher preparation studies address these specific demands.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "7-9",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To examine how teacher preparation programs incorporate ethnomathematical and culturally responsive competencies, and compare the cultural pedagogical knowledge cultivated in teacher education with the cultural integration practices documented in classroom implementation studies.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To assess whether teacher development in contextually and culturally responsive mathematics instruction is associated with student gains in higher-order thinking, identifying gaps between teacher preparation outcomes and documented student cognitive development needs.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "4-6",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "60-70%",
+        "strengths": [
+          "Uniquely foregrounds the Teacher Preparation theme, which is otherwise peripheral in alternative frameworks, ensuring all four themes receive substantive analytical attention.",
+          "Generates high-value practical implications by explicitly examining the pipeline from teacher preparation to classroom implementation to student outcomes.",
+          "Supports comparative analysis across the supply-demand divide, revealing potential misalignments between what teachers are prepared to do and what contextually responsive instruction requires.",
+          "Reflects a genuine empirical gap in the literature, making the framework analytically productive for identifying future research priorities."
+        ],
+        "limitations": [
+          "The relational connections between teacher preparation and student cognitive outcomes are empirically thin in this dataset (4-6 studies), limiting the strength of conclusions that can be drawn about the preparation-to-outcome pipeline and requiring cautious interpretation of relational findings."
+        ]
+      },
+      {
+        "approach": "Cultural Specificity and Transferability Framework",
+        "justification": "The Cultural Specificity Axis (~50-55% coverage) captures a recurring and empirically grounded tension between universally framed pedagogical frameworks (RME, Treffinger model) and deeply locally embedded instructional practices (Sundanese ethnomathematics, Ndebele art, Balinese counting systems). This tension is not merely theoretical; it is operationalized differently across studies in both the Contextually Grounded and Cultural themes, and it has direct implications for how findings can be generalized or transferred. The complementary relationship between these two themes (12-15 studies) is the most robustly supported relationship in the dataset, making this framework empirically well-grounded.",
+        "general_objective": "To examine the tension between universally applicable pedagogical frameworks and locally embedded cultural instructional practices in mathematics education, analyzing how cultural specificity shapes the design, implementation, and transferability of contextually grounded and ethnomathematical approaches.",
+        "specific_objectives": [
+          {
+            "text": "To describe how universally framed pedagogical frameworks such as RME are adapted and implemented across diverse cultural and national contexts, identifying the extent to which local cultural content is incorporated and how this affects fidelity to the original framework.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction"
+            ],
+            "n_studies_support": "15-18",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To analyze how indigenous, local, and cultural knowledge systems are operationalized as mathematical instructional content across different cultural settings, and assess the degree to which these practices are presented as context-specific or as models for broader application.",
+            "key_themes": [
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "10-12",
+            "analysis_type": "descriptive"
+          },
+          {
+            "text": "To compare the instructional designs and student outcomes of studies employing universal pedagogical frameworks with those employing locally embedded cultural approaches, examining whether cultural specificity enhances or constrains mathematical learning and higher-order thinking development.",
+            "key_themes": [
+              "Contextually Grounded Mathematics Instruction",
+              "Cultural and Ethnomathematical Integration in Mathematics Education",
+              "Higher-Order Thinking and Cognitive Skill Development in Mathematics"
+            ],
+            "n_studies_support": "12-15",
+            "analysis_type": "comparative"
+          },
+          {
+            "text": "To examine how teacher preparation programs navigate the tension between universal pedagogical frameworks and culturally specific instructional practices, and assess whether professional development equips teachers to adapt transferable frameworks to local cultural contexts authentically.",
+            "key_themes": [
+              "Teacher Preparation and Professional Development for Mathematics Teaching",
+              "Cultural and Ethnomathematical Integration in Mathematics Education"
+            ],
+            "n_studies_support": "5-7",
+            "analysis_type": "relational"
+          }
+        ],
+        "estimated_coverage": "55-65%",
+        "strengths": [
+          "Addresses the most robustly supported inter-theme relationship in the dataset (Contextually Grounded and Cultural themes, 12-15 studies), ensuring strong empirical grounding for the central comparative analysis.",
+          "Generates novel and practically significant insights about the scalability and transferability of culturally grounded instructional models, a question underexplored in existing reviews.",
+          "Integrates all four themes in a coherent structure, with each theme contributing a distinct analytical layer to the central tension.",
+          "Particularly well-suited to the international and multi-cultural character of the dataset, where studies span Indonesian, African, and Western educational contexts."
+        ],
+        "limitations": [
+          "The Cultural Specificity Axis covers approximately 50-55% of studies, meaning a substantial portion of the dataset—particularly studies focused on abstract cognitive outcomes or general teacher development without explicit cultural framing—may not be fully integrated into this analytical structure, reducing overall coverage relative to the other two frameworks."
+        ]
+      }
+    ],
+    "recommendation": "The Instructional Context Continuum Framework (Framework 1) is recommended as the primary organizing framework for this systematic review. This recommendation is grounded in three empirical justifications. First, it reflects the most pervasive analytical axis identified inductively across the literature (~75-80% coverage), ensuring the highest proportion of studies are meaningfully integrated into the analytical structure. Second, it directly operationalizes the foundational pedagogical tension that unifies the three most robustly supported themes—Contextually Grounded Mathematics Instruction, Cultural and Ethnomathematical Integration, and Higher-Order Thinking—and the strongest inter-theme relationships in the dataset (particularly the causation relationship between contextual grounding and higher-order thinking, supported by 6-9 studies, and the complementary relationship between contextual and cultural themes, supported by 12-15 studies). Third, the continuum structure enables both descriptive synthesis and comparative analysis, maximizing the analytical utility of the available evidence base. The primary limitation—peripheral treatment of the Teacher Preparation theme—can be addressed by incorporating selected specific objectives from the Demand-Supply Alignment Framework (Framework 2) as supplementary analytical dimensions, particularly the objective examining teacher preparation for contextually and culturally responsive instruction. This hybrid approach would extend coverage to approximately 85-90% of the 61 studies while preserving the coherence of the primary analytical structure.",
+    "_theme_reference_check": {
+      "valid_references": 21,
+      "invalid_references": 0,
+      "invalid_details": [],
+      "grounded": true
+    }
+  },
+  "quality_assurance": {
+    "hallucination_control": {
+      "enabled": true,
+      "avg_grounding_score": 0.9,
+      "total_flags": 9,
+      "verification_status": "warnings",
+      "methodology": "Verbatim quote verification against source abstracts"
+    },
+    "provider_agnostic": true,
+    "supported_providers": [
+      "deepseek",
+      "openai",
+      "openrouter"
+    ]
+  },
+  "trace_log": {
+    "session_id": "20260306_175906",
+    "started_at": "2026-03-06T17:59:06.305866",
+    "config": {
+      "total_articles": 62,
+      "valid_articles": 61,
+      "min_abstract_length": 50,
+      "batch_size": 30,
+      "provider": "OpenRouter",
+      "model_extraction": "anthropic/claude-sonnet-4.6",
+      "model_reasoning": "anthropic/claude-sonnet-4.6",
+      "use_cache": true
+    },
+    "operations": [
+      {
+        "timestamp": "2026-03-06T18:03:45.533732",
+        "operation": "phase1_batch",
+        "details": {
+          "batch": 1,
+          "n_articles": 30,
+          "n_themes": 0,
+          "grounding_score": 0,
+          "hallucination_flags": 0
+        }
+      },
+      {
+        "timestamp": "2026-03-06T18:04:59.707783",
+        "operation": "phase1_batch",
+        "details": {
+          "batch": 2,
+          "n_articles": 30,
+          "n_themes": 10,
+          "grounding_score": 0.79,
+          "hallucination_flags": 9
+        }
+      },
+      {
+        "timestamp": "2026-03-06T18:05:21.852897",
+        "operation": "phase1_batch",
+        "details": {
+          "batch": 3,
+          "n_articles": 1,
+          "n_themes": 6,
+          "grounding_score": 1.0,
+          "hallucination_flags": 0
+        }
+      },
+      {
+        "timestamp": "2026-03-06T18:05:42.428639",
+        "operation": "phase1_complete",
+        "details": {
+          "n_batches": 3,
+          "n_themes_final": 4,
+          "avg_grounding_score": 0.9,
+          "total_hallucination_flags": 9
+        }
+      },
+      {
+        "timestamp": "2026-03-06T18:06:23.568032",
+        "operation": "phase2_complete",
+        "details": {
+          "n_relationships": 6,
+          "n_axes": 4,
+          "grounded": true,
+          "invalid_refs": 0
+        }
+      },
+      {
+        "timestamp": "2026-03-06T18:07:08.709106",
+        "operation": "phase3_complete",
+        "details": {
+          "n_frameworks": 3,
+          "grounded": true,
+          "invalid_refs": 0
+        }
+      }
+    ]
+  }
+}

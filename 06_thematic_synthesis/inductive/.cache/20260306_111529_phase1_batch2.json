@@ -1,0 +1,353 @@
+{
+  "session_id": "20260306_111529",
+  "phase": "1",
+  "batch": 2,
+  "timestamp": "2026-03-06T11:17:07.173388",
+  "data": {
+    "themes": [
+      {
+        "name": "Culturally Responsive Mathematics Education",
+        "definition": "An approach that integrates local culture, traditions, and artifacts into mathematics instruction to enhance relevance and student engagement. This theme emphasizes the importance of connecting mathematical concepts to students' cultural backgrounds and lived experiences.",
+        "evidence": [
+          "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews",
+          "[Owusu2023] mathematical concepts found in cultural games can teach children in grades 4-6 mathematics in Ghana",
+          "[Payadnya2025] potential of a Balinese traditional mod 2 counting system in culturally based mathematics learning"
+        ],
+        "articles": [
+          "Min2023",
+          "Motseki2026",
+          "Owusu2023",
+          "Payadnya2025",
+          "Supriadi2024",
+          "Syahrial2020",
+          "Wilson2017",
+          "Yeh2017"
+        ],
+        "frequency": "High",
+        "confidence": "high",
+        "related_concepts": [
+          "Ethnomathematics",
+          "Cultural Relevance",
+          "Localization",
+          "Traditional Knowledge"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Realistic Mathematics Education (RME)",
+        "definition": "An educational approach that emphasizes problem-solving and modeling real-world situations to develop mathematical understanding. This approach focuses on connecting mathematical concepts to students' experiences through gradual abstraction and contextual learning.",
+        "evidence": [
+          "[Nugraheni2021] study aimed to develop an eligible learning materials and test effectiveness of realistic mathematics education to enhance problem solving",
+          "[Putrawangsa2021] design of interventions employed spatial representation of percentage...designed based on pedagogical concepts of RME",
+          "[Syafriafdi2019] Mathematics learning tool based on realistic approach to improve fraction concepts"
+        ],
+        "articles": [
+          "Nugraheni2021",
+          "Permatasari2025",
+          "Putrawangsa2021",
+          "Syafriafdi2019",
+          "Zubainur2020"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Mathematical Modeling",
+          "Problem-Solving",
+          "Contextual Learning"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      },
+      {
+        "name": "Contextual Teaching and Learning",
+        "definition": "Pedagogical strategy that connects mathematics content to authentic, real-life situations to enhance student understanding and engagement. This approach emphasizes the practical applications of mathematical concepts.",
+        "evidence": [
+          "[Phukongchana2019] involved to the real world situations which was meaningful to them",
+          "[Shen2025] apply mathematical knowledge to solve real-life problems",
+          "[Syamsuddin2025] study examines numeracy literacy of elementary students using CTL-based methods"
+        ],
+        "articles": [
+          "Phukongchana2019",
+          "Shen2025",
+          "Syamsuddin2025",
+          "Selvianiresa2017",
+          "Syahrial2020",
+          "Naidoo2017"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Situational Mathematics",
+          "Real-Life Applications",
+          "Relevance"
+        ],
+        "_verification": {
+          "grounding_score": 0.77,
+          "n_hallucination_flags": 1,
+          "verified": true
+        }
+      },
+      {
+        "name": "Development of Teachers' Cultural and Pedagogical Competencies",
+        "definition": "Strategies and frameworks aimed at building teacher preparedness to deliver effective, culturally responsive mathematics instruction. This includes understanding of educational approaches, cultural knowledge, and adaptability to diverse student needs.",
+        "evidence": [
+          "[Min2023] how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs",
+          "[Zubainur2020] investigate teacher understanding of RME characteristics through watching video lessons",
+          "[Wilson2017] preservice teachers' cultural competencies and planning for teaching mathematics"
+        ],
+        "articles": [
+          "Min2023",
+          "Syahrial2020",
+          "Zubainur2020",
+          "Wilson2017",
+          "Yeh2017",
+          "Supriadi2024"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Teacher Preparation",
+          "Professional Development",
+          "Pedagogical Knowledge"
+        ],
+        "_verification": {
+          "grounding_score": 0.53,
+          "n_hallucination_flags": 2,
+          "verified": true
+        }
+      },
+      {
+        "name": "Specific Techniques for Mathematics Concept Understanding",
+        "definition": "Instructional methods designed to help students grasp particular mathematical concepts using targeted tools, visual representations, and contextual approaches. These techniques aim to make abstract ideas more concrete and accessible.",
+        "evidence": [
+          "[Putrawangsa2021] design of the learning interventions employed the spatial representation of percentage in the form of a bar model",
+          "[Putri2018] designing mathematics lesson materials using context of Asian Games 2018 for understanding fractions",
+          "[Yilmaz2021] designed a learning environment based on RME to investigate common divisor concept formation"
+        ],
+        "articles": [
+          "Putrawangsa2021",
+          "Putri2018",
+          "Yilmaz2021",
+          "Zeljic2021",
+          "Ndiung2021"
+        ],
+        "frequency": "Medium",
+        "confidence": "high",
+        "related_concepts": [
+          "Visual Representation",
+          "Spatial Reasoning",
+          "Concrete Models"
+        ],
+        "_verification": {
+          "grounding_score": 0.3,
+          "n_hallucination_flags": 3,
+          "verified": false
+        }
+      }
+    ],
+    "meta_observations": "Three patterns worth noting: 1) A significant overlap between culturally responsive approaches and RME methodology, suggesting potential for integration. 2) Multiple studies examine teacher development while few provide concrete measures of outcomes. 3) There's a strong emphasis on practical, concrete approaches to teaching abstract concepts across multiple mathematical domains.",
+    "grounding_notes": "While all themes are well-grounded in the text, I note that several articles with missing_methods or missing_results should be interpreted with caution regarding their effectiveness claims. Also, many quality notes indicate missing_quantitative_data, suggesting that most findings are currently descriptive rather than statistically validated.",
+    "_hallucination_control": {
+      "total_themes": 5,
+      "avg_grounding_score": 0.53,
+      "total_hallucination_flags": 10,
+      "verification_details": [
+        {
+          "theme_name": "Culturally Responsive Mathematics Education",
+          "evidence_verified": [
+            {
+              "quote": "[Owusu2023] mathematical concepts found in cultural games can teach children in grades 4-6 mathematics in Ghana",
+              "score": 0.94,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Payadnya2025] potential of a Balinese traditional mod 2 counting system in culturally based mathematics learning",
+              "score": 0.93,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Motseki2026] Integrating ethnomathematics in classroom learning activities can make learning relevant to students' cultural backgrounds and worldviews",
+              "score": 0.65,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Min2023",
+            "Motseki2026",
+            "Owusu2023",
+            "Payadnya2025",
+            "Supriadi2024",
+            "Syahrial2020",
+            "Wilson2017",
+            "Yeh2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.65), not verbatim: '[Motseki2026] Integrating ethnomathematics in clas...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Realistic Mathematics Education (RME)",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Nugraheni2021] study aimed to develop an eligible learning materials and test effectiveness of realistic mathematics education to enhance problem solving",
+              "score": 0.5,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Putrawangsa2021] design of interventions employed spatial representation of percentage...designed based on pedagogical concepts of RME",
+              "score": 0.25,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Syafriafdi2019] Mathematics learning tool based on realistic approach to improve fraction concepts",
+              "score": 0.42,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Nugraheni2021",
+            "Permatasari2025",
+            "Putrawangsa2021",
+            "Syafriafdi2019",
+            "Zubainur2020"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.50): '[Nugraheni2021] study aimed to develop an eligible...'",
+            "Quote not found in source texts (score=0.25): '[Putrawangsa2021] design of interventions employed...'",
+            "Quote not found in source texts (score=0.42): '[Syafriafdi2019] Mathematics learning tool based o...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Contextual Teaching and Learning",
+          "evidence_verified": [
+            {
+              "quote": "[Phukongchana2019] involved to the real world situations which was meaningful to them",
+              "score": 0.92,
+              "confidence": "verified_exact"
+            },
+            {
+              "quote": "[Shen2025] apply mathematical knowledge to solve real-life problems",
+              "score": 0.89,
+              "confidence": "verified_approximate"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Syamsuddin2025] study examines numeracy literacy of elementary students using CTL-based methods",
+              "score": 0.42,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Phukongchana2019",
+            "Shen2025",
+            "Syamsuddin2025",
+            "Selvianiresa2017",
+            "Syahrial2020",
+            "Naidoo2017"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.77,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.42): '[Syamsuddin2025] study examines numeracy literacy ...'"
+          ],
+          "quote_grounding": 0.67,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Development of Teachers' Cultural and Pedagogical Competencies",
+          "evidence_verified": [
+            {
+              "quote": "[Min2023] how pre-service elementary school teachers perceive culturally and linguistically responsive mathematics and science teaching practices for ELLs",
+              "score": 0.95,
+              "confidence": "verified_exact"
+            }
+          ],
+          "evidence_unverified": [
+            {
+              "quote": "[Zubainur2020] investigate teacher understanding of RME characteristics through watching video lessons",
+              "score": 0.45,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Wilson2017] preservice teachers' cultural competencies and planning for teaching mathematics",
+              "score": 0.7,
+              "confidence": "warning_paraphrase"
+            }
+          ],
+          "articles_verified": [
+            "Min2023",
+            "Syahrial2020",
+            "Zubainur2020",
+            "Wilson2017",
+            "Yeh2017",
+            "Supriadi2024"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.53,
+          "hallucination_flags": [
+            "Quote not found in source texts (score=0.45): '[Zubainur2020] investigate teacher understanding o...'",
+            "Paraphrase detected (score=0.70), not verbatim: '[Wilson2017] preservice teachers' cultural compete...'"
+          ],
+          "quote_grounding": 0.33,
+          "article_grounding": 1.0
+        },
+        {
+          "theme_name": "Specific Techniques for Mathematics Concept Understanding",
+          "evidence_verified": [],
+          "evidence_unverified": [
+            {
+              "quote": "[Putrawangsa2021] design of the learning interventions employed the spatial representation of percentage in the form of a bar model",
+              "score": 0.74,
+              "confidence": "warning_paraphrase"
+            },
+            {
+              "quote": "[Putri2018] designing mathematics lesson materials using context of Asian Games 2018 for understanding fractions",
+              "score": 0.36,
+              "confidence": "hallucination_flag"
+            },
+            {
+              "quote": "[Yilmaz2021] designed a learning environment based on RME to investigate common divisor concept formation",
+              "score": 0.43,
+              "confidence": "hallucination_flag"
+            }
+          ],
+          "articles_verified": [
+            "Putrawangsa2021",
+            "Putri2018",
+            "Yilmaz2021",
+            "Zeljic2021",
+            "Ndiung2021"
+          ],
+          "articles_unverified": [],
+          "grounding_score": 0.3,
+          "hallucination_flags": [
+            "Paraphrase detected (score=0.74), not verbatim: '[Putrawangsa2021] design of the learning intervent...'",
+            "Quote not found in source texts (score=0.36): '[Putri2018] designing mathematics lesson materials...'",
+            "Quote not found in source texts (score=0.43): '[Yilmaz2021] designed a learning environment based...'"
+          ],
+          "quote_grounding": 0.0,
+          "article_grounding": 1.0
+        }
+      ]
+    }
+  }
+}
